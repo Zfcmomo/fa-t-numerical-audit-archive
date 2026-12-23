@@ -1,0 +1,58 @@
+{
+ "provenance": {
+  "model_py_sha256": "see_remote_num_online_model3_py",
+  "model_json_sha256": "see_remote_num_online_model3_json",
+  "remote_dir": "oppscreen/num",
+  "note": "all lse_* values are predictions of the calibrated CPU model (kind=prediction); the timings under cost/ are measurements (kind=aggregate) from raw/cost_sweep.txt"
+ },
+ "model": {
+  "c_hat": 0.1802978515625,
+  "lam": 1.0002164537,
+  "dc1_vs_dump_causal": {"model": 8.694359e-4, "dump": 8.695126e-4},
+  "dc1_vs_dump_noncausal": {"model": 8.633305e-4, "dump": 8.635521e-4},
+  "array_residual_D_causal": {"max_vs_dump": 5.325e-3, "corr_abs_err": 1.0000, "rows_gt_1e-4": 6},
+  "array_residual_D_noncausal": {"max_vs_dump": 2.085e-2, "corr_abs_err": 0.9999, "rows_gt_1e-4": 31},
+  "array_residual_Dc1_causal": {"max_vs_dump": 3.815e-5, "corr_abs_err": 0.9999},
+  "array_residual_C_causal": {"max_vs_dump": 3.815e-5, "corr_abs_err": 0.5971}
+ },
+ "lse_model": {
+  "C":   {"causal": {"max": 7.953268e-6, "over": 0}, "noncausal": {"max": 1.481612e-5, "over": 0}},
+  "D":   {"causal": {"max": 8.092202e-2, "over": 6361}, "noncausal": {"max": 1.746406e-1, "over": 7651}},
+  "Dc1": {"causal": {"max": 8.694359e-4, "over": 0}, "noncausal": {"max": 8.633305e-4, "over": 0}},
+  "S1":  {"causal": {"max": 1.357530e-3, "over": 136}, "noncausal": {"max": 1.169224e-3, "over": 83}},
+  "S2":  {"causal": {"max": 8.987356e-4, "over": 0}, "noncausal": {"max": 8.287440e-4, "over": 0}}
+ },
+ "lse_model_b4": {
+  "D":   {"causal": {"max": 8.151401e-2, "over": 25222, "n": 49152}, "noncausal": {"max": 1.746406e-1, "over": 28375}},
+  "Dc1": {"causal": {"max": 8.694359e-4, "over": 0}, "noncausal": {"max": 8.633305e-4, "over": 0}},
+  "S2":  {"causal": {"max": 8.987356e-4, "over": 0}, "noncausal": {"max": 8.287440e-4, "over": 0}}
+ },
+ "controls": {
+  "C1_zero": 1.9047e-8,
+  "C2_const1000_ongrid": {"C": 9.727e-7, "D": 8.3761e-3, "Dc1": 9.727e-7, "S2": 9.727e-7},
+  "C2b_const1000p1": {"D": 1.2191e-2},
+  "C4_grid_boundary": {"C": 9.777e-7, "D": 1.3381e-2},
+  "R1_max_mid_block3": {"D": 9.506e-3, "Dc1": 4.603e-5, "S1": 1.551e-5, "S2": 2.556e-7},
+  "R2_max_last_block0": {"D": 9.521e-3, "Dc1": 4.603e-5, "S1": 2.556e-7, "S2": 2.556e-7},
+  "R3_max_block1": {"D": 9.506e-3, "Dc1": 4.603e-5, "S1": 2.556e-7, "S2": 2.556e-7},
+  "R4_causal_max_diag": {"C": 1.4390e-5, "D": 1.296e-2, "Dc1": 6.673e-5, "S2": 2.830e-5},
+  "R5_causal_max_block0": {"C": 7.904e-6, "D": 9.807e-3, "Dc1": 5.791e-5, "S2": 8.023e-6}
+ },
+ "cost_ms_median": {
+  "B1_causal": {"C": 0.029010, "D": 0.028482, "Dc1": 0.029742},
+  "B1_noncausal": {"C": 0.028955, "D": 0.028023, "Dc1": 0.028313},
+  "B4_causal": {"C": 0.072130, "D": 0.067937, "Dc1": 0.075614},
+  "B4_noncausal": {"C": 0.099758, "D": 0.095119, "Dc1": 0.096156}
+ },
+ "cost_pct": {
+  "B1_causal": {"D_latency": -1.821, "D_speedup": 1.854, "Dc1_latency": 2.523, "Dc1_speedup": -2.461},
+  "B1_noncausal": {"D_latency": -3.219, "D_speedup": 3.326, "Dc1_latency": -2.217, "Dc1_speedup": 2.268},
+  "B4_causal": {"D_latency": -5.813, "D_speedup": 6.172, "Dc1_latency": 4.830, "Dc1_speedup": -4.608},
+  "B4_noncausal": {"D_latency": -4.650, "D_speedup": 4.877, "Dc1_latency": -3.611, "Dc1_speedup": 3.747}
+ },
+ "repeat_spread_pct_range_over_median": {
+  "C_causal_B4": 0.200, "C_noncausal_B4": 0.169,
+  "D_causal_B4": 0.124, "D_noncausal_B4": 0.407,
+  "Dc1_causal_B4": 0.287, "Dc1_noncausal_B4": 0.250
+ }
+}

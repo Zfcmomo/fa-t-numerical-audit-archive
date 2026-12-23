@@ -1,0 +1,32 @@
+{
+  "C": {
+    "O_max": 0.0006440920415398121,
+    "LSE_max": 3.965530734717504e-05,
+    "relL2_head_max": 0.00023535261720667298,
+    "pass": true,
+    "exe_sha256": "071123e07d542011",
+    "cap": [
+      "CAP exact_row_max=1 scale_consistent=0 s_residual=0 num_splits=1"
+    ]
+  },
+  "Dc1": {
+    "O_max": 0.0008428039907670826,
+    "LSE_max": 0.0008694358620955356,
+    "relL2_head_max": 0.0003963378350753407,
+    "pass": true,
+    "exe_sha256": "0472c078b010009b",
+    "cap": [
+      "CAP exact_row_max=1 scale_consistent=1 s_residual=1 num_splits=1"
+    ]
+  },
+  "sham": {
+    "O_max": 0.0006440920415398121,
+    "LSE_max": 3.965530734717504e-05,
+    "relL2_head_max": 0.00023535261720667298,
+    "pass": true,
+    "exe_sha256": "071123e07d542011",
+    "cap": [
+      "CAP exact_row_max=1 scale_consistent=0 s_residual=0 num_splits=1"
+    ]
+  }
+}

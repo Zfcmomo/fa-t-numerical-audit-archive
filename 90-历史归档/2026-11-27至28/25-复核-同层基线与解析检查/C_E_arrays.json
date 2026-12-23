@@ -1,0 +1,30 @@
+{
+  "X1": {
+    "C_sha": "d1fe32e5bc06d53b5ec45f9bcdf981051899aaa2aedcb0f3b4fdab1b4a153efb",
+    "E_sha": "a9edb5782aa835f03df4974bbf28609f8dd21a09725445adf8a7e061ef64f31b",
+    "elements": 786432,
+    "different_elements": 368,
+    "max_abs_difference": 0.00048828125
+  },
+  "X2": {
+    "C_sha": "03376c8ffb1609a6e67fc822c890635263a279a8658752bee9c78fda3d906f84",
+    "E_sha": "bec678edf2334b49ba5d142939063f377df9b8bbea05afea8f09b877c830f214",
+    "elements": 786432,
+    "different_elements": 2411,
+    "max_abs_difference": 0.0009765625
+  },
+  "X3": {
+    "C_sha": "baf8c43e4529221ac09f79edff12db24ad53b6e5fc3cca93cc2e9bb5a7be0f14",
+    "E_sha": "0ba8be9587c5cb9b8c2b251754ccb5fe0f96121b07e356dbc64ef075ba573864",
+    "elements": 3145728,
+    "different_elements": 1558,
+    "max_abs_difference": 0.0009765625
+  },
+  "X4": {
+    "C_sha": "4d214ec0794d4d299872048d4f7fc0d7f5c00c21e3e1ea5dfa6417cf890a3990",
+    "E_sha": "5dd4c31218dc7d9c3cedfedaeeac4aeaee1927256de72c4d38e2631d6e83fbfa",
+    "elements": 3145728,
+    "different_elements": 8970,
+    "max_abs_difference": 0.0009765625
+  }
+}

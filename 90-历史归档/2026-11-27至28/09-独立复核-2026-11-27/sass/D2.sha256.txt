@@ -1,0 +1,1 @@
+e274a13537ce9282c59efe8edad046a4b914226542e54cf3b3ee6fd15204d3aa  /data/home/xuzz/flashattention-t-artifact/1-figure8-main-results/flashattention-t/ampere/cxx-tests/fwd_fourcell/build/bench-h64-r12-r4-exact-redux

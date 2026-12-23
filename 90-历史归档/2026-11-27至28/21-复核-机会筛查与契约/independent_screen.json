@@ -1,0 +1,476 @@
+{
+  "measurements": 504,
+  "keys": 252,
+  "cells": {
+    "X1": {
+      "direct": {
+        "D": {
+          "paired_geom_pct": 1.8895442398459246,
+          "session_pct": [
+            1.8799085505884827,
+            1.8745176322488426,
+            1.9142110858846488
+          ],
+          "negative_rounds": 0,
+          "positive_rounds": 21,
+          "hierarchical_sensitivity": [
+            1.8595913937133108,
+            1.9213366836160872
+          ]
+        },
+        "Dc1": {
+          "paired_geom_pct": -2.452479246106092,
+          "session_pct": [
+            -2.440021017158171,
+            -2.4554161657884634,
+            -2.4619992511031397
+          ],
+          "negative_rounds": 21,
+          "positive_rounds": 0,
+          "hierarchical_sensitivity": [
+            -2.4668888912691758,
+            -2.4369836493753794
+          ]
+        }
+      },
+      "contracts": {
+        "O+LSE": {
+          "F": [
+            "C",
+            "Dc1"
+          ],
+          "per_round_hindsight_oracle_pct": 0.0,
+          "global_pick": "C",
+          "fixed_pick_geom_pct": 0.0,
+          "true_leave_one_session_out": [
+            {
+              "held": 1,
+              "pick": "C",
+              "pct": 0.0
+            },
+            {
+              "held": 2,
+              "pick": "C",
+              "pct": 0.0
+            },
+            {
+              "held": 3,
+              "pick": "C",
+              "pct": 0.0
+            }
+          ]
+        },
+        "O_only": {
+          "F": [
+            "C",
+            "D",
+            "Dc1"
+          ],
+          "per_round_hindsight_oracle_pct": 1.8895442398459246,
+          "global_pick": "D",
+          "fixed_pick_geom_pct": 1.8895442398459246,
+          "true_leave_one_session_out": [
+            {
+              "held": 1,
+              "pick": "D",
+              "pct": 1.8799085505884827
+            },
+            {
+              "held": 2,
+              "pick": "D",
+              "pct": 1.8745176322488426
+            },
+            {
+              "held": 3,
+              "pick": "D",
+              "pct": 1.9142110858846488
+            }
+          ]
+        }
+      }
+    },
+    "X2": {
+      "direct": {
+        "D": {
+          "paired_geom_pct": 3.3275893543222246,
+          "session_pct": [
+            3.322617242873794,
+            3.4163133539760326,
+            3.2439095584719135
+          ],
+          "negative_rounds": 0,
+          "positive_rounds": 21,
+          "hierarchical_sensitivity": [
+            3.2323288626633495,
+            3.4269315116296153
+          ]
+        },
+        "Dc1": {
+          "paired_geom_pct": 2.4331203151199507,
+          "session_pct": [
+            2.4120909288613794,
+            2.3969965796902635,
+            2.490297919070638
+          ],
+          "negative_rounds": 0,
+          "positive_rounds": 21,
+          "hierarchical_sensitivity": [
+            2.361047350986626,
+            2.505967068668259
+          ]
+        }
+      },
+      "contracts": {
+        "O+LSE": {
+          "F": [
+            "C",
+            "Dc1"
+          ],
+          "per_round_hindsight_oracle_pct": 2.4331203151199507,
+          "global_pick": "Dc1",
+          "fixed_pick_geom_pct": 2.4331203151199507,
+          "true_leave_one_session_out": [
+            {
+              "held": 1,
+              "pick": "Dc1",
+              "pct": 2.4120909288613794
+            },
+            {
+              "held": 2,
+              "pick": "Dc1",
+              "pct": 2.3969965796902635
+            },
+            {
+              "held": 3,
+              "pick": "Dc1",
+              "pct": 2.490297919070638
+            }
+          ]
+        },
+        "O_only": {
+          "F": [
+            "C",
+            "Dc1"
+          ],
+          "per_round_hindsight_oracle_pct": 2.4331203151199507,
+          "global_pick": "Dc1",
+          "fixed_pick_geom_pct": 2.4331203151199507,
+          "true_leave_one_session_out": [
+            {
+              "held": 1,
+              "pick": "Dc1",
+              "pct": 2.4120909288613794
+            },
+            {
+              "held": 2,
+              "pick": "Dc1",
+              "pct": 2.3969965796902635
+            },
+            {
+              "held": 3,
+              "pick": "Dc1",
+              "pct": 2.490297919070638
+            }
+          ]
+        }
+      }
+    },
+    "X3": {
+      "direct": {
+        "D": {
+          "paired_geom_pct": 6.108915392826057,
+          "session_pct": [
+            6.176665242483155,
+            6.092350901813206,
+            6.057765279454836
+          ],
+          "negative_rounds": 0,
+          "positive_rounds": 21,
+          "hierarchical_sensitivity": [
+            5.992994065507275,
+            6.263507573951811
+          ]
+        },
+        "Dc1": {
+          "paired_geom_pct": -4.434924389808885,
+          "session_pct": [
+            -4.440020707245563,
+            -4.454129126051013,
+            -4.410618179767399
+          ],
+          "negative_rounds": 21,
+          "positive_rounds": 0,
+          "hierarchical_sensitivity": [
+            -4.525632373532899,
+            -4.341916040342027
+          ]
+        }
+      },
+      "contracts": {
+        "O+LSE": {
+          "F": [
+            "C",
+            "Dc1"
+          ],
+          "per_round_hindsight_oracle_pct": 0.0,
+          "global_pick": "C",
+          "fixed_pick_geom_pct": 0.0,
+          "true_leave_one_session_out": [
+            {
+              "held": 1,
+              "pick": "C",
+              "pct": 0.0
+            },
+            {
+              "held": 2,
+              "pick": "C",
+              "pct": 0.0
+            },
+            {
+              "held": 3,
+              "pick": "C",
+              "pct": 0.0
+            }
+          ]
+        },
+        "O_only": {
+          "F": [
+            "C",
+            "Dc1"
+          ],
+          "per_round_hindsight_oracle_pct": 0.0,
+          "global_pick": "C",
+          "fixed_pick_geom_pct": 0.0,
+          "true_leave_one_session_out": [
+            {
+              "held": 1,
+              "pick": "C",
+              "pct": 0.0
+            },
+            {
+              "held": 2,
+              "pick": "C",
+              "pct": 0.0
+            },
+            {
+              "held": 3,
+              "pick": "C",
+              "pct": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "X4": {
+      "direct": {
+        "D": {
+          "paired_geom_pct": 5.0861198692833245,
+          "session_pct": [
+            5.013987905926177,
+            5.1465958449927856,
+            5.097818670364237
+          ],
+          "negative_rounds": 0,
+          "positive_rounds": 21,
+          "hierarchical_sensitivity": [
+            4.972073166243055,
+            5.182895787630446
+          ]
+        },
+        "Dc1": {
+          "paired_geom_pct": 3.6313165174574924,
+          "session_pct": [
+            3.498881167913278,
+            3.718549682757729,
+            3.6766500035273526
+          ],
+          "negative_rounds": 0,
+          "positive_rounds": 21,
+          "hierarchical_sensitivity": [
+            3.4689594477811774,
+            3.7706943422813173
+          ]
+        }
+      },
+      "contracts": {
+        "O+LSE": {
+          "F": [
+            "C",
+            "Dc1"
+          ],
+          "per_round_hindsight_oracle_pct": 3.6313165174574924,
+          "global_pick": "Dc1",
+          "fixed_pick_geom_pct": 3.6313165174574924,
+          "true_leave_one_session_out": [
+            {
+              "held": 1,
+              "pick": "Dc1",
+              "pct": 3.498881167913278
+            },
+            {
+              "held": 2,
+              "pick": "Dc1",
+              "pct": 3.718549682757729
+            },
+            {
+              "held": 3,
+              "pick": "Dc1",
+              "pct": 3.6766500035273526
+            }
+          ]
+        },
+        "O_only": {
+          "F": [
+            "C",
+            "Dc1"
+          ],
+          "per_round_hindsight_oracle_pct": 3.6313165174574924,
+          "global_pick": "Dc1",
+          "fixed_pick_geom_pct": 3.6313165174574924,
+          "true_leave_one_session_out": [
+            {
+              "held": 1,
+              "pick": "Dc1",
+              "pct": 3.498881167913278
+            },
+            {
+              "held": 2,
+              "pick": "Dc1",
+              "pct": 3.718549682757729
+            },
+            {
+              "held": 3,
+              "pick": "Dc1",
+              "pct": 3.6766500035273526
+            }
+          ]
+        }
+      }
+    }
+  },
+  "protocol": {
+    "example_sequence": [
+      [
+        "X1",
+        "C"
+      ],
+      [
+        "X1",
+        "D"
+      ],
+      [
+        "X1",
+        "Dc1"
+      ],
+      [
+        "X2",
+        "C"
+      ],
+      [
+        "X2",
+        "D"
+      ],
+      [
+        "X2",
+        "Dc1"
+      ],
+      [
+        "X3",
+        "C"
+      ],
+      [
+        "X3",
+        "D"
+      ],
+      [
+        "X3",
+        "Dc1"
+      ],
+      [
+        "X4",
+        "C"
+      ],
+      [
+        "X4",
+        "D"
+      ],
+      [
+        "X4",
+        "Dc1"
+      ],
+      [
+        "X4",
+        "C"
+      ],
+      [
+        "X4",
+        "D"
+      ],
+      [
+        "X4",
+        "Dc1"
+      ],
+      [
+        "X3",
+        "C"
+      ],
+      [
+        "X3",
+        "D"
+      ],
+      [
+        "X3",
+        "Dc1"
+      ],
+      [
+        "X2",
+        "C"
+      ],
+      [
+        "X2",
+        "D"
+      ],
+      [
+        "X2",
+        "Dc1"
+      ],
+      [
+        "X1",
+        "C"
+      ],
+      [
+        "X1",
+        "D"
+      ],
+      [
+        "X1",
+        "Dc1"
+      ]
+    ],
+    "candidate_average_zero_based_position": {
+      "C": 10.5,
+      "D": 11.5,
+      "Dc1": 12.5
+    },
+    "is_full_palindrome": false,
+    "comment": "C/D/Dc1 mean positions are 10.5/11.5/12.5 instead of all 11.5; input-cell reversal is not full task reversal"
+  },
+  "source_hashes": {
+    "correctness.json": "3e8c08c42b2748d5ab0348965e38d9887369518659bc74528bc27a0b27e63a04",
+    "oracle.json": "7f10841e114c6b42cca46b8ef70116010d51a74c80245e0bb67e55d818c764fb",
+    "sdpa.json": "372ce81fed52ba255ed0fe93acb022d2b85d8dcd5446f1505fa0d9c4c64ff005",
+    "sdpa_graph.json": "4febefd1c1fdc1c8df95684a0053a6fdd8267d496baee7d83579076865133c75",
+    "screen_summary.json": "f283b2f7c3b4b63dc32aa2fda58f8a206388f40933eac8cde5a607ccb21ec805",
+    "bundle.json": "73fdb7b3d66070c6266a7ed3e50a15b045e6217174485f45b6038b9b7877e316",
+    "timing/timing_ckpt.json": "2cb48afc9d38c09f6e696baec048b53aa61217b41c72cda18abba864ca922d5a",
+    "cells/manifest.json": "059e04e7eb48f9f360691648e81ad08036680ac40f47c976b6cfca3bd912e34d",
+    "run_timing.py": "f0580c3bc16aeda768c9f220d568ae7ba1190144b42a80b290d2c9b7c910cbc3",
+    "analyze_screen.py": "8fd260e7543f4c94e25d753f618c46a398385998bb73368441b0612ecf9cc7f0",
+    "run_sdpa.py": "ab4fb525c7f8f38f428847ba168e289a1e24fdfe42fb57c57c6b29a19b1b19f3",
+    "run_sdpa_graph.py": "a85a2d5e71e769ace38e8012fadf3f58555a615689b356642d49a61115727632",
+    "make_cells.py": "8f1a2311aafe4d536c5efe7f1613c28e276deae7f696d174114498d5c653d51b",
+    "run_correctness.py": "c23d50329ee54be29ed4ff97197324e4e872d4f16ad0e808d27619adaf9681f4",
+    "make_summary.py": "250d3c7e3fc0700f8f8d2493483e28cc75770303dc55571c6c20b46887fa2dac"
+  },
+  "limits": "Arithmetic and source review, not new GPU measurement. External graph timing has stream mismatch; no fair external speedup certified."
+}

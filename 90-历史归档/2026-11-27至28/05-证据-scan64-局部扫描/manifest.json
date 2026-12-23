@@ -1,0 +1,50 @@
+{
+  "started": "2026-11-26T17:10:42",
+  "rounds": 9,
+  "iter": 100,
+  "warmup": 30,
+  "shapes_focus": [
+    256,
+    1024,
+    4096,
+    16384
+  ],
+  "bases": {
+    "64": "bench-h64-r12-r4"
+  },
+  "binaries_sha256": {
+    "bench-h64-r0-r0": "7dde69b3dec975d392be51a9ff3a1ecafbfe31e218a86ca400ec40f7058ae654",
+    "bench-h64-r8-r4": "d4d2756db753402b700345512bd8ecca581c4de116d0992ea81246ab3089fe39",
+    "bench-h64-r10-r4": "82b04329c5f0daa405cd807342ca63e3154f15155a053a9dff84be470a7fd6ab",
+    "bench-h64-r12-r0": "a6a6502cca8f32d1c7acfd08ed961c3effa0827b202f0fefca134bd7a4964ffc",
+    "bench-h64-r12-r2": "59bfc57c8e108c7f471093fdde4a07c65bbebfc3ab194e583ef8b404a43d1acb",
+    "bench-h64-r12-r4": "481fc72cb14fa1c2db7ad947c2e03db08c05c791cd44024676184f532f1025b2",
+    "bench-h64-r12-r6": "30730701affd12dcee4d0bbc45ffba1a7f2b82e8585737cbcf14f085601dc734",
+    "bench-h64-r12-r8": "3ec592f4fc53b47bdc6f18efb05e0b60ad127d4ec5cf4fd34f9ea888c4475fe3",
+    "bench-h64-r14-r4": "f8e8098eb298ab4dabb9efb90a56c310daa75999142b1bd702195b6bc5e33789",
+    "bench-h64-r16-r4": "593c82bb21195e5304a205a1e2bf5e315b81b04b5e26e0677ca82a4d9519878d"
+  },
+  "sources_sha256": {
+    "hdim64-noncausal-r0-0.cu": "bc2675c46690c4a307497454ea49ab4e0fae1665041cb34f75cb7112774d27b0",
+    "hdim64-noncausal-r10-4.cu": "7b3e223823ff202b9b6d5a038526aa3ffc833a4eb647963e44b22c57aeda9e02",
+    "hdim64-noncausal-r12-0.cu": "73019f8c130b2b278e5397b81affdefdef2b0b7a18b70bddd4b9e91d34a6db69",
+    "hdim64-noncausal-r12-2.cu": "eae0759fe68a007e58ff0971a7508d4a2c972e81cbef2c2e10d09cb3b7bb9d2e",
+    "hdim64-noncausal-r12-4.cu": "25c3d2f4383009c8c6023d6d3c9a4beb3bf0c3c843da6bb4c92c661bb0d187e9",
+    "hdim64-noncausal-r12-6.cu": "44ea20ff00df0ad457f13eef5f1c9d65e0af88d79d39493cd20e818b93ca3500",
+    "hdim64-noncausal-r12-8.cu": "499fc871be9f564cc945d469f8bfd398b31928fa0909a6baef94f1d8d7a36286",
+    "hdim64-noncausal-r14-4.cu": "5fe138c66abc0038e612e0d240f5fe7c0d70c1226ba35116f39fee4f6f87019d",
+    "hdim64-noncausal-r16-4.cu": "6aa58bd6d229cc79343b19c8c674711d8cf171bfc124ac7b9336a2244169fdca",
+    "hdim64-noncausal-r8-4.cu": "1546b5815d25159474019ef74dcb2bc808a8f4f7d23254c1c53db0cdeb83cefc"
+  },
+  "core_sha256": "b86dc01ca80fe6fb814b00b502767f8733d4670e233260e884f281c7565cf298",
+  "gpu_at_start": {
+    "util_pct": "0",
+    "mem_mib": "34",
+    "temp_c": "40",
+    "power_w": "62.26",
+    "clk_sm": "1410",
+    "concurrent_procs": "0"
+  },
+  "finished": "2026-11-26T17:30:17",
+  "n_runs": 171
+}

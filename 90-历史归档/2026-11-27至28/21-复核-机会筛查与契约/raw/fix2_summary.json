@@ -1,0 +1,78 @@
+{
+  "protocol": "whole (cell,variant) list permuted then fully reversed; one process per measurement",
+  "iter": 2000,
+  "warmup": 200,
+  "keys": 168,
+  "position_symmetric": true,
+  "position_range": {"flash_graph": [7.5, 7.5], "flash_api": [7.5, 7.5], "Dc1": [7.5, 7.5], "C": [7.5, 7.5]},
+  "banners": {
+    "X1|C": ["CAP exact_row_max=1 scale_consistent=0 s_residual=0 num_splits=1"],
+    "X1|Dc1": ["CAP exact_row_max=1 scale_consistent=1 s_residual=1 num_splits=1"],
+    "X1|flash_api": ["FLASH cell=X1 mode=api avg_ms=0.050541 o_max=6.440878e-04 finite=True"],
+    "X1|flash_graph": ["FLASH cell=X1 mode=graph avg_ms=0.034553 o_max=6.440878e-04 finite=True",
+                        "FLASH_LSE cell=X1 mode=graph lse_max=3.814697e-05"],
+    "X2|C": ["CAP exact_row_max=1 scale_consistent=0 s_residual=0 num_splits=1"],
+    "X2|Dc1": ["CAP exact_row_max=1 scale_consistent=1 s_residual=1 num_splits=1"],
+    "X2|flash_api": ["FLASH cell=X2 mode=api avg_ms=0.050519 o_max=6.341934e-04 finite=True"],
+    "X2|flash_graph": ["FLASH cell=X2 mode=graph avg_ms=0.033739 o_max=6.341934e-04 finite=True",
+                        "FLASH_LSE cell=X2 mode=graph lse_max=1.068115e-04"]
+  },
+  "cells": {
+    "X1": {
+      "F": ["C", "Dc1"],
+      "fastest_compliant": "C",
+      "oracle_pct": 0.0,
+      "variants": {
+        "C": {"pct": 0.0, "ci95_pct": [0.0, 0.0], "negative_blocks": 0,
+              "per_session_pct": [0.0, 0.0, 0.0]},
+        "Dc1": {"pct": -2.4556369359050922,
+                "ci95_pct": [-2.4677703968771336, -2.4425807583657644],
+                "negative_blocks": 21,
+                "per_session_pct": [-2.455827458670412, -2.4457791319222877, -2.4653032398766705]},
+        "flash_api": {"pct": -43.81499583496681,
+                      "ci95_pct": [-44.442617995541475, -43.23335983509209],
+                      "negative_blocks": 21,
+                      "per_session_pct": [-43.65725509576396, -43.31106759162817, -44.47034530941384]},
+        "flash_graph": {"pct": -15.952943244813634,
+                        "ci95_pct": [-15.98256324665217, -15.927725908998081],
+                        "negative_blocks": 21,
+                        "per_session_pct": [-15.941024044645758, -15.967863697467832, -15.94993976904413]}
+      },
+      "best_compliant_vs_flash_graph_pct": 18.980965973956266,
+      "C_vs_flash_graph_pct": 18.980965973956266,
+      "C_vs_flash_api_pct": 77.98343434534286
+    },
+    "X2": {
+      "F": ["C", "Dc1"],
+      "fastest_compliant": "Dc1",
+      "oracle_pct": 2.288795443593772,
+      "variants": {
+        "C": {"pct": 0.0, "ci95_pct": [0.0, 0.0], "negative_blocks": 0,
+              "per_session_pct": [0.0, 0.0, 0.0]},
+        "Dc1": {"pct": 2.288795443593772,
+                "ci95_pct": [2.2255747848553, 2.358074020285228],
+                "negative_blocks": 0,
+                "per_session_pct": [2.2305651858853137, 2.391159510736629, 2.2447388909318633]},
+        "flash_api": {"pct": -44.547552842017126,
+                      "ci95_pct": [-45.2132594191141, -43.87469423129379],
+                      "negative_blocks": 21,
+                      "per_session_pct": [-44.35587737060709, -44.105227040433526, -45.17588188421815]},
+        "flash_graph": {"pct": -14.179057268280747,
+                        "ci95_pct": [-14.234276925696731, -14.113040901513873],
+                        "negative_blocks": 21,
+                        "per_session_pct": [-14.267255429723125, -14.07028820958579, -14.199511507450602]}
+      },
+      "best_compliant_vs_flash_graph_pct": 19.18861782182222,
+      "C_vs_flash_graph_pct": 16.521675032870743,
+      "C_vs_flash_api_pct": 80.33469238084672
+    }
+  },
+  "raw_sha256": {
+    "timing/timing2_ckpt.json": "0353483afe34e600fa6cf732615912f2b4cd995c7210278c133fc4be1280a6d0",
+    "analysis2.json": "54a247069a7adcac5d59dfa221d9cd304da6b62168c01445eb26b4427da0eac2"
+  },
+  "binaries": {
+    "C": "3fec42f47514d8952f5b98d4c00f543fda07595017359cf7decc8774d943b9e0",
+    "Dc1": "44ff1f21d35fdca06838b20708fa2d689b53f92f67781034e37d4b6a7e9094b8"
+  }
+}

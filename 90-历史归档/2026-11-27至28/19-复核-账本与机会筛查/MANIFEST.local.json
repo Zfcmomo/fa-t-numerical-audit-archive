@@ -1,0 +1,29 @@
+{
+  "scope": "CPU-only ledger and opportunity-screen review",
+  "files": {
+    "audit_ledger.py": {
+      "sha256": "e199eb37347e17368b28ef95ce4b3286490c11c95f261333331260bfa1a0089c",
+      "bytes": 5862
+    },
+    "audit_results.json": {
+      "sha256": "b45198ccbc20f4e52b817b2fbbd4bc4aaba9e159f5bf9fb03bd75e25a52cef86",
+      "bytes": 13793
+    },
+    "check_remote_scores.py": {
+      "sha256": "3ceb569243783f923d189fdfb17dc809713542db8c55812e967979deaff21c22",
+      "bytes": 1910
+    },
+    "fresh_remote_scores.json": {
+      "sha256": "3c897c814104c50c1866c7d42f0b8332850bc3569cf59beeb8eb80bef33d7e06",
+      "bytes": 15950
+    },
+    "verify_review.py": {
+      "sha256": "84c4f3ebd9a2ba7a8e330b79dafc55fff7261891bc0c75cab63f2f0e0f1af686",
+      "bytes": 2046
+    },
+    "复核结论与最小机会筛查方案-2026-11-28.md": {
+      "sha256": "e64da1e763012ff9607ec3229c6ed61f8751d550d48efc9f917c98a4cc349020",
+      "bytes": 11675
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "required": [
+    "bench-inv-h64-r0-r0",
+    "bench-inv-h64-r12-r4"
+  ],
+  "checked": [
+    "bench-inv-h64-r0-r0",
+    "bench-inv-h64-r12-r4"
+  ],
+  "fails": [
+    "bench-inv-h64-r0-r0: head0 语义崩坏：960 行 |O-1.0|>1e-03（max=1.0000e+00, 最差行=1）",
+    "bench-inv-h64-r0-r0: head1 语义崩坏：960 行 |O-1.0|>1e-03（max=1.0000e+00, 最差行=1）",
+    "bench-inv-h64-r12-r4: head0 语义崩坏：960 行 |O-1.0|>1e-03（max=1.0000e+00, 最差行=1）",
+    "bench-inv-h64-r12-r4: head1 语义崩坏：960 行 |O-1.0|>1e-03（max=1.0000e+00, 最差行=1）"
+  ],
+  "passed": false
+}

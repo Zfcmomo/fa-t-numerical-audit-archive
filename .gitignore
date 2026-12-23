@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local secrets (safety guard)
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+id_a100*

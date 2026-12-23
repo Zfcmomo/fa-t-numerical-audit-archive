@@ -1,0 +1,74 @@
+{
+  "audit_dc1_rounds.py": {
+    "bytes": 7273,
+    "sha256": "6202cb40b32794e6b742436431ccdaa4a009051dc9c99511177c52c6afa4b32e"
+  },
+  "preaudit_docs\\00-综合研判与研究路线-2026-11-27.md": {
+    "bytes": 92546,
+    "sha256": "e179a854a63f9c630856f1e30e50560ced43308f75e10a692d0ba6fde86de599"
+  },
+  "preaudit_docs\\ANALYSIS-预登记-Dc1-2026-11-27.md": {
+    "bytes": 6245,
+    "sha256": "c4dcd89e6fdb7bc7b98455b0c3c6abfa3128a567fb74a40bd206209d8e3228f5"
+  },
+  "preaudit_docs\\README.md": {
+    "bytes": 12466,
+    "sha256": "2dfc10ec4a0054b4e46da2f418c977dc49db81dc5c0dfb21dda9784a52042411"
+  },
+  "preaudit_docs\\证据-Dc1真实子集与真实计时-2026-11-27.md": {
+    "bytes": 5121,
+    "sha256": "c041d5a40848d580a6d9537e5287a3ef74dcf9b762b23138f28ca25e119e8d88"
+  },
+  "preaudit_docs\\证据-Dc1计时-2026-11-27.md": {
+    "bytes": 4827,
+    "sha256": "23bea351b2862dc81a272c4414fe7478b2babb6230e7d03081106bb770de174c"
+  },
+  "remote\\audit_dc1_rounds_20261127.json": {
+    "bytes": 154287,
+    "sha256": "99616fa6817b6b026ffd0cda23563e390e898eb27037ca0eb6457f2a4e29bec4"
+  },
+  "remote\\bench_core.cuh": {
+    "bytes": 6501,
+    "sha256": "b86dc01ca80fe6fb814b00b502767f8733d4670e233260e884f281c7565cf298"
+  },
+  "remote\\build_realbench.py": {
+    "bytes": 7284,
+    "sha256": "ab8facbf02c49a4dd6ec40caf7d42e528eaeb537c29d81cb586b88db0bd85924"
+  },
+  "remote\\dc1_timing_review_20261127.tar.gz": {
+    "bytes": 112606,
+    "sha256": "701325035a99ee876b6ecbb732e4e3794878c62b46b5742fde2545e547815ca5"
+  },
+  "remote\\distilgpt2_config.json": {
+    "bytes": 762,
+    "sha256": "4ec5947c1d59fee6212cdf3b0ec1a53eac02092554c5ff0a733488cbd2c64f3a"
+  },
+  "remote\\flash_api_custom.cuh": {
+    "bytes": 25276,
+    "sha256": "527e5109a88e30a6694afb59d809565c5f2a0bfebcf97b7e9b985c441675b7f0"
+  },
+  "remote\\run_real_qkv_timing.py": {
+    "bytes": 4810,
+    "sha256": "b22cfc3e3013320b1458a04ea39cec4a83ec2b3c7bd939a9bd41baee43017342"
+  },
+  "remote\\shared_flash_fwd_launch_template.h": {
+    "bytes": 27062,
+    "sha256": "38c8d747a41bb6c3875dcb4d3401ff7457f93d5c7fd47b7845c2c351b50b6c2f"
+  },
+  "remote\\shared_softmax_mma.h": {
+    "bytes": 26254,
+    "sha256": "38eecb16dafdd7d0f5d60498ba64bc4c0bbc541bab9fa1bd3d86e37aabea03b7"
+  },
+  "update_documents.py": {
+    "bytes": 9318,
+    "sha256": "c6907f218993b623140f0ca2270d83103bb2a5768b8d06d9a19c77cd7e5d29cc"
+  },
+  "verify_review.py": {
+    "bytes": 2357,
+    "sha256": "10df3551820531fe9d414c6536fcb818d8563b6b60bb9da8821bd20437f544b7"
+  },
+  "复核结论与下一步指导-2026-11-27.md": {
+    "bytes": 16445,
+    "sha256": "5b2f1302acf3e09fe2183fddf3a58c17094c0e25092bdcd0f57f855085d580a5"
+  }
+}

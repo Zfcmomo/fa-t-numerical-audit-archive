@@ -1,0 +1,89 @@
+{
+  "scope": "Independent timing arithmetic and research positioning; not new GPU results or full numerical identity audit",
+  "files": {
+    "17-论文定位与研究路线\\fetch_primary_context.py": {
+      "sha256": "686319cdcc1b068b47e8acd53fcfe3ad7818b85a8005304505c2cb13ec69acf3",
+      "bytes": 2253
+    },
+    "17-论文定位与研究路线\\related_sources.json": {
+      "sha256": "7ca88501467ac21b79f02de915d7dc943c71e6bd693f9ff75575fbb5e60f218f",
+      "bytes": 37738
+    },
+    "17-论文定位与研究路线\\verify_positioning.py": {
+      "sha256": "2c56b7771c0fbf2cc4d7c88db554f778a41ce1ceb20227b8784d15fec2e36e16",
+      "bytes": 2055
+    },
+    "17-论文定位与研究路线\\研究阶段判断与高水平论文路线-2026-11-28.md": {
+      "sha256": "b71b349d0886c21ed54449ef19fb6cbb705427636c16bc0d9b4da09b3b3fbe66",
+      "bytes": 17657
+    },
+    "17-论文定位与研究路线\\layer_recheck\\identity_layer.json": {
+      "sha256": "116bf9756ab965485f408e76f16017b70830db564c7955bef30b281fbdbc6dc7",
+      "bytes": 852
+    },
+    "17-论文定位与研究路线\\layer_recheck\\independent_stats.json": {
+      "sha256": "16f54a4f5a4ae6445440cd451d9eb715a7977f4b812d305d53539234081f77c4",
+      "bytes": 7577
+    },
+    "17-论文定位与研究路线\\layer_recheck\\layer_ckpt.json": {
+      "sha256": "0169599b1f1de94e324e7532d40ad53436ad5bef2ec9b9f00c2e9965e8d6d158",
+      "bytes": 10659
+    },
+    "17-论文定位与研究路线\\layer_recheck\\layer_summary.json": {
+      "sha256": "d020daf46294805dee9cc94da08a14841a1a5aa7b57280c42408a1e1934450a2",
+      "bytes": 9546
+    },
+    "17-论文定位与研究路线\\primary_context\\fixed_shift.html": {
+      "sha256": "2446d304bb0f7d3dd531254bfb3a5ccbc5f49f792dd70aecb669fd6ac05505a2",
+      "bytes": 41105
+    },
+    "17-论文定位与研究路线\\primary_context\\fixed_shift.txt": {
+      "sha256": "1e371d3de6b85915e0b3bbf9cae6ed4cf4908ff0da4801556146739ddbcff9a2",
+      "bytes": 4569
+    },
+    "17-论文定位与研究路线\\primary_context\\flash4.html": {
+      "sha256": "5ab9fe868ce7b5f22f299ed716bd9682f9f928e7e86d593b953bdd03e3fd174a",
+      "bytes": 35954
+    },
+    "17-论文定位与研究路线\\primary_context\\flash4.txt": {
+      "sha256": "7adae21a1ef10ad67791ea8677025c1bc5c0cf8dfb376a875a53ed97f2659d76",
+      "bytes": 17107
+    },
+    "17-论文定位与研究路线\\primary_context\\manifest.json": {
+      "sha256": "92d77a09c6fc2b2f2cf01205795f74821f594043b5941496c2a21b2e0263a849",
+      "bytes": 29991
+    },
+    "17-论文定位与研究路线\\primary_context\\ptx.html": {
+      "sha256": "3a4fe2a0dff0320a46e140b52d913839c8cd3dc0227b9809a46e116ab5b0a0a3",
+      "bytes": 3965886
+    },
+    "17-论文定位与研究路线\\primary_context\\ptx.txt": {
+      "sha256": "8984b58790a05a018cc44e3d3b6fb6ffcd49fb2fe8c0c15f4e3d607910d6f22f",
+      "bytes": 1400380
+    },
+    "17-论文定位与研究路线\\primary_context\\tf32_compensation.html": {
+      "sha256": "4c3aa17fbf6d6c494dfe90a729027d5dd2f9e6f10bc247adea0e8fdf0e33728c",
+      "bytes": 44765
+    },
+    "17-论文定位与研究路线\\primary_context\\tf32_compensation.txt": {
+      "sha256": "87fc2b49f08ff3a56fce83d7802b9b299352af0f8e0d0ecaf4ab0f21d2b9bcb5",
+      "bytes": 5528
+    },
+    "16-稿件\\数值审计与性能边界-初稿-2026-11-28.md": {
+      "sha256": "354bb719d7715202a96cab598f7ba0017316fa99417680df009bd2a583ab257f",
+      "bytes": 17129
+    },
+    "15-复核-测量层与收束\\recompute_layer_exec.py": {
+      "sha256": "4bb3544152985b9e744244264986a9423eeea12ddaa3a64d62e625ee80edf0c3",
+      "bytes": 5350
+    },
+    "15-复核-测量层与收束\\audit_layer_stats.py": {
+      "sha256": "1aab65a146270a605e95c601d7de34e427367b1248563d4b23cc7664dd8b9ec3",
+      "bytes": 6761
+    },
+    "06-背景资料\\paper-全文.md": {
+      "sha256": "cf54f9f22bb847807ef46d549b1df3710b9cba35d74c5e718c605368eb9cd6f0",
+      "bytes": 92150
+    }
+  }
+}

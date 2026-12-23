@@ -1,0 +1,13 @@
+{
+  "sha256": {
+    "online_model3.py": "49a309c5fd59bbc3a64cc82b6fcfa3179e13430b1b0a910eba0f8606baf0a36d",
+    "online_model3.json": "7c7243828e1a8e8bb12b34ec8cdc62ab481fbad455df0a62c01b3dc2ce05a2cc"
+  },
+  "lambda": 1.0002164840698242,
+  "simt_at_s_equals_m": {
+    "samples": 200001,
+    "separate_nonzero": 0,
+    "fused_nonzero": 200001,
+    "max_abs_difference": 1.5258659914252348e-05
+  }
+}

@@ -1,0 +1,27 @@
+# seqlen sweep at B=1, causal, iter=2000 warmup=200, two independent processes per point
+# purpose: measure the host-side floor (GPU work -> 0 as S -> 128) of the custom entry
+# point and of the ATen composite op chain
+C S=128 r=1 :: REALBENCH causal=1 shape=1x128x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.021226
+C S=128 r=2 :: REALBENCH causal=1 shape=1x128x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.021500
+C S=256 r=1 :: REALBENCH causal=1 shape=1x256x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.021460
+C S=256 r=2 :: REALBENCH causal=1 shape=1x256x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.021375
+C S=512 r=1 :: REALBENCH causal=1 shape=1x512x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.021565
+C S=512 r=2 :: REALBENCH causal=1 shape=1x512x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.021911
+C S=1024 r=1 :: REALBENCH causal=1 shape=1x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.029014
+C S=1024 r=2 :: REALBENCH causal=1 shape=1x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.029000
+Dc1 S=128 r=1 :: REALBENCH causal=1 shape=1x128x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.021523
+Dc1 S=128 r=2 :: REALBENCH causal=1 shape=1x128x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.021204
+Dc1 S=256 r=1 :: REALBENCH causal=1 shape=1x256x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.021388
+Dc1 S=256 r=2 :: REALBENCH causal=1 shape=1x256x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.021465
+Dc1 S=512 r=1 :: REALBENCH causal=1 shape=1x512x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.020875
+Dc1 S=512 r=2 :: REALBENCH causal=1 shape=1x512x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.023305
+Dc1 S=1024 r=1 :: REALBENCH causal=1 shape=1x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.029741
+Dc1 S=1024 r=2 :: REALBENCH causal=1 shape=1x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.029745
+E S=128 r=1 :: REALBENCH causal=1 shape=1x128x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.041834
+E S=128 r=2 :: REALBENCH causal=1 shape=1x128x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.042053
+E S=256 r=1 :: REALBENCH causal=1 shape=1x256x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.041251
+E S=256 r=2 :: REALBENCH causal=1 shape=1x256x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.040205
+E S=512 r=1 :: REALBENCH causal=1 shape=1x512x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.056534
+E S=512 r=2 :: REALBENCH causal=1 shape=1x512x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.056663
+E S=1024 r=1 :: REALBENCH causal=1 shape=1x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.041900
+E S=1024 r=2 :: REALBENCH causal=1 shape=1x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.041954

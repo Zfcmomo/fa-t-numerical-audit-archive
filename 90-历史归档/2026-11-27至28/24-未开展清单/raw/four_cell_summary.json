@@ -1,0 +1,50 @@
+{
+  "source": "remote oppscreen/close/{analysis3.json 7c05eac4…, timing3/timing3_ckpt.json 974a5886…, correctness3.json 2403092c…}",
+  "protocol": "whole (cell,variant) list permuted then fully reversed; one process per measurement; iter=2000 warmup=200; 3 sessions x 7 rounds",
+  "keys": 252,
+  "measurements": 504,
+  "position_symmetric": true,
+  "position_all_11_5": true,
+  "variants": {"C": "rowwise-FP32, O+LSE", "Dc1": "residual-TF32, O+LSE",
+               "E": "torch SDPA called from C++, O-only"},
+  "binaries": {"C": "3fec42f47514d8952f5b98d4c00f543fda07595017359cf7decc8774d943b9e0",
+               "Dc1": "44ff1f21d35fdca06838b20708fa2d689b53f92f67781034e37d4b6a7e9094b8",
+               "E": "b3480b352120aba79d7908bf"},
+  "correctness": {
+    "X1": {"C": {"O": 6.441e-04, "LSE": 3.815e-05, "pass": true},
+           "Dc1": {"O": 8.428e-04, "LSE": 8.695e-04, "pass": true},
+           "E": {"O": 6.441e-04, "LSE": null, "pass": true, "contract": "O-only"}},
+    "X2": {"C": {"O": 6.342e-04, "LSE": 1.221e-04, "pass": true},
+           "Dc1": {"O": 8.701e-04, "LSE": 8.636e-04, "pass": true},
+           "E": {"O": 6.342e-04, "LSE": null, "pass": true}},
+    "X3": {"C": {"O": 9.751e-04, "LSE": 3.815e-05, "pass": true},
+           "Dc1": {"O": 1.123e-03, "LSE": 8.695e-04, "pass": true},
+           "E": {"O": 9.751e-04, "LSE": null, "pass": true}},
+    "X4": {"C": {"O": 9.918e-04, "LSE": 1.221e-04, "pass": true},
+           "Dc1": {"O": 1.278e-03, "LSE": 8.636e-04, "pass": true},
+           "E": {"O": 9.918e-04, "LSE": null, "pass": true}}
+  },
+  "timing": {
+    "X1": {"abs_ms": {"C": 0.02897, "Dc1": 0.02970, "E": 0.04165},
+           "Dc1_over_C_pct": -2.4732, "Dc1_over_C_ci": [-2.4920, -2.4540],
+           "oracle_pct": 0.0, "fastest": "C",
+           "C_vs_E_pct": 45.8056, "best_compliant_vs_E_pct": 45.8056},
+    "X2": {"abs_ms": {"C": 0.02896, "Dc1": 0.02828, "E": 0.04160},
+           "Dc1_over_C_pct": 2.3897, "Dc1_over_C_ci": [2.3259, 2.4583],
+           "oracle_pct": 2.3897, "fastest": "Dc1",
+           "C_vs_E_pct": 44.6958, "best_compliant_vs_E_pct": 48.1537},
+    "X3": {"abs_ms": {"C": 0.07244, "Dc1": 0.07572, "E": 0.07243},
+           "Dc1_over_C_pct": -4.4293, "Dc1_over_C_ci": [-4.5181, -4.3503],
+           "oracle_pct": 0.0, "fastest": "C",
+           "C_vs_E_pct": 0.0683, "best_compliant_vs_E_pct": 0.0683},
+    "X4": {"abs_ms": {"C": 0.09984, "Dc1": 0.09623, "E": 0.09956},
+           "Dc1_over_C_pct": 3.7339, "Dc1_over_C_ci": [3.6338, 3.8286],
+           "oracle_pct": 3.7339, "fastest": "Dc1",
+           "C_vs_E_pct": -0.3924, "best_compliant_vs_E_pct": 3.3268}
+  },
+  "notes": [
+    "E 与 C 均为 C++ 进程、同一 CUDA-event 循环、同一输入；E 走 ATen SDPA（自带分配），C 用预分配 out，该差异使 E 偏慢，方向上不利于我们自己",
+    "E 的 O 误差与 C 逐位相同（6.441e-04 / 6.342e-04 …），说明两者都被 FP16 输出舍入主导",
+    "首块与第二块被作废：run_bench 的 it/wu 默认值为 1，timing() 未传，实际只测了单次迭代（0.043–0.049 ms）；修正后为 0.02897 与历史一致"
+  ]
+}

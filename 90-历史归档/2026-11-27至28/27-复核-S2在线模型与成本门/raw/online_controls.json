@@ -1,0 +1,18 @@
+{
+ "note": "transcribed from remote oppscreen/num/online_model.json (sha256 1ad8bbf24d756d421bfd707be06075a249306dadb336202ca908be359227f36b); this file keeps the max_abs LSE of the seven controls; per-case o_max_abs and head relL2 are in the remote original",
+ "constants": {"a": 0.125, "c": 0.1803368777036667, "c_hat": 0.1802978515625,
+               "lam": 1.0002164537, "mma_r1": 12, "mma_r2": 4},
+ "block_order": "descending, n_block = m_block .. 0",
+ "lse_max_abs": {
+  "K1_zero_scores":            {"C": 0.0, "D": 0.0, "Dc1": 0.0, "S1": 0.0, "S2": 0.0},
+  "K2_const_1000_on_grid":     {"C": 0.0, "D": 0.008376, "Dc1": 0.0, "S1": 0.0, "S2": 1.788e-07},
+  "K2b_const_1000p1_off_grid": {"C": 0.0, "D": 0.01219, "Dc1": 1.073e-06, "S1": 0.0, "S2": 5.960e-07},
+  "K3_max_in_last_block":      {"C": 0.0, "D": 0.02022, "Dc1": 0.0, "S1": 0.0, "S2": 7.153e-07},
+  "K3b_max_in_first_block":    {"C": 0.0, "D": 0.006695, "Dc1": 0.0, "S1": 0.0, "S2": 2.384e-07},
+  "K4_grid_boundary":          {"C": 1.856e-06, "D": 0.01338, "Dc1": 3.410e-06, "S1": 1.613e-07, "S2": 8.073e-07},
+  "K5_late_max_rise_off_grid":  {"C": 5.886e-06, "D": 0.009334, "Dc1": 5.886e-06, "S1": 5.886e-06, "S2": 5.824e-06}
+ },
+ "validation": {"Dc1_causal_model": 0.0008692883339245228, "Dc1_causal_dumped": 0.0008695125579833984,
+                "Dc1_noncausal_model": 0.0008631813039965408, "Dc1_noncausal_dumped": 0.0008635520935058594,
+                "C_causal_model": 4.3564406411178425e-06, "C_causal_dumped": 3.814697265625e-05}
+}

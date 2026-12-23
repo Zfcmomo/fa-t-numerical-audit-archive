@@ -1,0 +1,239 @@
+{
+  "expected_keys": 126,
+  "measurements": 252,
+  "results": {
+    "Dc1|api": {
+      "speedup_pct": -2.6693329090267035,
+      "old_first_only_pct": -2.6698196364546036,
+      "latency_change_pct": 2.742540443631938,
+      "per_session_pct": [
+        -2.663927397047414,
+        -2.6609360719681883,
+        -2.683133767254887
+      ],
+      "per_round_pct": [
+        [
+          -2.6539438918900755,
+          -2.692378885018587,
+          -2.690560323069147,
+          -2.667452036351403,
+          -2.6739137751152664,
+          -2.63516583371195,
+          -2.6340593126199185
+        ],
+        [
+          -2.6489397509256163,
+          -2.6875567971458407,
+          -2.6755965402349147,
+          -2.6578017168826906,
+          -2.664131001868086,
+          -2.638797731441744,
+          -2.6537205936795423
+        ],
+        [
+          -2.6922429749284826,
+          -2.6739137751152664,
+          -2.6739587715607915,
+          -2.6910131268933046,
+          -2.684055532183427,
+          -2.702884647749837,
+          -2.6638620109381566
+        ]
+      ],
+      "negative_rounds": 21,
+      "positive_rounds": 0,
+      "leave_one_session_out_pct": [
+        -2.672035552443115,
+        -2.673531055923419,
+        -2.662431745998772
+      ],
+      "fixed_session_round_resampling_95pct": [
+        -2.6766051393592782,
+        -2.6620852338269834
+      ],
+      "hierarchical_session_round_sensitivity_95pct": [
+        -2.6829622351614466,
+        -2.6566407489233157
+      ],
+      "warning": "Only three consecutive session groups; these are not independent-day/population intervals."
+    },
+    "sham|api": {
+      "speedup_pct": 0.0013991466130540465,
+      "old_first_only_pct": -0.0031296259810637155,
+      "latency_change_pct": -0.0013991270372154933,
+      "per_session_pct": [
+        -0.0059280830212512904,
+        0.012103402122807763,
+        -0.0019769809633586226
+      ],
+      "per_round_pct": [
+        [
+          0.008644686111436428,
+          -0.03975799481417131,
+          -0.03284356093344876,
+          -0.01210193285156036,
+          0.006916466377338006,
+          0.0069135973175260546,
+          0.02074796410602708
+        ],
+        [
+          0.012102560556015442,
+          -0.02766203903805664,
+          0.025942131751444115,
+          0.008646629543807016,
+          -0.0017289970088318896,
+          0.04669179953653569,
+          0.02074796410602708
+        ],
+        [
+          -0.015560435000605555,
+          0.0017290269036518424,
+          0.024212237556642258,
+          -0.025935403554877556,
+          -0.00518734978298685,
+          -0.022481625594461537,
+          0.02939904885430611
+        ]
+      ],
+      "negative_rounds": 9,
+      "positive_rounds": 12,
+      "leave_one_session_out_pct": [
+        0.005062962770786537,
+        -0.003952551507085626,
+        0.003087253145255205
+      ],
+      "fixed_session_round_resampling_95pct": [
+        -0.007658387204732451,
+        0.010292052074581058
+      ],
+      "hierarchical_session_round_sensitivity_95pct": [
+        -0.010621849318200085,
+        0.014082424683132864
+      ],
+      "warning": "Only three consecutive session groups; these are not independent-day/population intervals."
+    },
+    "Dc1|graph": {
+      "speedup_pct": -2.2674108297540116,
+      "old_first_only_pct": -2.2713014418800928,
+      "latency_change_pct": 2.320015103461834,
+      "per_session_pct": [
+        -2.27347221825039,
+        -2.2631908566040813,
+        -2.2655691179789583
+      ],
+      "per_round_pct": [
+        [
+          -2.329767715581399,
+          -2.2916883026967145,
+          -2.2292607785104783,
+          -2.2328383009658337,
+          -2.310568036276772,
+          -2.292442212795432,
+          -2.2276842123483465
+        ],
+        [
+          -2.2833105406200755,
+          -2.282954860149533,
+          -2.276464987449145,
+          -2.2572660077204043,
+          -2.243883858233642,
+          -2.253530877873178,
+          -2.2449156209433108
+        ],
+        [
+          -2.3465891392378975,
+          -2.2917676383022996,
+          -2.266313474956283,
+          -2.2347625889317824,
+          -2.2662742382271395,
+          -2.1717670286278357,
+          -2.2814214744421912
+        ]
+      ],
+      "negative_rounds": 21,
+      "positive_rounds": 0,
+      "leave_one_session_out_pct": [
+        -2.2643799945254837,
+        -2.2695207480014643,
+        -2.2683316726270117
+      ],
+      "fixed_session_round_resampling_95pct": [
+        -2.283192270992091,
+        -2.2508708593238684
+      ],
+      "hierarchical_session_round_sensitivity_95pct": [
+        -2.2848590232558386,
+        -2.25041950483058
+      ],
+      "warning": "Only three consecutive session groups; these are not independent-day/population intervals."
+    },
+    "sham|graph": {
+      "speedup_pct": -0.008099588213728269,
+      "old_first_only_pct": -0.01805515821834479,
+      "latency_change_pct": 0.008100244300160889,
+      "per_session_pct": [
+        -0.025809531117172307,
+        0.0037946176687866993,
+        -0.0022814060449399083
+      ],
+      "per_round_pct": [
+        [
+          -0.07614527810735348,
+          -0.02833563560372676,
+          0.007081526068852815,
+          -0.012391354375029806,
+          -0.015942747821162673,
+          -0.09206309863144524,
+          0.03719118037721625
+        ],
+        [
+          -0.010628122010836185,
+          0.005314061005412541,
+          -0.03364677964902141,
+          0.017713222920900936,
+          0.01594274782115157,
+          0.0,
+          0.031880977683318434
+        ],
+        [
+          -0.054905155771245426,
+          -0.003542958370239546,
+          -0.035417035594120794,
+          0.02302311166209048,
+          0.007086293337121852,
+          0.047821466524977645,
+          0.0
+        ]
+      ],
+      "negative_rounds": 10,
+      "positive_rounds": 9,
+      "leave_one_session_out_pct": [
+        0.0007565596646923251,
+        -0.014046160644098766,
+        -0.01100855235183122
+      ],
+      "fixed_session_round_resampling_95pct": [
+        -0.02201298634019267,
+        0.005562628417581844
+      ],
+      "hierarchical_session_round_sensitivity_95pct": [
+        -0.030108191668078006,
+        0.009192041469705883
+      ],
+      "warning": "Only three consecutive session groups; these are not independent-day/population intervals."
+    }
+  },
+  "paired_mode_contrast": {
+    "log_ratio_difference_by_session": [
+      -0.004003388650783741,
+      -0.004077857095029361,
+      -0.004281594568750284
+    ],
+    "warning": "API and Graph use different streams/launch paths; this contrast is not an additive API overhead."
+  },
+  "source_sha256": {
+    "C:\\Users\\Lenovo\\Documents\\deepseek-harness\\default-workspace\\work\\FA-T-\u6bd4\u4f8b\u8c03\u5ea6\u7814\u7a76\\17-\u8bba\u6587\u5b9a\u4f4d\u4e0e\u7814\u7a76\u8def\u7ebf\\layer_recheck\\layer_ckpt.json": "0169599b1f1de94e324e7532d40ad53436ad5bef2ec9b9f00c2e9965e8d6d158",
+    "C:\\Users\\Lenovo\\Documents\\deepseek-harness\\default-workspace\\work\\FA-T-\u6bd4\u4f8b\u8c03\u5ea6\u7814\u7a76\\17-\u8bba\u6587\u5b9a\u4f4d\u4e0e\u7814\u7a76\u8def\u7ebf\\layer_recheck\\layer_summary.json": "d020daf46294805dee9cc94da08a14841a1a5aa7b57280c42408a1e1934450a2"
+  },
+  "scope": "timing arithmetic only; no binary/input/output identity or graph correctness certification"
+}

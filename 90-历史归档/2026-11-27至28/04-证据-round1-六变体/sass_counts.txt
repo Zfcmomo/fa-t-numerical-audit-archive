@@ -1,0 +1,7 @@
+variant                    TF32     FP16     MUFU
+bench-h128-r0-r0              0    17408     4440
+bench-h128-r4-r4            544    17408     4440
+bench-h128-r8-r8           1088    17408     4440
+bench-h64-r0-r0               0    14336     7232
+bench-h64-r12-r4            832    14336     7232
+bench-h64-r16-r16          1792    14336     7232

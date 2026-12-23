@@ -1,0 +1,50 @@
+{
+  "source": "analytic_checks.py (local, exact algebra) + remote oppscreen/hyp/model_ablate.py (sha256 5d822795…) / model_ablate.json (sha256 3bf6c058…)",
+  "constants": {
+    "a": 0.125,
+    "c": 0.1803368777,
+    "ct": 0.1802978516,
+    "a_prime_ct_ln2": 0.1249729475,
+    "a_prime_minus_a": -2.705253e-05,
+    "gamma": 1.0002164537227065
+  },
+  "analytic": {
+    "zero_logits_true": 6.9314718056,
+    "zero_logits_exact0s_rec_ct": 0.0,
+    "zero_logits_exact0s_rec_c": 0.0,
+    "zero_logits_fullscale": 0.0,
+    "zero_logits_temperature_scaled": 0.001500343,
+    "shift": {
+      "1": {"true": 7.056472, "err_rec_ct": -0.000027, "err_rec_c": -0.000000, "predicted": -0.000027053},
+      "100": {"true": 19.431472, "err_rec_ct": -0.002705, "err_rec_c": -0.000004, "predicted": -0.0027053},
+      "1000": {"true": 131.931472, "err_rec_ct": -0.027053, "err_rec_c": 0.000002, "predicted": -0.027053}
+    },
+    "gap_fixed_max_1000": {
+      "0": {"true": 131.931472, "err": 2.4e-06},
+      "1": {"true": 131.870924, "err": 1.506e-05},
+      "10": {"true": 131.490254, "err": 6.263e-05},
+      "100": {"true": 131.238328, "err": 2.39e-06},
+      "500": {"true": 131.238325, "err": 2.38e-06}
+    },
+    "quantization_only": {"1": 2.381e-06, "10": 2.379e-06, "100": 2.38e-06, "500": 2.38e-06}
+  },
+  "ablation": {
+    "amp2": {"c1_LSE": 0.005594, "exact0s_LSE": 0.005593, "fullscale_LSE": 7.591e-06,
+             "c1_vs_exact0s_O": 0.000977, "c1_vs_exact0s_LSE": 5.722e-06, "LSE_elements_differing": 664,
+             "no_fp16_p_LSE_elements_differing": 0},
+    "L1W0G0": {"c1_LSE": 0.01853, "exact0s_LSE": 0.01852, "fullscale_LSE": 2.291e-05,
+               "c1_vs_exact0s_O": 0.000977, "c1_vs_exact0s_LSE": 2.289e-05, "LSE_elements_differing": 806,
+               "no_fp16_p_LSE_elements_differing": 0},
+    "L2W0G2": {"c1_LSE": 0.05377, "exact0s_LSE": 0.05377, "fullscale_LSE": 6.906e-05,
+               "c1_vs_exact0s_O": 0.000977, "c1_vs_exact0s_LSE": 6.104e-05, "LSE_elements_differing": 737,
+               "no_fp16_p_LSE_elements_differing": 0},
+    "T1": {"c1_LSE": 0.02769, "exact0s_LSE": 0.02769, "fullscale_LSE": 1.002e-06,
+           "c1_vs_exact0s_O": 0.0, "c1_vs_exact0s_LSE": 9.537e-07, "LSE_elements_differing": 11,
+           "no_fp16_p_LSE_elements_differing": 0}
+  },
+  "kernel_convention_ablation": {
+    "note": "with the kernel's recovery term (m*c) the same ablation reads 8.50e-4 -> 2.29e-5 (L1W0G0) and 8.63e-4 -> 6.91e-5 (L2W0G2); reviewer's numbers agree",
+    "L1W0G0": {"exact0s_LSE": 8.50e-4, "fullscale_LSE": 2.29e-5},
+    "L2W0G2": {"exact0s_LSE": 8.63e-4, "fullscale_LSE": 6.91e-5}
+  }
+}

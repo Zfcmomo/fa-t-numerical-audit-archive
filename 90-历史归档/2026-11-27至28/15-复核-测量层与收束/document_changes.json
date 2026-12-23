@@ -1,0 +1,12 @@
+{
+  "before_sha256": {
+    "README.md": "791e821c543df4db01f3ea790a651cb44f6ba9f42c856bce50fc65fc43601652",
+    "00-综合研判与研究路线-2026-11-27.md": "54ad63f1426d3297337e297173cb920c09a54292513711e62cd71a714942d45f",
+    "08-实验执行\\证据-因果负结果的测量层核查-2026-11-27.md": "9b784bf1f220a4f2a8728c3d3ccbba6e8db0caae2909423b3a14a1d6dad49203"
+  },
+  "after_sha256": {
+    "README.md": "6bfb8b319843dda3eb9f4e0fa35fadaf735baecd245b06bc70d8f0bf2b00c6de",
+    "00-综合研判与研究路线-2026-11-27.md": "932b3904096027558be8fa5ce0047e9adf5e2e80d5e583dbe9cbb62d5dc849b3",
+    "08-实验执行\\证据-因果负结果的测量层核查-2026-11-27.md": "4b3f6dd5287bb0f9787dc31a76f4e7d7389f96ebb217469e7bf51fcc708ab52a"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "scope": "read-only sources, CPU arithmetic and saved-array comparison; no new GPU work",
+  "files": {
+    "analytic_diagnostics.json": {
+      "sha256": "1e3f9f922635aa2400ee59d12e37cbde7561782ae465500d9891f0e497200e3d",
+      "bytes": 2496
+    },
+    "analytic_diagnostics.py": {
+      "sha256": "a559d8927f53bdf97eaf77db5a37e395d29729f74216a523139833d0e0118051",
+      "bytes": 1609
+    },
+    "audit_cpu.py": {
+      "sha256": "452801440f5a710be8290528e519eb441a7d67b21fa2a7b58568cb4cb93386d2",
+      "bytes": 2595
+    },
+    "collect_remote.py": {
+      "sha256": "8d642e23774b2c44fe515efafa04ae4821d50064609c74a0e5bda9ac5dffba89",
+      "bytes": 989
+    },
+    "compare_outputs_remote.py": {
+      "sha256": "0d8add1d435dbf708d7e2d5d4f6457d8ccf77c732d1bac33ff15563459c885c4",
+      "bytes": 747
+    },
+    "C_E_arrays.json": {
+      "sha256": "c5234bbb941ef6014be4fe1e6abdd659c326fc6b3274beb2d7ae623ecdcad78b",
+      "bytes": 1123
+    },
+    "remote_bundle.json": {
+      "sha256": "bacc4f2bda2f2a1ef4aa07a920f9703dd26580c3ef8b193896999070d92af8bb",
+      "bytes": 100067
+    },
+    "timing_recomputed.json": {
+      "sha256": "1eb2ad91ca0ddcc7b1559ff42cd5c60f278fa023e81124b554e2ec66ffa290cf",
+      "bytes": 6168
+    },
+    "verify_review.py": {
+      "sha256": "27ce8efe4ce2b7bd52ee74b31b2621ec89e75b7f96b59bd7a89f9abaea4e90d3",
+      "bytes": 1942
+    },
+    "复核结论与下一步建议-2026-11-28.md": {
+      "sha256": "79a824422defed233f28566027544a45179e52eeec84467c323e65cfa329227b",
+      "bytes": 12930
+    }
+  }
+}

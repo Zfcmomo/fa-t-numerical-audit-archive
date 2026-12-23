@@ -1,0 +1,2960 @@
+{
+  "tolerances": {
+    "o_max_abs": 0.01,
+    "o_rel_l2": 0.01,
+    "o_row_max": 0.02,
+    "lse_max_abs": 0.01
+  },
+  "numpy": "2.2.5",
+  "executables": {
+    "A": {
+      "path": "/data/home/xuzz/flashattention-t-artifact/1-figure8-main-results/flashattention-t/ampere/cxx-tests/fwd_invariant/build/bench-inv-h64-r0-r0",
+      "sha256": "48afcee075e03e0894f3345890b1df097f8ce05a28754c776ec98f38d53c5f32"
+    },
+    "B": {
+      "path": "/data/home/xuzz/flashattention-t-artifact/1-figure8-main-results/flashattention-t/ampere/cxx-tests/fwd_invariant/build/bench-inv-h64-r12-r4",
+      "sha256": "236828d6ece556e3f82808e37ad9e70ad86d79a45eb817cd1e9be0c85fb4413c"
+    },
+    "C": {
+      "path": "/data/home/xuzz/flashattention-t-artifact/1-figure8-main-results/flashattention-t/ampere/cxx-tests/fwd_invariant/build/bench-inv-h64-r0-r0-exact",
+      "sha256": "99a37982736fc9366b8540365cd34f081e88871396c52830636a365c6222b29f"
+    },
+    "D": {
+      "path": "/data/home/xuzz/flashattention-t-artifact/1-figure8-main-results/flashattention-t/ampere/cxx-tests/fwd_invariant/build/bench-inv-h64-r12-r4-exact",
+      "sha256": "09299dd5c849032712e42e7f9a380bcdabcadc5ccaefc591905e37ee1411d492"
+    }
+  },
+  "cases": {
+    "T1_counterexample": {
+      "b": 1,
+      "s": 1024,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "archived 0/1/1.5/4 constant-V counterexample (A/B must FAIL, C/D must pass)",
+      "input_sha256": {
+        "q": "f31b36cbca6fdd65cbee4ab2146015f1d71ee78a3c35b5ef64bcea9560312a66",
+        "k": "54aab5b91d4353bf350bdd9a91f5623963218307d49804f756ac9ca7c64b0711",
+        "v": "5219b24dfbf3839ead919dbf8fa99ccd462986144970ce8f158dd9bb24874385"
+      },
+      "reference": {
+        "out": "validation/T1_counterexample/reference_out.bin",
+        "lse": "validation/T1_counterexample/reference_lse.bin",
+        "out_sha256": "5e2290c3b28be730f9ee062994f940650073dacff8de973325c2de6486c74107",
+        "lse_sha256": "e8394287b4725735939d84292214c474f09730adafb7491d84d951ab7e7b4e8c"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "8 NWarps=4 scale=0.12500000 B=1 S=1024 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 1024 x 4 x 64 ; lse shape = 1 x 4 x 1024\n[inv] out: numel=262144 nonfinite=0 exact_zero=122880 absum=1.3926400000e+05 absmax=1.0000000000e+00 ; lse: numel=4096 nonfinite=960\n[inv] wrote validation/T1_counterexample/A_out.bin (262144 floats)\n[inv] wrote validation/T1_counterexample/A_lse.bin (4096 floats)\n",
+          "finite": false,
+          "o_max_abs": 1.0,
+          "o_rel_l2": 0.6846531968814576,
+          "o_row_max": 1.0,
+          "o_worst_row": [
+            0,
+            1,
+            0
+          ],
+          "o_rows_over_2e-2": 1920,
+          "lse_max_abs": Infinity,
+          "lse_worst": [
+            0,
+            0,
+            1
+          ],
+          "lse_max_abs_if_layout_hbs": Infinity,
+          "pass": false,
+          "out_sha256": "886d9e9201c16b93b28e408e8fcc674f87a86a0a7ec7ab24fd74a20d16ec293f"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": " NWarps=4 scale=0.12500000 B=1 S=1024 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 1024 x 4 x 64 ; lse shape = 1 x 4 x 1024\n[inv] out: numel=262144 nonfinite=0 exact_zero=122880 absum=1.3926400000e+05 absmax=1.0000000000e+00 ; lse: numel=4096 nonfinite=960\n[inv] wrote validation/T1_counterexample/B_out.bin (262144 floats)\n[inv] wrote validation/T1_counterexample/B_lse.bin (4096 floats)\n",
+          "finite": false,
+          "o_max_abs": 1.0,
+          "o_rel_l2": 0.6846531968814576,
+          "o_row_max": 1.0,
+          "o_worst_row": [
+            0,
+            1,
+            0
+          ],
+          "o_rows_over_2e-2": 1920,
+          "lse_max_abs": Infinity,
+          "lse_worst": [
+            0,
+            0,
+            1
+          ],
+          "lse_max_abs_if_layout_hbs": Infinity,
+          "pass": false,
+          "out_sha256": "886d9e9201c16b93b28e408e8fcc674f87a86a0a7ec7ab24fd74a20d16ec293f"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "ta_n=128 NWarps=4 scale=0.12500000 B=1 S=1024 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 1024 x 4 x 64 ; lse shape = 1 x 4 x 1024\n[inv] out: numel=262144 nonfinite=0 exact_zero=0 absum=2.6214400000e+05 absmax=1.0000000000e+00 ; lse: numel=4096 nonfinite=0\n[inv] wrote validation/T1_counterexample/C_out.bin (262144 floats)\n[inv] wrote validation/T1_counterexample/C_lse.bin (4096 floats)\n",
+          "finite": true,
+          "o_max_abs": 1.1102230246251565e-15,
+          "o_rel_l2": 1.5939645208793383e-16,
+          "o_row_max": 1.1102230246251565e-15,
+          "o_worst_row": [
+            0,
+            343,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 1.18152911454672e-06,
+          "lse_worst": [
+            0,
+            3,
+            56
+          ],
+          "lse_max_abs_if_layout_hbs": 1.18152911454672e-06,
+          "pass": true,
+          "out_sha256": "5e2290c3b28be730f9ee062994f940650073dacff8de973325c2de6486c74107"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "a_n=128 NWarps=4 scale=0.12500000 B=1 S=1024 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 1024 x 4 x 64 ; lse shape = 1 x 4 x 1024\n[inv] out: numel=262144 nonfinite=0 exact_zero=0 absum=2.6214400000e+05 absmax=1.0000000000e+00 ; lse: numel=4096 nonfinite=0\n[inv] wrote validation/T1_counterexample/D_out.bin (262144 floats)\n[inv] wrote validation/T1_counterexample/D_lse.bin (4096 floats)\n",
+          "finite": true,
+          "o_max_abs": 1.1102230246251565e-15,
+          "o_rel_l2": 1.5939645208793383e-16,
+          "o_row_max": 1.1102230246251565e-15,
+          "o_worst_row": [
+            0,
+            343,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.008574466732255814,
+          "lse_worst": [
+            0,
+            0,
+            0
+          ],
+          "lse_max_abs_if_layout_hbs": 0.008574466732255814,
+          "pass": true,
+          "out_sha256": "5e2290c3b28be730f9ee062994f940650073dacff8de973325c2de6486c74107"
+        }
+      }
+    },
+    "T2_s128_v00": {
+      "b": 1,
+      "s": 128,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "non-constant V, standard scale, single block",
+      "input_sha256": {
+        "q": "6e5210eb39bfe4cfbe4aced02590be4f005439aba357e3a4e8e6fdab4931d677",
+        "k": "dea8f6222aadf7ffef1f5573f79de5e8e5d948acf51abeb91ba44b5bcf481ee4",
+        "v": "26b4eca1b8441441f5a5663f3f059e7c58933b89bf26fa8c38d0a0c70d1b90fe"
+      },
+      "reference": {
+        "out": "validation/T2_s128_v00/reference_out.bin",
+        "lse": "validation/T2_s128_v00/reference_lse.bin",
+        "out_sha256": "a484f0a56bbb011f436172281809a1b6caefe17a6428e4fd8875749a90e0788b",
+        "lse_sha256": "b60a454f872e5c285be8038b70889e1afc79c6311f2cf9e47b68a175c22596e4"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "dDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=3.6233933324e+03 absmax=9.5458984375e-01 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T2_s128_v00/A_out.bin (32768 floats)\n[inv] wrote validation/T2_s128_v00/A_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.00032614508235628836,
+          "o_rel_l2": 0.00028888566448947046,
+          "o_row_max": 0.00032614508235628836,
+          "o_worst_row": [
+            0,
+            21,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 7.061078601822146e-07,
+          "lse_worst": [
+            0,
+            0,
+            11
+          ],
+          "lse_max_abs_if_layout_hbs": 7.061078601822146e-07,
+          "pass": true,
+          "out_sha256": "ca9a3e10f3285a49d7a3bcad8dbabf36d637ca021661b68dd9dee5f9e648394f"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "Dim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=3.6220894332e+03 absmax=9.5312500000e-01 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T2_s128_v00/B_out.bin (32768 floats)\n[inv] wrote validation/T2_s128_v00/B_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.002101151316112937,
+          "o_rel_l2": 0.0009241732318736465,
+          "o_row_max": 0.002101151316112937,
+          "o_worst_row": [
+            0,
+            102,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.0019653525435909813,
+          "lse_worst": [
+            0,
+            0,
+            102
+          ],
+          "lse_max_abs_if_layout_hbs": 0.0019653525435909813,
+          "pass": true,
+          "out_sha256": "1ee5192f94dd913d1551487dd31675e25cc18991cb5120795eab45cbb2b64f36"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "dDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=3.6234043924e+03 absmax=9.5458984375e-01 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T2_s128_v00/C_out.bin (32768 floats)\n[inv] wrote validation/T2_s128_v00/C_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.00029407084924126803,
+          "o_rel_l2": 0.0002690350850403034,
+          "o_row_max": 0.00029407084924126803,
+          "o_worst_row": [
+            0,
+            14,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 7.22175338196962e-07,
+          "lse_worst": [
+            0,
+            0,
+            79
+          ],
+          "lse_max_abs_if_layout_hbs": 7.22175338196962e-07,
+          "pass": true,
+          "out_sha256": "37243fea0a6cd88a5c1fc307648b71c830abaf0e60e1bb345e72cde249d26da3"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "Dim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=3.6220573519e+03 absmax=9.5312500000e-01 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T2_s128_v00/D_out.bin (32768 floats)\n[inv] wrote validation/T2_s128_v00/D_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.002101151316112937,
+          "o_rel_l2": 0.0009280840902413427,
+          "o_row_max": 0.002101151316112937,
+          "o_worst_row": [
+            0,
+            102,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.0019653525435909813,
+          "lse_worst": [
+            0,
+            0,
+            102
+          ],
+          "lse_max_abs_if_layout_hbs": 0.0019653525435909813,
+          "pass": true,
+          "out_sha256": "421241e777e876ecbd8e98943c2dc8a1fac008078e156803d62e9e7377ad054f"
+        }
+      }
+    },
+    "T2_s128_v01": {
+      "b": 1,
+      "s": 128,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "non-constant V, standard scale, single block",
+      "input_sha256": {
+        "q": "69c7f9c4be27b9bbaedc73b12080d224f4c8669c128530dc7bc1b1f5b1dde6c0",
+        "k": "edb375b9788a108743a97cfd47ae60dd4496c2992df0a37997b2c6f628c54c2e",
+        "v": "2933d9f5756f38ca0391619fac782608e0417dcbc13192ff95cc590e1aa56575"
+      },
+      "reference": {
+        "out": "validation/T2_s128_v01/reference_out.bin",
+        "lse": "validation/T2_s128_v01/reference_lse.bin",
+        "out_sha256": "2ecdb8b1c331bf288b1b85c46bc3e8bab5c8dccabcef09c246c33420da3319f8",
+        "lse_sha256": "77596b566aa6d1991f975370f9240699d3cf4ac7207c6f0b21aa6c71568babb5"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "dDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=3.8010985969e+03 absmax=9.6093750000e-01 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T2_s128_v01/A_out.bin (32768 floats)\n[inv] wrote validation/T2_s128_v01/A_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.00028912951309323365,
+          "o_rel_l2": 0.00028452288493576946,
+          "o_row_max": 0.00028912951309323365,
+          "o_worst_row": [
+            0,
+            105,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 7.48285120089065e-07,
+          "lse_worst": [
+            0,
+            2,
+            79
+          ],
+          "lse_max_abs_if_layout_hbs": 7.48285120089065e-07,
+          "pass": true,
+          "out_sha256": "84f03719e7fea6ba0fe72a0d2c212b0793d4ceadf54d0dd3fed581ebaf7261b2"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "Dim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=1 absum=3.7998958889e+03 absmax=9.6093750000e-01 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T2_s128_v01/B_out.bin (32768 floats)\n[inv] wrote validation/T2_s128_v01/B_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0009548826649096731,
+          "o_rel_l2": 0.0008035653459840957,
+          "o_row_max": 0.0009548826649096731,
+          "o_worst_row": [
+            0,
+            30,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.0010274045944260735,
+          "lse_worst": [
+            0,
+            3,
+            32
+          ],
+          "lse_max_abs_if_layout_hbs": 0.0010274045944260735,
+          "pass": true,
+          "out_sha256": "8d1ef7cf997620c6607fe30a3acb7109af85047c55f1b824dd962be1071111db"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "dDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=3.8010978673e+03 absmax=9.6093750000e-01 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T2_s128_v01/C_out.bin (32768 floats)\n[inv] wrote validation/T2_s128_v01/C_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.00027510728461088707,
+          "o_rel_l2": 0.00026907840388220395,
+          "o_row_max": 0.00027510728461088707,
+          "o_worst_row": [
+            0,
+            111,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 7.650892204225102e-07,
+          "lse_worst": [
+            0,
+            3,
+            76
+          ],
+          "lse_max_abs_if_layout_hbs": 7.650892204225102e-07,
+          "pass": true,
+          "out_sha256": "4c05528e6a362787c04690c07c54c8ebec02f9a080d83f8510925c3d5c668d74"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "Dim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=3.7999188079e+03 absmax=9.6093750000e-01 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T2_s128_v01/D_out.bin (32768 floats)\n[inv] wrote validation/T2_s128_v01/D_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0009548826649096731,
+          "o_rel_l2": 0.0008006005839195468,
+          "o_row_max": 0.0009548826649096731,
+          "o_worst_row": [
+            0,
+            30,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.0010274045944260735,
+          "lse_worst": [
+            0,
+            3,
+            32
+          ],
+          "lse_max_abs_if_layout_hbs": 0.0010274045944260735,
+          "pass": true,
+          "out_sha256": "7ddd0a00998c499fc227eed3f4719afa806b905a008ecea6fa085502cfdf03d1"
+        }
+      }
+    },
+    "T2_s128_v02": {
+      "b": 1,
+      "s": 128,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "non-constant V, standard scale, single block",
+      "input_sha256": {
+        "q": "3e3f352724fdc633ead92be03e9691a7d346774edf8e2624669d11af47563e67",
+        "k": "0f0e1096477db0ef546de0c83573d64ace26095907d713cc41e5d28649e80e2b",
+        "v": "b779e68c28ad7138e1bc6ff642dd15b82b05a94aba0560e469411923379d27f0"
+      },
+      "reference": {
+        "out": "validation/T2_s128_v02/reference_out.bin",
+        "lse": "validation/T2_s128_v02/reference_lse.bin",
+        "out_sha256": "354d00108c5ff48f89308f0af8b6e32d7e4b94de6f157e12b697b491b68b7a78",
+        "lse_sha256": "df027ac5a999a6cb7eaefdc4404156cc3a5d17823ba33ac5d5e8c256790abb7c"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "dDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=3.8015115746e+03 absmax=8.5595703125e-01 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T2_s128_v02/A_out.bin (32768 floats)\n[inv] wrote validation/T2_s128_v02/A_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.00029215629423917644,
+          "o_rel_l2": 0.0002823056645025151,
+          "o_row_max": 0.00029215629423917644,
+          "o_worst_row": [
+            0,
+            85,
+            2
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 7.11258712371432e-07,
+          "lse_worst": [
+            0,
+            2,
+            0
+          ],
+          "lse_max_abs_if_layout_hbs": 7.11258712371432e-07,
+          "pass": true,
+          "out_sha256": "2d0a009d4ad37098efd463e5b06ed3368b586a4564f2d21dd2657566daa6ef2c"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "Dim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=3.8002378315e+03 absmax=8.5546875000e-01 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T2_s128_v02/B_out.bin (32768 floats)\n[inv] wrote validation/T2_s128_v02/B_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.00201740530645822,
+          "o_rel_l2": 0.0008267796532606809,
+          "o_row_max": 0.00201740530645822,
+          "o_worst_row": [
+            0,
+            127,
+            2
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.001433777055430241,
+          "lse_worst": [
+            0,
+            2,
+            127
+          ],
+          "lse_max_abs_if_layout_hbs": 0.001433777055430241,
+          "pass": true,
+          "out_sha256": "f6e5387f8e470b5f43815d67ff8b6ba73ce6af6712b4ec58f1b4e34a51c10c15"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "dDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=3.8015112967e+03 absmax=8.5595703125e-01 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T2_s128_v02/C_out.bin (32768 floats)\n[inv] wrote validation/T2_s128_v02/C_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0002732466187717053,
+          "o_rel_l2": 0.00026698159579626596,
+          "o_row_max": 0.0002732466187717053,
+          "o_worst_row": [
+            0,
+            112,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 7.370137291573542e-07,
+          "lse_worst": [
+            0,
+            0,
+            120
+          ],
+          "lse_max_abs_if_layout_hbs": 7.370137291573542e-07,
+          "pass": true,
+          "out_sha256": "c45cc25232e6e5bf889c832e7ed59d0a1bdce3254f9f93ef61aa45975c3b43e6"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "Dim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=3.8002167902e+03 absmax=8.5546875000e-01 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T2_s128_v02/D_out.bin (32768 floats)\n[inv] wrote validation/T2_s128_v02/D_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.00201740530645822,
+          "o_rel_l2": 0.0008280136169761464,
+          "o_row_max": 0.00201740530645822,
+          "o_worst_row": [
+            0,
+            127,
+            2
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.001433777055430241,
+          "lse_worst": [
+            0,
+            2,
+            127
+          ],
+          "lse_max_abs_if_layout_hbs": 0.001433777055430241,
+          "pass": true,
+          "out_sha256": "155b20d8364c2cc9921e29b0ac6b683d5c01ecf7369c5c5587074a036dbc8b5f"
+        }
+      }
+    },
+    "T3_rescale_two_blocks": {
+      "b": 1,
+      "s": 256,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "block1 V=0/logit0, block2 V=1/logit2 -> exact O=e^2/(1+e^2), LSE=ln(128(1+e^2))",
+      "input_sha256": {
+        "q": "92784c65773598ca1ee280a0206a4a5d4eaeac61e19efdfe9ee9ff989ffcda91",
+        "k": "429c8959ac113702eb5adec0fbb9a38fb845f8633fe5b636db63b353769543e8",
+        "v": "c61a52f1160ae76d715af2a0a43f3c735e995ddbe9fd57917d827bdadbd0415c"
+      },
+      "reference": {
+        "out": "validation/T3_rescale_two_blocks/reference_out.bin",
+        "lse": "validation/T3_rescale_two_blocks/reference_lse.bin",
+        "out_sha256": "9f192011af005efabdd2a43553ff2ab9beacffa326ad20fdeb55f73f4abf804f",
+        "lse_sha256": "20a18c0c4b1f3c3104b10e03a4c9ef2d20522b653e3a86b52277f61503aec0e6"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "n=128 NWarps=4 scale=0.12500000 B=1 S=256 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 256 x 4 x 64 ; lse shape = 1 x 4 x 256\n[inv] out: numel=65536 nonfinite=0 exact_zero=0 absum=5.7728000000e+04 absmax=8.8085937500e-01 ; lse: numel=1024 nonfinite=0\n[inv] wrote validation/T3_rescale_two_blocks/A_out.bin (65536 floats)\n[inv] wrote validation/T3_rescale_two_blocks/A_lse.bin (1024 floats)\n",
+          "finite": true,
+          "o_max_abs": 6.229702211768551e-05,
+          "o_rel_l2": 7.072800725078003e-05,
+          "o_row_max": 6.229702211768551e-05,
+          "o_worst_row": [
+            0,
+            0,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 1.5755912521342452e-06,
+          "lse_worst": [
+            0,
+            0,
+            0
+          ],
+          "lse_max_abs_if_layout_hbs": 1.5755912521342452e-06,
+          "pass": true,
+          "out_sha256": "84061b63a09dd4652cd0a995d3edfc45cfa0e5876182725a3dccc6e94b0d7fc6"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "=128 NWarps=4 scale=0.12500000 B=1 S=256 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 256 x 4 x 64 ; lse shape = 1 x 4 x 256\n[inv] out: numel=65536 nonfinite=0 exact_zero=0 absum=5.7728000000e+04 absmax=8.8085937500e-01 ; lse: numel=1024 nonfinite=0\n[inv] wrote validation/T3_rescale_two_blocks/B_out.bin (65536 floats)\n[inv] wrote validation/T3_rescale_two_blocks/B_lse.bin (1024 floats)\n",
+          "finite": true,
+          "o_max_abs": 6.229702211768551e-05,
+          "o_rel_l2": 7.072800725078003e-05,
+          "o_row_max": 6.229702211768551e-05,
+          "o_worst_row": [
+            0,
+            0,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.0002872010490158061,
+          "lse_worst": [
+            0,
+            0,
+            0
+          ],
+          "lse_max_abs_if_layout_hbs": 0.0002872010490158061,
+          "pass": true,
+          "out_sha256": "84061b63a09dd4652cd0a995d3edfc45cfa0e5876182725a3dccc6e94b0d7fc6"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "n=128 NWarps=4 scale=0.12500000 B=1 S=256 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 256 x 4 x 64 ; lse shape = 1 x 4 x 256\n[inv] out: numel=65536 nonfinite=0 exact_zero=0 absum=5.7728000000e+04 absmax=8.8085937500e-01 ; lse: numel=1024 nonfinite=0\n[inv] wrote validation/T3_rescale_two_blocks/C_out.bin (65536 floats)\n[inv] wrote validation/T3_rescale_two_blocks/C_lse.bin (1024 floats)\n",
+          "finite": true,
+          "o_max_abs": 6.229702211768551e-05,
+          "o_rel_l2": 7.072800725078003e-05,
+          "o_row_max": 6.229702211768551e-05,
+          "o_worst_row": [
+            0,
+            0,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 1.5755912521342452e-06,
+          "lse_worst": [
+            0,
+            0,
+            0
+          ],
+          "lse_max_abs_if_layout_hbs": 1.5755912521342452e-06,
+          "pass": true,
+          "out_sha256": "84061b63a09dd4652cd0a995d3edfc45cfa0e5876182725a3dccc6e94b0d7fc6"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "=128 NWarps=4 scale=0.12500000 B=1 S=256 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 256 x 4 x 64 ; lse shape = 1 x 4 x 256\n[inv] out: numel=65536 nonfinite=0 exact_zero=0 absum=5.7728000000e+04 absmax=8.8085937500e-01 ; lse: numel=1024 nonfinite=0\n[inv] wrote validation/T3_rescale_two_blocks/D_out.bin (65536 floats)\n[inv] wrote validation/T3_rescale_two_blocks/D_lse.bin (1024 floats)\n",
+          "finite": true,
+          "o_max_abs": 6.229702211768551e-05,
+          "o_rel_l2": 7.072800725078003e-05,
+          "o_row_max": 6.229702211768551e-05,
+          "o_worst_row": [
+            0,
+            0,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.0002872010490158061,
+          "lse_worst": [
+            0,
+            0,
+            0
+          ],
+          "lse_max_abs_if_layout_hbs": 0.0002872010490158061,
+          "pass": true,
+          "out_sha256": "84061b63a09dd4652cd0a995d3edfc45cfa0e5876182725a3dccc6e94b0d7fc6"
+        }
+      },
+      "analytic": {
+        "O_expected": 0.8807970779778824,
+        "LSE_expected": 6.97895827496259,
+        "ref_O_row0": 0.8807970779778823,
+        "ref_LSE_row0": 6.97895827496259
+      }
+    },
+    "T4_s1024_v00": {
+      "b": 1,
+      "s": 1024,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "non-constant V, 8 KV blocks",
+      "input_sha256": {
+        "q": "20c54a1f2e49afca54d5d0dd7314cfbbd34f8490bc01509f1958e5ec4ae9d953",
+        "k": "199ede68f09d1b487f82aa1506573c9b55d4175b7ebaf5219bd62c7f192691d4",
+        "v": "6d22df8f492c9732e28f5d0c28ab000baba765b2deb040523bd56773cfe8f9bd"
+      },
+      "reference": {
+        "out": "validation/T4_s1024_v00/reference_out.bin",
+        "lse": "validation/T4_s1024_v00/reference_lse.bin",
+        "out_sha256": "ce21fe1192febe7388910d0dbc96c2b4df59166e4ccc844a4a47835da7b871b5",
+        "lse_sha256": "d52176b21b604634c794e4ebeb78714054ccccccdc63a142b23e6b11b5650967"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "ta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=1024 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 1024 x 4 x 64 ; lse shape = 1 x 4 x 1024\n[inv] out: numel=262144 nonfinite=0 exact_zero=0 absum=1.0745711687e+04 absmax=3.3007812500e-01 ; lse: numel=4096 nonfinite=0\n[inv] wrote validation/T4_s1024_v00/A_out.bin (262144 floats)\n[inv] wrote validation/T4_s1024_v00/A_lse.bin (4096 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.00011629506286897628,
+          "o_rel_l2": 0.0002891236477409721,
+          "o_row_max": 0.00011629506286897628,
+          "o_worst_row": [
+            0,
+            993,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 1.1070536265478381e-06,
+          "lse_worst": [
+            0,
+            1,
+            203
+          ],
+          "lse_max_abs_if_layout_hbs": 1.1070536265478381e-06,
+          "pass": true,
+          "out_sha256": "ec73621896ea2f75901848530ef4b58d50cfffc319586d86ec7baf5ef0019ca6"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "a_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=1024 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 1024 x 4 x 64 ; lse shape = 1 x 4 x 1024\n[inv] out: numel=262144 nonfinite=0 exact_zero=0 absum=1.0743842101e+04 absmax=3.3007812500e-01 ; lse: numel=4096 nonfinite=0\n[inv] wrote validation/T4_s1024_v00/B_out.bin (262144 floats)\n[inv] wrote validation/T4_s1024_v00/B_lse.bin (4096 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0009002280397386597,
+          "o_rel_l2": 0.0007832576375047355,
+          "o_row_max": 0.0009002280397386597,
+          "o_worst_row": [
+            0,
+            784,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.0005548726748330068,
+          "lse_worst": [
+            0,
+            3,
+            868
+          ],
+          "lse_max_abs_if_layout_hbs": 0.0005548726748330068,
+          "pass": true,
+          "out_sha256": "8562d554ca2ec0fd9690ea80db0c8d8e95d212a22bb6265013c9a7a584e25502"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "ta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=1024 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 1024 x 4 x 64 ; lse shape = 1 x 4 x 1024\n[inv] out: numel=262144 nonfinite=0 exact_zero=0 absum=1.0745708634e+04 absmax=3.3007812500e-01 ; lse: numel=4096 nonfinite=0\n[inv] wrote validation/T4_s1024_v00/C_out.bin (262144 floats)\n[inv] wrote validation/T4_s1024_v00/C_lse.bin (4096 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.00011629506286897628,
+          "o_rel_l2": 0.0002785391575208887,
+          "o_row_max": 0.00011629506286897628,
+          "o_worst_row": [
+            0,
+            993,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 1.2170124676913474e-06,
+          "lse_worst": [
+            0,
+            0,
+            275
+          ],
+          "lse_max_abs_if_layout_hbs": 1.2170124676913474e-06,
+          "pass": true,
+          "out_sha256": "cbda4584546cbba317d77811be6d9b1e833dd9b2badcdd6e056797879b2a515a"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "a_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=1024 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 1024 x 4 x 64 ; lse shape = 1 x 4 x 1024\n[inv] out: numel=262144 nonfinite=0 exact_zero=0 absum=1.0743842628e+04 absmax=3.3007812500e-01 ; lse: numel=4096 nonfinite=0\n[inv] wrote validation/T4_s1024_v00/D_out.bin (262144 floats)\n[inv] wrote validation/T4_s1024_v00/D_lse.bin (4096 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0009002280397386597,
+          "o_rel_l2": 0.0007799599234666745,
+          "o_row_max": 0.0009002280397386597,
+          "o_worst_row": [
+            0,
+            784,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.0005548726748330068,
+          "lse_worst": [
+            0,
+            3,
+            868
+          ],
+          "lse_max_abs_if_layout_hbs": 0.0005548726748330068,
+          "pass": true,
+          "out_sha256": "70ecfec9143b1d19609e2118b1ee770610f6134ad3e4aba716a2f15d6434aac2"
+        }
+      }
+    },
+    "T4_s1024_v01": {
+      "b": 1,
+      "s": 1024,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "non-constant V, 8 KV blocks",
+      "input_sha256": {
+        "q": "81c12fe00d5d3aa6bc1daa351f2d2384b2404300ea2fdc5cc8bf9935520ded05",
+        "k": "0cf499369ea533139f17e3efdae945d8824f0cec9fb7a61399fb9e425f6f4f50",
+        "v": "a83ee721a4069583fee934d9878b3da5102ecaf6a1136961843e168163b60075"
+      },
+      "reference": {
+        "out": "validation/T4_s1024_v01/reference_out.bin",
+        "lse": "validation/T4_s1024_v01/reference_lse.bin",
+        "out_sha256": "f9948d2dd93c96c12fe042fbbb63bc8c3513b28eee809f3b14b20d916d5416f0",
+        "lse_sha256": "fec689885df726fefa8ac5727a66942503e42844242bdf8ce0e92a7fd1e176dd"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "ta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=1024 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 1024 x 4 x 64 ; lse shape = 1 x 4 x 1024\n[inv] out: numel=262144 nonfinite=0 exact_zero=0 absum=1.0724284765e+04 absmax=4.7949218750e-01 ; lse: numel=4096 nonfinite=0\n[inv] wrote validation/T4_s1024_v01/A_out.bin (262144 floats)\n[inv] wrote validation/T4_s1024_v01/A_lse.bin (4096 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0001227540754380474,
+          "o_rel_l2": 0.0002878196163592829,
+          "o_row_max": 0.0001227540754380474,
+          "o_worst_row": [
+            0,
+            712,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 1.0613006438120465e-06,
+          "lse_worst": [
+            0,
+            3,
+            371
+          ],
+          "lse_max_abs_if_layout_hbs": 1.0613006438120465e-06,
+          "pass": true,
+          "out_sha256": "119bebea5eec9c7eb340a78c44f70048014e60796662652166f633aa61afa19b"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "a_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=1024 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 1024 x 4 x 64 ; lse shape = 1 x 4 x 1024\n[inv] out: numel=262144 nonfinite=0 exact_zero=0 absum=1.0722533825e+04 absmax=4.7949218750e-01 ; lse: numel=4096 nonfinite=0\n[inv] wrote validation/T4_s1024_v01/B_out.bin (262144 floats)\n[inv] wrote validation/T4_s1024_v01/B_lse.bin (4096 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0006168724259020819,
+          "o_rel_l2": 0.0007396680078697548,
+          "o_row_max": 0.0006168724259020819,
+          "o_worst_row": [
+            0,
+            446,
+            1
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.00040854077177598924,
+          "lse_worst": [
+            0,
+            2,
+            931
+          ],
+          "lse_max_abs_if_layout_hbs": 0.00040854077177598924,
+          "pass": true,
+          "out_sha256": "b48ce5d18a2bc8cd91491e538b47dbafb6dccb931b4b85bc9c1c92199fb639cc"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "ta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=1024 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 1024 x 4 x 64 ; lse shape = 1 x 4 x 1024\n[inv] out: numel=262144 nonfinite=0 exact_zero=0 absum=1.0724278295e+04 absmax=4.7949218750e-01 ; lse: numel=4096 nonfinite=0\n[inv] wrote validation/T4_s1024_v01/C_out.bin (262144 floats)\n[inv] wrote validation/T4_s1024_v01/C_lse.bin (4096 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0001227540754380474,
+          "o_rel_l2": 0.0002773209514890027,
+          "o_row_max": 0.0001227540754380474,
+          "o_worst_row": [
+            0,
+            712,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 1.130071868971072e-06,
+          "lse_worst": [
+            0,
+            3,
+            925
+          ],
+          "lse_max_abs_if_layout_hbs": 1.130071868971072e-06,
+          "pass": true,
+          "out_sha256": "2ee5d1264610b4b9b75350097db0a5bc5571d1874730abdec8e1894e9a3a61a4"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "a_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=1024 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 1024 x 4 x 64 ; lse shape = 1 x 4 x 1024\n[inv] out: numel=262144 nonfinite=0 exact_zero=0 absum=1.0722530319e+04 absmax=4.7949218750e-01 ; lse: numel=4096 nonfinite=0\n[inv] wrote validation/T4_s1024_v01/D_out.bin (262144 floats)\n[inv] wrote validation/T4_s1024_v01/D_lse.bin (4096 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0006168724259020819,
+          "o_rel_l2": 0.0007361359648898644,
+          "o_row_max": 0.0006168724259020819,
+          "o_worst_row": [
+            0,
+            446,
+            1
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.0004080639346177861,
+          "lse_worst": [
+            0,
+            2,
+            931
+          ],
+          "lse_max_abs_if_layout_hbs": 0.0004080639346177861,
+          "pass": true,
+          "out_sha256": "6469dfa77b0a9ae63fe045d7fa3e86c773daef408e62b31fc93d350b824e8a1c"
+        }
+      }
+    },
+    "T4_s1024_v02": {
+      "b": 1,
+      "s": 1024,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "non-constant V, 8 KV blocks",
+      "input_sha256": {
+        "q": "9de2b6f4928d3d4cb43b894f33fc1964c18cc3f1a6bb34a72e1726f8425cb3a2",
+        "k": "91812c401f7f093c5b258ba6582466ad87829ac2e977d24925bbfe113bfc5e3d",
+        "v": "970e4dbd2907f1b854d7f0852de345f9761c04ba9f57612ae74628f4ec988ec9"
+      },
+      "reference": {
+        "out": "validation/T4_s1024_v02/reference_out.bin",
+        "lse": "validation/T4_s1024_v02/reference_lse.bin",
+        "out_sha256": "923faee37a4cbb53dfd182f1c21dcd1991e6760b01193e748c8d441fdf37e61d",
+        "lse_sha256": "b4ddddda909485ccf306cc8d99a6b42ff6dba577dabeaca6b4439b707e05fda1"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "ta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=1024 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 1024 x 4 x 64 ; lse shape = 1 x 4 x 1024\n[inv] out: numel=262144 nonfinite=0 exact_zero=0 absum=1.0731683530e+04 absmax=2.6782226562e-01 ; lse: numel=4096 nonfinite=0\n[inv] wrote validation/T4_s1024_v02/A_out.bin (262144 floats)\n[inv] wrote validation/T4_s1024_v02/A_lse.bin (4096 floats)\n",
+          "finite": true,
+          "o_max_abs": 9.340742701663407e-05,
+          "o_rel_l2": 0.00028849572854556355,
+          "o_row_max": 9.340742701663407e-05,
+          "o_worst_row": [
+            0,
+            344,
+            2
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 1.0283049292070245e-06,
+          "lse_worst": [
+            0,
+            0,
+            300
+          ],
+          "lse_max_abs_if_layout_hbs": 1.0283049292070245e-06,
+          "pass": true,
+          "out_sha256": "7ea8df94eb68d736a086de6361a9025f8d23e3644d95f06c75ff866daea3b6af"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "a_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=1024 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 1024 x 4 x 64 ; lse shape = 1 x 4 x 1024\n[inv] out: numel=262144 nonfinite=0 exact_zero=0 absum=1.0729931386e+04 absmax=2.6782226562e-01 ; lse: numel=4096 nonfinite=0\n[inv] wrote validation/T4_s1024_v02/B_out.bin (262144 floats)\n[inv] wrote validation/T4_s1024_v02/B_lse.bin (4096 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0010810389147508925,
+          "o_rel_l2": 0.0007551897681663862,
+          "o_row_max": 0.0010810389147508925,
+          "o_worst_row": [
+            0,
+            171,
+            2
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.0006102858214553919,
+          "lse_worst": [
+            0,
+            1,
+            457
+          ],
+          "lse_max_abs_if_layout_hbs": 0.0006102858214553919,
+          "pass": true,
+          "out_sha256": "200205db1273e8ca87db7b4e3b147e1745c15ce182638aa84c72252ea586d45c"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "ta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=1024 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 1024 x 4 x 64 ; lse shape = 1 x 4 x 1024\n[inv] out: numel=262144 nonfinite=0 exact_zero=0 absum=1.0731679607e+04 absmax=2.6782226562e-01 ; lse: numel=4096 nonfinite=0\n[inv] wrote validation/T4_s1024_v02/C_out.bin (262144 floats)\n[inv] wrote validation/T4_s1024_v02/C_lse.bin (4096 floats)\n",
+          "finite": true,
+          "o_max_abs": 8.946989124811178e-05,
+          "o_rel_l2": 0.00027762581671785436,
+          "o_row_max": 8.946989124811178e-05,
+          "o_worst_row": [
+            0,
+            905,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 1.2261468036456336e-06,
+          "lse_worst": [
+            0,
+            1,
+            418
+          ],
+          "lse_max_abs_if_layout_hbs": 1.2261468036456336e-06,
+          "pass": true,
+          "out_sha256": "f34a088002cb5357414438c81de309d1d2fd6ad090d3e67d82fbdb07fafd9449"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "a_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=1024 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 1024 x 4 x 64 ; lse shape = 1 x 4 x 1024\n[inv] out: numel=262144 nonfinite=0 exact_zero=1 absum=1.0729927852e+04 absmax=2.6782226562e-01 ; lse: numel=4096 nonfinite=0\n[inv] wrote validation/T4_s1024_v02/D_out.bin (262144 floats)\n[inv] wrote validation/T4_s1024_v02/D_lse.bin (4096 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0010810389147508925,
+          "o_rel_l2": 0.0007521312490256645,
+          "o_row_max": 0.0010810389147508925,
+          "o_worst_row": [
+            0,
+            171,
+            2
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.0006102858214553919,
+          "lse_worst": [
+            0,
+            1,
+            457
+          ],
+          "lse_max_abs_if_layout_hbs": 0.0006102858214553919,
+          "pass": true,
+          "out_sha256": "9a3dc8c1b4f85cc836fabd6b3e7483bb267de92c4fc41e0900401567611e1029"
+        }
+      }
+    },
+    "T5_b2_mixed": {
+      "b": 2,
+      "s": 128,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "batch0 standard, batch1 q,k x4 (logits x16); batch indexing + checker coverage",
+      "input_sha256": {
+        "q": "58237b076e564dd4019fa06908b366bccc06548b9696d38b7ddc2d391446e66b",
+        "k": "a990caf53efffb2dfdca89e2f2f0529285ee939c9d03c3b6eb18523fe2224e2e",
+        "v": "57cf02dd322d523be38fb945cf405d932702c6d7e7c9b268eb9c97ebd65aed66"
+      },
+      "reference": {
+        "out": "validation/T5_b2_mixed/reference_out.bin",
+        "lse": "validation/T5_b2_mixed/reference_lse.bin",
+        "out_sha256": "55bf11d6050df869e83042db3e97d638f1dd9002aa35e1aabdaeede27ff1f8bf",
+        "lse_sha256": "e8c69b69b61c22dd4287fb4c524e196a868202370fea57b227ebee516164be49"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "4 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=2 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 2 x 128 x 4 x 64 ; lse shape = 2 x 4 x 128\n[inv] out: numel=65536 nonfinite=0 exact_zero=13248 absum=1.8840434981e+04 absmax=4.7460937500e+00 ; lse: numel=1024 nonfinite=0\n[inv] wrote validation/T5_b2_mixed/A_out.bin (65536 floats)\n[inv] wrote validation/T5_b2_mixed/A_lse.bin (1024 floats)\n",
+          "finite": true,
+          "o_max_abs": 4.186779520776199,
+          "o_rel_l2": 0.6038875477360284,
+          "o_row_max": 4.186779520776199,
+          "o_worst_row": [
+            1,
+            77,
+            2
+          ],
+          "o_rows_over_2e-2": 300,
+          "lse_max_abs": 1.9358472542307936e-05,
+          "lse_worst": [
+            1,
+            1,
+            4
+          ],
+          "lse_max_abs_if_layout_hbs": 69.92727037612354,
+          "pass": false,
+          "out_sha256": "878cffc86a8dc119d1119a866d7dd0f1e87da9a8bee8e9f6f15082beae2ab570"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": " cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=2 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 2 x 128 x 4 x 64 ; lse shape = 2 x 4 x 128\n[inv] out: numel=65536 nonfinite=0 exact_zero=13248 absum=1.8828243898e+04 absmax=4.8984375000e+00 ; lse: numel=1024 nonfinite=0\n[inv] wrote validation/T5_b2_mixed/B_out.bin (65536 floats)\n[inv] wrote validation/T5_b2_mixed/B_lse.bin (1024 floats)\n",
+          "finite": true,
+          "o_max_abs": 4.186779520776199,
+          "o_rel_l2": 0.6045440251838544,
+          "o_row_max": 4.186779520776199,
+          "o_worst_row": [
+            1,
+            77,
+            2
+          ],
+          "o_rows_over_2e-2": 305,
+          "lse_max_abs": 0.06323751807241251,
+          "lse_worst": [
+            1,
+            1,
+            91
+          ],
+          "lse_max_abs_if_layout_hbs": 69.92749210540211,
+          "pass": false,
+          "out_sha256": "9ba06bc1f6fa8efde9106101c7f49312983e9563136a3c80018d7f88ddbe612e"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "im=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=2 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 2 x 128 x 4 x 64 ; lse shape = 2 x 4 x 128\n[inv] out: numel=65536 nonfinite=0 exact_zero=0 absum=2.7567148699e+04 absmax=4.3281250000e+00 ; lse: numel=1024 nonfinite=0\n[inv] wrote validation/T5_b2_mixed/C_out.bin (65536 floats)\n[inv] wrote validation/T5_b2_mixed/C_lse.bin (1024 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0009884615808113395,
+          "o_rel_l2": 0.00018381226734846018,
+          "o_row_max": 0.0009884615808113395,
+          "o_worst_row": [
+            1,
+            113,
+            1
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 1.9358472542307936e-05,
+          "lse_worst": [
+            1,
+            1,
+            4
+          ],
+          "lse_max_abs_if_layout_hbs": 69.92727037612354,
+          "pass": true,
+          "out_sha256": "8bed16c8ea8acfc1a77ad13ffe5abe29936eb6806c600ea5151edd9dea1d5289"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "m=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=2 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 2 x 128 x 4 x 64 ; lse shape = 2 x 4 x 128\n[inv] out: numel=65536 nonfinite=0 exact_zero=0 absum=2.7565269938e+04 absmax=4.3281250000e+00 ; lse: numel=1024 nonfinite=0\n[inv] wrote validation/T5_b2_mixed/D_out.bin (65536 floats)\n[inv] wrote validation/T5_b2_mixed/D_lse.bin (1024 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.04440668311512863,
+          "o_rel_l2": 0.0027840265942962986,
+          "o_row_max": 0.04440668311512863,
+          "o_worst_row": [
+            1,
+            37,
+            0
+          ],
+          "o_rows_over_2e-2": 15,
+          "lse_max_abs": 0.06323751807241251,
+          "lse_worst": [
+            1,
+            1,
+            91
+          ],
+          "lse_max_abs_if_layout_hbs": 69.92749210540211,
+          "pass": false,
+          "out_sha256": "fb1a490e38b3ca49217f7dc4ff4c43c8a28b3f50e8ab02fa39e26469e4203932"
+        }
+      }
+    },
+    "T6_row00": {
+      "b": 1,
+      "s": 128,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "marked row 0 (r%16=0) gets a distinct Q; tests the 16-row grouping",
+      "input_sha256": {
+        "q": "b49789ffdb06bfa7a912c002694d55dc376d239b6c90c6831459db9e9286f0bc",
+        "k": "5e92851e5895a3a7229ac1674cc5690650c0edad081ef5ae9ccb38c75c63b879",
+        "v": "daec892a1bf5c5769b4730426e35996108b880d87f1b1590f66dd90f15561456"
+      },
+      "reference": {
+        "out": "validation/T6_row00/reference_out.bin",
+        "lse": "validation/T6_row00/reference_lse.bin",
+        "out_sha256": "c7fd3b6eb8d1995012b65de1f5d864b83f14c7b95eed0786369c31f7129d4eec",
+        "lse_sha256": "2a25b0b7901ff3e31f9a56f645f27147476df99be1141c17733f13c171884feb"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.5116063149e+03 absmax=1.5087890625e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row00/A_out.bin (32768 floats)\n[inv] wrote validation/T6_row00/A_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0015928447246551514,
+          "o_rel_l2": 0.0009721655146079175,
+          "o_row_max": 0.0015928447246551514,
+          "o_worst_row": [
+            0,
+            1,
+            1
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 9.6700689677931e-07,
+          "lse_worst": [
+            0,
+            1,
+            1
+          ],
+          "lse_max_abs_if_layout_hbs": 9.6700689677931e-07,
+          "pass": true,
+          "out_sha256": "4cebf953c6b5df0bfa152cb6d6ce2c49924606d706d251ef0ad031ca2056088f"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.5115418236e+03 absmax=1.5087890625e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row00/B_out.bin (32768 floats)\n[inv] wrote validation/T6_row00/B_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0036533456340728243,
+          "o_rel_l2": 0.0012498409020021077,
+          "o_row_max": 0.0036533456340728243,
+          "o_worst_row": [
+            0,
+            0,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.005145303912836852,
+          "lse_worst": [
+            0,
+            1,
+            0
+          ],
+          "lse_max_abs_if_layout_hbs": 0.005145303912836852,
+          "pass": true,
+          "out_sha256": "0addce3cdb078be88acd41e0ed7ba217482c37e80556fa51855f365e361ba1fe"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.5111403222e+03 absmax=1.5087890625e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row00/C_out.bin (32768 floats)\n[inv] wrote validation/T6_row00/C_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0005612906841392373,
+          "o_rel_l2": 0.00020858200179281548,
+          "o_row_max": 0.0005612906841392373,
+          "o_worst_row": [
+            0,
+            0,
+            1
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 8.766696968365295e-07,
+          "lse_worst": [
+            0,
+            2,
+            0
+          ],
+          "lse_max_abs_if_layout_hbs": 8.766696968365295e-07,
+          "pass": true,
+          "out_sha256": "319928516d79d297127fe7a68dd7e8c1a6db9f92f766a7bf22d21d63862f81cc"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.5110758309e+03 absmax=1.5087890625e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row00/D_out.bin (32768 floats)\n[inv] wrote validation/T6_row00/D_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0036533456340728243,
+          "o_rel_l2": 0.0008127133221477687,
+          "o_row_max": 0.0036533456340728243,
+          "o_worst_row": [
+            0,
+            0,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.005145303912836852,
+          "lse_worst": [
+            0,
+            1,
+            0
+          ],
+          "lse_max_abs_if_layout_hbs": 0.005145303912836852,
+          "pass": true,
+          "out_sha256": "73081ab83b48796a3eb60256940ff55132881ddc7a080f9be267f6bd46b5a613"
+        }
+      }
+    },
+    "T6_row01": {
+      "b": 1,
+      "s": 128,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "marked row 1 (r%16=1) gets a distinct Q; tests the 16-row grouping",
+      "input_sha256": {
+        "q": "7e989d390661be0b4ece6d69a4c36540d913dae87b21e2b3a41419fc06ab33d8",
+        "k": "8fd907d01c0aa0d49fb4a5906736ae804bba11e538e29128b9d50274f2c65cb5",
+        "v": "0d4e4f165f509d5b246a99be93970f88cfa70803350479a7af790154fc7da4c7"
+      },
+      "reference": {
+        "out": "validation/T6_row01/reference_out.bin",
+        "lse": "validation/T6_row01/reference_lse.bin",
+        "out_sha256": "bd79d2e04b86074b5dec932e3ed9b956dac1ebc0da81c61e0075b1ef6af6e222",
+        "lse_sha256": "ff23e10bc3fa28ad91ffe838148550313e2b7eb8b3267d9e31940cb90157be83"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3778203110e+03 absmax=1.7519531250e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row01/A_out.bin (32768 floats)\n[inv] wrote validation/T6_row01/A_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0006134580395751321,
+          "o_rel_l2": 0.0002519852134008217,
+          "o_row_max": 0.0006134580395751321,
+          "o_worst_row": [
+            0,
+            1,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 9.6700689677931e-07,
+          "lse_worst": [
+            0,
+            2,
+            0
+          ],
+          "lse_max_abs_if_layout_hbs": 9.6700689677931e-07,
+          "pass": true,
+          "out_sha256": "56afff87e383f896982d26c6e8e277c5dc82f2f789ecc39145e4e814344e402f"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3777316250e+03 absmax=1.7500000000e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row01/B_out.bin (32768 floats)\n[inv] wrote validation/T6_row01/B_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.007184584077674583,
+          "o_rel_l2": 0.0013573578232623374,
+          "o_row_max": 0.007184584077674583,
+          "o_worst_row": [
+            0,
+            1,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.005488022847966789,
+          "lse_worst": [
+            0,
+            0,
+            1
+          ],
+          "lse_max_abs_if_layout_hbs": 0.005488022847966789,
+          "pass": true,
+          "out_sha256": "53b79278c22c27c4f2a8d2519e2936ef9ad43fffb70811fb43205b0b91735f07"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3777819724e+03 absmax=1.7519531250e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row01/C_out.bin (32768 floats)\n[inv] wrote validation/T6_row01/C_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0006134580395751321,
+          "o_rel_l2": 0.00023419073564611144,
+          "o_row_max": 0.0006134580395751321,
+          "o_worst_row": [
+            0,
+            1,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 3.728429511795639e-07,
+          "lse_worst": [
+            0,
+            0,
+            1
+          ],
+          "lse_max_abs_if_layout_hbs": 3.728429511795639e-07,
+          "pass": true,
+          "out_sha256": "bad690a0a0a7ecea68f1db5378f1cdb5d7a4fb7ae89f506141e8ce4ecef3de37"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3776932864e+03 absmax=1.7500000000e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row01/D_out.bin (32768 floats)\n[inv] wrote validation/T6_row01/D_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.007184584077674583,
+          "o_rel_l2": 0.0013541672766912071,
+          "o_row_max": 0.007184584077674583,
+          "o_worst_row": [
+            0,
+            1,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.005488022847966789,
+          "lse_worst": [
+            0,
+            0,
+            1
+          ],
+          "lse_max_abs_if_layout_hbs": 0.005488022847966789,
+          "pass": true,
+          "out_sha256": "fb37f20bb0fa556b586355ed9888f99a91436577f022057a398a9a2b3f3a34e5"
+        }
+      }
+    },
+    "T6_row02": {
+      "b": 1,
+      "s": 128,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "marked row 2 (r%16=2) gets a distinct Q; tests the 16-row grouping",
+      "input_sha256": {
+        "q": "4536fd820f1bfc2046c8fad4e9d3f7de41942795c64edbec2f2aa3119b79d738",
+        "k": "77357eda3f0bab1f2dc4600281ddcee6e178dd7e092ea507cb3cbfdb94cb6407",
+        "v": "544bdf7536f992e509877b781c8131c147aed8c5c49a21257907fade881ed23b"
+      },
+      "reference": {
+        "out": "validation/T6_row02/reference_out.bin",
+        "lse": "validation/T6_row02/reference_lse.bin",
+        "out_sha256": "c3b8dee321140dafb4af641daaf23a6ca9b018075dc6fede3e255f5c2679a783",
+        "lse_sha256": "d7aa08a7d72695a78ba2b9c93d355f1f3b14c6c6801d7edd980887f9131fb76a"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3516593612e+03 absmax=2.1914062500e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row02/A_out.bin (32768 floats)\n[inv] wrote validation/T6_row02/A_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0008828652258570102,
+          "o_rel_l2": 0.00025070638641756896,
+          "o_row_max": 0.0008828652258570102,
+          "o_worst_row": [
+            0,
+            2,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 9.6700689677931e-07,
+          "lse_worst": [
+            0,
+            3,
+            0
+          ],
+          "lse_max_abs_if_layout_hbs": 9.6700689677931e-07,
+          "pass": true,
+          "out_sha256": "7e4a63832718325da2f6e8aff852d653cda64105a7a702115218b2c55fb856e8"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3516587871e+03 absmax=2.1933593750e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row02/B_out.bin (32768 floats)\n[inv] wrote validation/T6_row02/B_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.00283599022585701,
+          "o_rel_l2": 0.000735202787643934,
+          "o_row_max": 0.00283599022585701,
+          "o_worst_row": [
+            0,
+            2,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.005143612156084387,
+          "lse_worst": [
+            0,
+            1,
+            2
+          ],
+          "lse_max_abs_if_layout_hbs": 0.005143612156084387,
+          "pass": true,
+          "out_sha256": "f4f4fbab13c75d471c79699a98d944a7239e7a3d8bc17cef328012e5d483c9cb"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3516942586e+03 absmax=2.1914062500e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row02/C_out.bin (32768 floats)\n[inv] wrote validation/T6_row02/C_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0008828652258570102,
+          "o_rel_l2": 0.00022146705764680648,
+          "o_row_max": 0.0008828652258570102,
+          "o_worst_row": [
+            0,
+            2,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 4.4656770548101576e-07,
+          "lse_worst": [
+            0,
+            1,
+            2
+          ],
+          "lse_max_abs_if_layout_hbs": 4.4656770548101576e-07,
+          "pass": true,
+          "out_sha256": "3d5a0fae04f00b5e5229127d09fe0e4badcb8ad8af6226dbedfba24a38ecbb59"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3516936845e+03 absmax=2.1933593750e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row02/D_out.bin (32768 floats)\n[inv] wrote validation/T6_row02/D_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.00283599022585701,
+          "o_rel_l2": 0.0007257527846254467,
+          "o_row_max": 0.00283599022585701,
+          "o_worst_row": [
+            0,
+            2,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.005143612156084387,
+          "lse_worst": [
+            0,
+            1,
+            2
+          ],
+          "lse_max_abs_if_layout_hbs": 0.005143612156084387,
+          "pass": true,
+          "out_sha256": "91b3c0e5824c1a4e0664f9191ec8d71f84ffe907460e043b3b7ff334ecebdb66"
+        }
+      }
+    },
+    "T6_row03": {
+      "b": 1,
+      "s": 128,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "marked row 3 (r%16=3) gets a distinct Q; tests the 16-row grouping",
+      "input_sha256": {
+        "q": "ee9b6d8a8a08e5d85393c54e65536c7047dc74ce90414cffbc1b7c6c054488d0",
+        "k": "e1cb05125a97d4e87cbe3e1f749651196c075cc91bbfa4bfcc0403848cdbc959",
+        "v": "3d4d96d368013971009c4db8e1d19215596b20f3665dfea33290d9dbf8cc589c"
+      },
+      "reference": {
+        "out": "validation/T6_row03/reference_out.bin",
+        "lse": "validation/T6_row03/reference_lse.bin",
+        "out_sha256": "55175124d262a94a38cd7b5b6ed2535125f96ed28ba90f7496722c7060cee7ae",
+        "lse_sha256": "318a18c4b2f67398eb994d4e881f4d9fe95096c57275ce1366cd3d05f69c453f"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4946078577e+03 absmax=2.5585937500e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row03/A_out.bin (32768 floats)\n[inv] wrote validation/T6_row03/A_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.000787883996963501,
+          "o_rel_l2": 0.0005546129777002012,
+          "o_row_max": 0.000787883996963501,
+          "o_worst_row": [
+            0,
+            0,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 9.932875606466496e-07,
+          "lse_worst": [
+            0,
+            3,
+            3
+          ],
+          "lse_max_abs_if_layout_hbs": 9.932875606466496e-07,
+          "pass": true,
+          "out_sha256": "d06ccce4b28ca2167253da8b41f7254395197dfcaa712cf39a8909881ad8c03e"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4946414843e+03 absmax=2.5585937500e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row03/B_out.bin (32768 floats)\n[inv] wrote validation/T6_row03/B_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0030304557155945433,
+          "o_rel_l2": 0.0008106564659513955,
+          "o_row_max": 0.0030304557155945433,
+          "o_worst_row": [
+            0,
+            3,
+            1
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.007093389952185447,
+          "lse_worst": [
+            0,
+            3,
+            3
+          ],
+          "lse_max_abs_if_layout_hbs": 0.007093389952185447,
+          "pass": true,
+          "out_sha256": "886d3b96e515fed6da5bcc26cf5a877914e7a2a9ef15ebb8f2966ff408ff81cd"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4948122635e+03 absmax=2.5585937500e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row03/C_out.bin (32768 floats)\n[inv] wrote validation/T6_row03/C_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.00040772403532574053,
+          "o_rel_l2": 0.0002016305173091903,
+          "o_row_max": 0.00040772403532574053,
+          "o_worst_row": [
+            0,
+            3,
+            1
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 9.932875606466496e-07,
+          "lse_worst": [
+            0,
+            3,
+            3
+          ],
+          "lse_max_abs_if_layout_hbs": 9.932875606466496e-07,
+          "pass": true,
+          "out_sha256": "bbb8399547e7e6c4ea9745e7c150c3fd8777ac4062891883b69c03b493972c3e"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4948458900e+03 absmax=2.5585937500e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row03/D_out.bin (32768 floats)\n[inv] wrote validation/T6_row03/D_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0030304557155945433,
+          "o_rel_l2": 0.0006246784903177747,
+          "o_row_max": 0.0030304557155945433,
+          "o_worst_row": [
+            0,
+            3,
+            1
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.007093389952185447,
+          "lse_worst": [
+            0,
+            3,
+            3
+          ],
+          "lse_max_abs_if_layout_hbs": 0.007093389952185447,
+          "pass": true,
+          "out_sha256": "bad51288a948ca4087901d0918e216075aed7bba295df6168e1c2c926df8c8f4"
+        }
+      }
+    },
+    "T6_row04": {
+      "b": 1,
+      "s": 128,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "marked row 4 (r%16=4) gets a distinct Q; tests the 16-row grouping",
+      "input_sha256": {
+        "q": "1eab318714c461738a23cb0960778766ead14b3d15d610a05f172cc116bd7e2b",
+        "k": "5d0139581a37ab9ec23f09e7cfbf309a180b5e107a573b6dfe489d5708241eb1",
+        "v": "2c3e3f1c05d63ca09a6246a437fb5a2704d9217f3d9344b8a9a164eabfbaccc2"
+      },
+      "reference": {
+        "out": "validation/T6_row04/reference_out.bin",
+        "lse": "validation/T6_row04/reference_lse.bin",
+        "out_sha256": "73af0a1ecebaf9b6f08e86da94b4b874ce74bad1d2ab2cd2e7d81e772bc22790",
+        "lse_sha256": "8b7b1e456b4a69d2cb1cd423a50809ba587224f113469faa32a871dff2105f80"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3466051002e+03 absmax=1.7792968750e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row04/A_out.bin (32768 floats)\n[inv] wrote validation/T6_row04/A_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0006606578826904297,
+          "o_rel_l2": 0.0004915930683542478,
+          "o_row_max": 0.0006606578826904297,
+          "o_worst_row": [
+            0,
+            0,
+            2
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 9.6700689677931e-07,
+          "lse_worst": [
+            0,
+            2,
+            0
+          ],
+          "lse_max_abs_if_layout_hbs": 9.6700689677931e-07,
+          "pass": true,
+          "out_sha256": "d33299e6a347b5cc7aa6504a24de05a0220ade07a04c73b51923185d4a87515a"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3465788281e+03 absmax=1.7792968750e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row04/B_out.bin (32768 floats)\n[inv] wrote validation/T6_row04/B_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.003202739844925251,
+          "o_rel_l2": 0.0009323158425124046,
+          "o_row_max": 0.003202739844925251,
+          "o_worst_row": [
+            0,
+            4,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.0075208183562143205,
+          "lse_worst": [
+            0,
+            3,
+            4
+          ],
+          "lse_max_abs_if_layout_hbs": 0.0075208183562143205,
+          "pass": true,
+          "out_sha256": "911bd0f9339baf30d4dea9c9c29ecc9ff00ec7836a103e35bb6aae802bef4143"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3464200778e+03 absmax=1.7792968750e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row04/C_out.bin (32768 floats)\n[inv] wrote validation/T6_row04/C_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0005043912054243371,
+          "o_rel_l2": 0.00022011647216019356,
+          "o_row_max": 0.0005043912054243371,
+          "o_worst_row": [
+            0,
+            4,
+            1
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 6.076848535485624e-07,
+          "lse_worst": [
+            0,
+            0,
+            4
+          ],
+          "lse_max_abs_if_layout_hbs": 6.076848535485624e-07,
+          "pass": true,
+          "out_sha256": "37cc660e6cf5d3fe12e53caee8390066d6c7841b970f24ab87db61d563850e88"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3463938057e+03 absmax=1.7792968750e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row04/D_out.bin (32768 floats)\n[inv] wrote validation/T6_row04/D_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.003202739844925251,
+          "o_rel_l2": 0.0008221924024593756,
+          "o_row_max": 0.003202739844925251,
+          "o_worst_row": [
+            0,
+            4,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.0075208183562143205,
+          "lse_worst": [
+            0,
+            3,
+            4
+          ],
+          "lse_max_abs_if_layout_hbs": 0.0075208183562143205,
+          "pass": true,
+          "out_sha256": "0ae950c95d853e86d6916399ebc273804f0b2723a275c0d23f833a31d6fc1c9e"
+        }
+      }
+    },
+    "T6_row05": {
+      "b": 1,
+      "s": 128,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "marked row 5 (r%16=5) gets a distinct Q; tests the 16-row grouping",
+      "input_sha256": {
+        "q": "58e0a952378999e13165bc2ed8a584db8a9441364b33fc2c19ee344e26a0533b",
+        "k": "4c76d11c2abab87b2c1e0ec8528d3c6aa2b238381490e2decacbef99e4fe4a32",
+        "v": "86eeedaca1a15fc5837122b992a428187c6f3d1939a6041fbbdac009820b85b2"
+      },
+      "reference": {
+        "out": "validation/T6_row05/reference_out.bin",
+        "lse": "validation/T6_row05/reference_lse.bin",
+        "out_sha256": "e2cdf409a7d45d6d3fe7f8bf461da9365a9d589a91f6e49e338258640d72c788",
+        "lse_sha256": "c56011ac912f8be8b08ee0f7ffd90ace171030fc24cf90d6627ab5ff06ab1b2a"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4694738772e+03 absmax=2.4042968750e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row05/A_out.bin (32768 floats)\n[inv] wrote validation/T6_row05/A_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0008822083473205566,
+          "o_rel_l2": 0.0006300438741446775,
+          "o_row_max": 0.0008822083473205566,
+          "o_worst_row": [
+            0,
+            0,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 9.6700689677931e-07,
+          "lse_worst": [
+            0,
+            0,
+            0
+          ],
+          "lse_max_abs_if_layout_hbs": 9.6700689677931e-07,
+          "pass": true,
+          "out_sha256": "94c8d424e43b02dc30a3a924be2ad3f9ebfc05408d5e8a9cff7ae9796c50bab5"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4694033415e+03 absmax=2.4023437500e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row05/B_out.bin (32768 floats)\n[inv] wrote validation/T6_row05/B_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.003073220100354823,
+          "o_rel_l2": 0.000925699850956568,
+          "o_row_max": 0.003073220100354823,
+          "o_worst_row": [
+            0,
+            5,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.006826624343496235,
+          "lse_worst": [
+            0,
+            0,
+            5
+          ],
+          "lse_max_abs_if_layout_hbs": 0.006826624343496235,
+          "pass": true,
+          "out_sha256": "4010f820aa2fbc92259888c21854fd441cc2f93434ac8c889f98ff2cbf78c0a5"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4696111169e+03 absmax=2.4042968750e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row05/C_out.bin (32768 floats)\n[inv] wrote validation/T6_row05/C_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0007150428357198813,
+          "o_rel_l2": 0.00021775009353211376,
+          "o_row_max": 0.0007150428357198813,
+          "o_worst_row": [
+            0,
+            5,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 4.969408511357187e-07,
+          "lse_worst": [
+            0,
+            3,
+            5
+          ],
+          "lse_max_abs_if_layout_hbs": 4.969408511357187e-07,
+          "pass": true,
+          "out_sha256": "46fa60f263b826dd4caa01e28fce29f873756266eb87822ba1927864f1a7d392"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4695405812e+03 absmax=2.4023437500e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row05/D_out.bin (32768 floats)\n[inv] wrote validation/T6_row05/D_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.003073220100354823,
+          "o_rel_l2": 0.0007123061377996277,
+          "o_row_max": 0.003073220100354823,
+          "o_worst_row": [
+            0,
+            5,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.006826624343496235,
+          "lse_worst": [
+            0,
+            0,
+            5
+          ],
+          "lse_max_abs_if_layout_hbs": 0.006826624343496235,
+          "pass": true,
+          "out_sha256": "4e016dcbb60737889b8fbd8dc742ab8b9798194c3ce56f4b475326f4874886f2"
+        }
+      }
+    },
+    "T6_row06": {
+      "b": 1,
+      "s": 128,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "marked row 6 (r%16=6) gets a distinct Q; tests the 16-row grouping",
+      "input_sha256": {
+        "q": "71c5a62970db92879d24ea171d32b5813cca09a12b852ea0f3a5a9119992e7bd",
+        "k": "7401a1b9a4550d978ddcb7b7ffd92632b8f460ff4e62281a1c25b6637cc2dc7e",
+        "v": "82a21df0b80de41a5fcfb5904a63cad4ef65f27a711b6da6b225831f2182c198"
+      },
+      "reference": {
+        "out": "validation/T6_row06/reference_out.bin",
+        "lse": "validation/T6_row06/reference_lse.bin",
+        "out_sha256": "af22879d854f573e0db2bcc4212b65db6e4f832a9666d185656224b43a87a6a0",
+        "lse_sha256": "e1247dcdc01e53146d3923c55dea2f59a0ac7ece028972583f84fd9dc20e2f9b"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.2626603811e+03 absmax=1.6142578125e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row06/A_out.bin (32768 floats)\n[inv] wrote validation/T6_row06/A_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.00042612624862470305,
+          "o_rel_l2": 0.00020646049084204848,
+          "o_row_max": 0.00042612624862470305,
+          "o_worst_row": [
+            0,
+            6,
+            2
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 6.830068350893725e-07,
+          "lse_worst": [
+            0,
+            0,
+            6
+          ],
+          "lse_max_abs_if_layout_hbs": 6.830068350893725e-07,
+          "pass": true,
+          "out_sha256": "02e3e2e4d32d4b3d2aaa9ec85c0d325755b04555f5e878e5d97387395365eec2"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.2627067354e+03 absmax=1.6152343750e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row06/B_out.bin (32768 floats)\n[inv] wrote validation/T6_row06/B_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.003796067788639612,
+          "o_rel_l2": 0.0009036511210134246,
+          "o_row_max": 0.003796067788639612,
+          "o_worst_row": [
+            0,
+            6,
+            2
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.0046714263948892665,
+          "lse_worst": [
+            0,
+            3,
+            6
+          ],
+          "lse_max_abs_if_layout_hbs": 0.0046714263948892665,
+          "pass": true,
+          "out_sha256": "c3f3b240babce9826c16e988c50d2fc49c5c4fb49825355d4332a6628850d623"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.2626603525e+03 absmax=1.6142578125e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row06/C_out.bin (32768 floats)\n[inv] wrote validation/T6_row06/C_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.00042612624862470305,
+          "o_rel_l2": 0.00019876879330065674,
+          "o_row_max": 0.00042612624862470305,
+          "o_worst_row": [
+            0,
+            6,
+            2
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 6.830068350893725e-07,
+          "lse_worst": [
+            0,
+            0,
+            6
+          ],
+          "lse_max_abs_if_layout_hbs": 6.830068350893725e-07,
+          "pass": true,
+          "out_sha256": "6636b9d70053f12a27640afadf913ef1425493ae5a17d21ea1ef94b1dd6e5ebe"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.2627067068e+03 absmax=1.6152343750e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row06/D_out.bin (32768 floats)\n[inv] wrote validation/T6_row06/D_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.003796067788639612,
+          "o_rel_l2": 0.0009019248568590837,
+          "o_row_max": 0.003796067788639612,
+          "o_worst_row": [
+            0,
+            6,
+            2
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.0046714263948892665,
+          "lse_worst": [
+            0,
+            3,
+            6
+          ],
+          "lse_max_abs_if_layout_hbs": 0.0046714263948892665,
+          "pass": true,
+          "out_sha256": "439c9de0b856195868d18ed01cb062989989a8d641b7f164e2758552ca7198d2"
+        }
+      }
+    },
+    "T6_row07": {
+      "b": 1,
+      "s": 128,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "marked row 7 (r%16=7) gets a distinct Q; tests the 16-row grouping",
+      "input_sha256": {
+        "q": "ea608593dee18e4561bdf084e8dfc898c6eb89e0450872297888765d6b1abe7e",
+        "k": "e35190b5e41aa0336f878426a00ac1860bab487c4fd1f9d81c8b7e1d7f01d0c7",
+        "v": "472e325ab618659ea3caa16c7e6210e78f1a1d8e07d8bf7303d51305050f1b02"
+      },
+      "reference": {
+        "out": "validation/T6_row07/reference_out.bin",
+        "lse": "validation/T6_row07/reference_lse.bin",
+        "out_sha256": "05cab40ee072f7a3ed68088d4bc4eb8539cb076d5816c2e1ee3e3a8858d17db2",
+        "lse_sha256": "e182c7bdf8473d916278a8b441d56129f53ecf3d106b53ca6a1cf5a4ade3b128"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4352525846e+03 absmax=1.8349609375e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row07/A_out.bin (32768 floats)\n[inv] wrote validation/T6_row07/A_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0009758472442626953,
+          "o_rel_l2": 0.0006115852140627661,
+          "o_row_max": 0.0009758472442626953,
+          "o_worst_row": [
+            0,
+            0,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 6.74513552567646e-07,
+          "lse_worst": [
+            0,
+            0,
+            7
+          ],
+          "lse_max_abs_if_layout_hbs": 6.74513552567646e-07,
+          "pass": true,
+          "out_sha256": "99b544e9db0ce78f9cad4b9656d0c461fdb11ea39d753f2498e0f5e93f19929b"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4352122024e+03 absmax=1.8349609375e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row07/B_out.bin (32768 floats)\n[inv] wrote validation/T6_row07/B_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0048599643450377705,
+          "o_rel_l2": 0.0009325693119160155,
+          "o_row_max": 0.0048599643450377705,
+          "o_worst_row": [
+            0,
+            7,
+            1
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.006019431574562972,
+          "lse_worst": [
+            0,
+            1,
+            7
+          ],
+          "lse_max_abs_if_layout_hbs": 0.006019431574562972,
+          "pass": true,
+          "out_sha256": "9a623857df9c27d467e7ca71b1a5d5d2508f42e7a1ff5556d7d9c6954df2f1f8"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4355421988e+03 absmax=1.8349609375e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row07/C_out.bin (32768 floats)\n[inv] wrote validation/T6_row07/C_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0004963532535433579,
+          "o_rel_l2": 0.00018502197165300196,
+          "o_row_max": 0.0004963532535433579,
+          "o_worst_row": [
+            0,
+            7,
+            2
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 6.74513552567646e-07,
+          "lse_worst": [
+            0,
+            0,
+            7
+          ],
+          "lse_max_abs_if_layout_hbs": 6.74513552567646e-07,
+          "pass": true,
+          "out_sha256": "f9e089e100e6e906f327a46e015690b0d42fdd865037826e987b4b567632c83a"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4355018166e+03 absmax=1.8349609375e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row07/D_out.bin (32768 floats)\n[inv] wrote validation/T6_row07/D_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0048599643450377705,
+          "o_rel_l2": 0.0007279300635786897,
+          "o_row_max": 0.0048599643450377705,
+          "o_worst_row": [
+            0,
+            7,
+            1
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.006019431574562972,
+          "lse_worst": [
+            0,
+            1,
+            7
+          ],
+          "lse_max_abs_if_layout_hbs": 0.006019431574562972,
+          "pass": true,
+          "out_sha256": "266e96c761addc7cb0510971b9d4c7f6bc88ee8bb04fbf543d47c40c969d3023"
+        }
+      }
+    },
+    "T6_row08": {
+      "b": 1,
+      "s": 128,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "marked row 8 (r%16=8) gets a distinct Q; tests the 16-row grouping",
+      "input_sha256": {
+        "q": "2e8c128d356e5ffe03fe8452b0bc60363b915625dc6044826ae4fe2e45b5c2b4",
+        "k": "7c5a40b04125e01e6e40db212e5f9345c94b7fd06d9f55671801b6bde5d88ec4",
+        "v": "7b040bbb98ec4c6a1f27e11ece48ace2bb31c11acb088879142e1134aef1b542"
+      },
+      "reference": {
+        "out": "validation/T6_row08/reference_out.bin",
+        "lse": "validation/T6_row08/reference_lse.bin",
+        "out_sha256": "a21f1d1798842e6fc06cf219693a68a4a12e0c7b1e391adbbdedbabf498ee27d",
+        "lse_sha256": "0be4a1686d899be6b9ebcee3fdabf686c96c8ff3825a09fb88831899b28f9cf9"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4754940376e+03 absmax=2.4375000000e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row08/A_out.bin (32768 floats)\n[inv] wrote validation/T6_row08/A_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0016009435057640076,
+          "o_rel_l2": 0.001288083075657743,
+          "o_row_max": 0.0016009435057640076,
+          "o_worst_row": [
+            0,
+            0,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 9.6700689677931e-07,
+          "lse_worst": [
+            0,
+            1,
+            0
+          ],
+          "lse_max_abs_if_layout_hbs": 9.6700689677931e-07,
+          "pass": true,
+          "out_sha256": "43ae1ab5b574791c54bc238eb1076e927fe51e40826365b273e9b134e31b5ed5"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4754812040e+03 absmax=2.4394531250e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row08/B_out.bin (32768 floats)\n[inv] wrote validation/T6_row08/B_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.00195429545739656,
+          "o_rel_l2": 0.001411436858258275,
+          "o_row_max": 0.00195429545739656,
+          "o_worst_row": [
+            0,
+            8,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.0038874890721345423,
+          "lse_worst": [
+            0,
+            3,
+            8
+          ],
+          "lse_max_abs_if_layout_hbs": 0.0038874890721345423,
+          "pass": true,
+          "out_sha256": "f32b49944e9fa3fd2f0a263b0aff6613222c453338979f9f32b7ff4dd85e75ae"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4749195478e+03 absmax=2.4375000000e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row08/C_out.bin (32768 floats)\n[inv] wrote validation/T6_row08/C_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.00083416847108575,
+          "o_rel_l2": 0.0002099913087916864,
+          "o_row_max": 0.00083416847108575,
+          "o_worst_row": [
+            0,
+            8,
+            2
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 5.641827058866511e-07,
+          "lse_worst": [
+            0,
+            0,
+            8
+          ],
+          "lse_max_abs_if_layout_hbs": 5.641827058866511e-07,
+          "pass": true,
+          "out_sha256": "800e310a5252415a008986e615b4f6351614dcd8edb2b847fd3f24cdec43868a"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4749067142e+03 absmax=2.4394531250e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row08/D_out.bin (32768 floats)\n[inv] wrote validation/T6_row08/D_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.00195429545739656,
+          "o_rel_l2": 0.0006140784516835972,
+          "o_row_max": 0.00195429545739656,
+          "o_worst_row": [
+            0,
+            8,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.0038874890721345423,
+          "lse_worst": [
+            0,
+            3,
+            8
+          ],
+          "lse_max_abs_if_layout_hbs": 0.0038874890721345423,
+          "pass": true,
+          "out_sha256": "40adbdda0fa2491493b0b2c8900fcc814638174d11807855759b9ee7cb71094c"
+        }
+      }
+    },
+    "T6_row09": {
+      "b": 1,
+      "s": 128,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "marked row 9 (r%16=9) gets a distinct Q; tests the 16-row grouping",
+      "input_sha256": {
+        "q": "a624eaa14fa2a33bc23c96ab6e08895a2aa10325d385aaa54b416a9b7ddbb9ca",
+        "k": "a2ccd796c847ceaed85b7531564da226cc01b844c96e235485da5ca6b46c3be0",
+        "v": "9f6f2e08b5063987b881a523e97ad2bc50392755a37d2f9da66100b923ccfc6e"
+      },
+      "reference": {
+        "out": "validation/T6_row09/reference_out.bin",
+        "lse": "validation/T6_row09/reference_lse.bin",
+        "out_sha256": "3279b77a89d8884d9b20180164af17a1e662b19ec6bc91f205ff6b93a75a6ccc",
+        "lse_sha256": "c918bfa5f29130ebba26d383bd2ec9d297b46f0c32683ff8910c80dffb3ea779"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4226718782e+03 absmax=1.2929687500e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row09/A_out.bin (32768 floats)\n[inv] wrote validation/T6_row09/A_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0005326350632461896,
+          "o_rel_l2": 0.00023039265631259428,
+          "o_row_max": 0.0005326350632461896,
+          "o_worst_row": [
+            0,
+            9,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 9.6700689677931e-07,
+          "lse_worst": [
+            0,
+            2,
+            0
+          ],
+          "lse_max_abs_if_layout_hbs": 9.6700689677931e-07,
+          "pass": true,
+          "out_sha256": "7283fa0df58de9337bd0e44db66d66edb77b3c9d1ce40cdaac59b226a6402be5"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4226681634e+03 absmax=1.2929687500e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row09/B_out.bin (32768 floats)\n[inv] wrote validation/T6_row09/B_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0031946707529313945,
+          "o_rel_l2": 0.0009816993177982779,
+          "o_row_max": 0.0031946707529313945,
+          "o_worst_row": [
+            0,
+            9,
+            2
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.0062298150188944135,
+          "lse_worst": [
+            0,
+            2,
+            9
+          ],
+          "lse_max_abs_if_layout_hbs": 0.0062298150188944135,
+          "pass": true,
+          "out_sha256": "5b2a12cccfc862ba1ab866d090bde82080be2fe4ccf1f7aa8c94502e9d291371"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4227238559e+03 absmax=1.2929687500e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row09/C_out.bin (32768 floats)\n[inv] wrote validation/T6_row09/C_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0005326350632461896,
+          "o_rel_l2": 0.00020806577945691574,
+          "o_row_max": 0.0005326350632461896,
+          "o_worst_row": [
+            0,
+            9,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 6.267762096001661e-07,
+          "lse_worst": [
+            0,
+            3,
+            9
+          ],
+          "lse_max_abs_if_layout_hbs": 6.267762096001661e-07,
+          "pass": true,
+          "out_sha256": "46501ad29a5fec5692e13fb096aa031ae77f48e782350879cd525ebdafaa3a6f"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4227201410e+03 absmax=1.2929687500e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row09/D_out.bin (32768 floats)\n[inv] wrote validation/T6_row09/D_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0031946707529313945,
+          "o_rel_l2": 0.0009767006414781578,
+          "o_row_max": 0.0031946707529313945,
+          "o_worst_row": [
+            0,
+            9,
+            2
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.0062298150188944135,
+          "lse_worst": [
+            0,
+            2,
+            9
+          ],
+          "lse_max_abs_if_layout_hbs": 0.0062298150188944135,
+          "pass": true,
+          "out_sha256": "246993fe522518f2a04b643e875e931f44bda72b6467f6246043ad57e8e2c49e"
+        }
+      }
+    },
+    "T6_row10": {
+      "b": 1,
+      "s": 128,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "marked row 10 (r%16=10) gets a distinct Q; tests the 16-row grouping",
+      "input_sha256": {
+        "q": "26ac5440aa5a6a9773b88a42e943467a0471cc1828ab21a53c860e80aa3276e5",
+        "k": "5d667db92402ebb88bd99063e7970ef6aa807e6c16e8f20f726ed92a13d511ce",
+        "v": "4a8329a2ca9e9243a0f254b24bf6ea3c469bd16d3d729efa5896c30d96cf9741"
+      },
+      "reference": {
+        "out": "validation/T6_row10/reference_out.bin",
+        "lse": "validation/T6_row10/reference_lse.bin",
+        "out_sha256": "dc42090c2bed5eedbc3d4439ad61b07e58ac381725a3549db0b8fd0b71f509b5",
+        "lse_sha256": "2b019ef1e696e327014a8dfbeab36fc552ab9cbc3247a1bd29b05af7ff37108b"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3887458817e+03 absmax=2.4316406250e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row10/A_out.bin (32768 floats)\n[inv] wrote validation/T6_row10/A_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0009577636924360533,
+          "o_rel_l2": 0.00047097553494924814,
+          "o_row_max": 0.0009577636924360533,
+          "o_worst_row": [
+            0,
+            10,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 1.443844054982435e-06,
+          "lse_worst": [
+            0,
+            3,
+            0
+          ],
+          "lse_max_abs_if_layout_hbs": 1.443844054982435e-06,
+          "pass": true,
+          "out_sha256": "f401821aab7663ac43fdec8222d48ff030dc3bd50e75c95f13b91458be0f6aa5"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3887293351e+03 absmax=2.4316406250e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row10/B_out.bin (32768 floats)\n[inv] wrote validation/T6_row10/B_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.005169568354519372,
+          "o_rel_l2": 0.0009955305938944476,
+          "o_row_max": 0.005169568354519372,
+          "o_worst_row": [
+            0,
+            10,
+            2
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.00629112297768053,
+          "lse_worst": [
+            0,
+            0,
+            10
+          ],
+          "lse_max_abs_if_layout_hbs": 0.00629112297768053,
+          "pass": true,
+          "out_sha256": "40949ffe52458794077377552af4312b1d884e20c59e3276c61e9ff07268a842"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3885700289e+03 absmax=2.4316406250e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row10/C_out.bin (32768 floats)\n[inv] wrote validation/T6_row10/C_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0009577636924360533,
+          "o_rel_l2": 0.00021516525509869867,
+          "o_row_max": 0.0009577636924360533,
+          "o_worst_row": [
+            0,
+            10,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 1.010002259604903e-06,
+          "lse_worst": [
+            0,
+            3,
+            10
+          ],
+          "lse_max_abs_if_layout_hbs": 1.010002259604903e-06,
+          "pass": true,
+          "out_sha256": "87466104129e9ce94d00f66e5df218d1a3945d8b4b6ed0b45b01a4bb98d2f56c"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3885534823e+03 absmax=2.4316406250e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row10/D_out.bin (32768 floats)\n[inv] wrote validation/T6_row10/D_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.005169568354519372,
+          "o_rel_l2": 0.0009030832164650106,
+          "o_row_max": 0.005169568354519372,
+          "o_worst_row": [
+            0,
+            10,
+            2
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.00629112297768053,
+          "lse_worst": [
+            0,
+            0,
+            10
+          ],
+          "lse_max_abs_if_layout_hbs": 0.00629112297768053,
+          "pass": true,
+          "out_sha256": "439d57dd8c15dc7c3e9b02fc5c63420b09c35f284f92ece3f4a35fcdc506f130"
+        }
+      }
+    },
+    "T6_row11": {
+      "b": 1,
+      "s": 128,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "marked row 11 (r%16=11) gets a distinct Q; tests the 16-row grouping",
+      "input_sha256": {
+        "q": "13fc4418036248275e0db24507103bb89fabb2a32e16ef0913e74c1e28b39a7c",
+        "k": "cfd393b24ded69196ae4a92177759cf7b209939ecedeafad4fdc90ca4544f9bf",
+        "v": "1384d4584088803fca7e95fbd1ce144c2feec466f28cc5161af763042617cb2b"
+      },
+      "reference": {
+        "out": "validation/T6_row11/reference_out.bin",
+        "lse": "validation/T6_row11/reference_lse.bin",
+        "out_sha256": "9aec6aec489c06ebef3600611c4aa68d618e4ad1ce683813a6275f986b32963d",
+        "lse_sha256": "c178474ac79b1e6ed9ec86e7ae596afc08792092c42e8db0568a67dd31428f9e"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4779666548e+03 absmax=2.1093750000e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row11/A_out.bin (32768 floats)\n[inv] wrote validation/T6_row11/A_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0012531280517578125,
+          "o_rel_l2": 0.0008160805001565102,
+          "o_row_max": 0.0012531280517578125,
+          "o_worst_row": [
+            0,
+            0,
+            2
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 9.6700689677931e-07,
+          "lse_worst": [
+            0,
+            1,
+            0
+          ],
+          "lse_max_abs_if_layout_hbs": 9.6700689677931e-07,
+          "pass": true,
+          "out_sha256": "165dba7f24af7f36c6b515447011c319b92befee46e7ea1022be2965a8b007ba"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4778743563e+03 absmax=2.1093750000e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row11/B_out.bin (32768 floats)\n[inv] wrote validation/T6_row11/B_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0038604657985126245,
+          "o_rel_l2": 0.0011092290167142443,
+          "o_row_max": 0.0038604657985126245,
+          "o_worst_row": [
+            0,
+            11,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.006249051373039549,
+          "lse_worst": [
+            0,
+            0,
+            11
+          ],
+          "lse_max_abs_if_layout_hbs": 0.006249051373039549,
+          "pass": true,
+          "out_sha256": "bf34be0267e73c717cac2e0e7ba80e237f342c3fa3aa4cfbe84bf7d292a965f2"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4776228027e+03 absmax=2.1093750000e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row11/C_out.bin (32768 floats)\n[inv] wrote validation/T6_row11/C_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0008917954002369832,
+          "o_rel_l2": 0.0001948168921604373,
+          "o_row_max": 0.0008917954002369832,
+          "o_worst_row": [
+            0,
+            11,
+            2
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 5.772519457991621e-07,
+          "lse_worst": [
+            0,
+            0,
+            11
+          ],
+          "lse_max_abs_if_layout_hbs": 5.772519457991621e-07,
+          "pass": true,
+          "out_sha256": "590a54459850f83a550e655a291179d661a8cdd52124aebea8cf3d1568211a5a"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4775305042e+03 absmax=2.1093750000e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row11/D_out.bin (32768 floats)\n[inv] wrote validation/T6_row11/D_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0038604657985126245,
+          "o_rel_l2": 0.0007761154877054065,
+          "o_row_max": 0.0038604657985126245,
+          "o_worst_row": [
+            0,
+            11,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.006249051373039549,
+          "lse_worst": [
+            0,
+            0,
+            11
+          ],
+          "lse_max_abs_if_layout_hbs": 0.006249051373039549,
+          "pass": true,
+          "out_sha256": "d167aee485e5225e2525d8a087173e642aae04bbd81c4644fe9cc59197fc4def"
+        }
+      }
+    },
+    "T6_row12": {
+      "b": 1,
+      "s": 128,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "marked row 12 (r%16=12) gets a distinct Q; tests the 16-row grouping",
+      "input_sha256": {
+        "q": "3265afbac20b4214989f31f82ac0c84cb25b8a56f3e12101918f055154d03dec",
+        "k": "b72ebf22abc3faddf953bd793e0e926740d65de39a0e80f2c4b96d2b430a86d6",
+        "v": "b6d630ccdd196427f9fdf28be40a4d6d15ef6e8928d837186a5a15d14434edaa"
+      },
+      "reference": {
+        "out": "validation/T6_row12/reference_out.bin",
+        "lse": "validation/T6_row12/reference_lse.bin",
+        "out_sha256": "61aabaa65d84223657a722b53b221f5bc6f7bb89719fdd675a4525aca4e4113b",
+        "lse_sha256": "ff84c536b4c6504681d1d9ac3969bcfc7a036b6ee2d5f88add9553fd14431363"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3722010345e+03 absmax=2.2285156250e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row12/A_out.bin (32768 floats)\n[inv] wrote validation/T6_row12/A_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0008406639099121094,
+          "o_rel_l2": 0.0005598120104419649,
+          "o_row_max": 0.0008406639099121094,
+          "o_worst_row": [
+            0,
+            0,
+            2
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 6.661905640470422e-07,
+          "lse_worst": [
+            0,
+            3,
+            12
+          ],
+          "lse_max_abs_if_layout_hbs": 6.661905640470422e-07,
+          "pass": true,
+          "out_sha256": "7e1bc05d68743dd050d9feec2978ef28516ca09efa7124fc783ef5950b49d5bc"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3721379819e+03 absmax=2.2285156250e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row12/B_out.bin (32768 floats)\n[inv] wrote validation/T6_row12/B_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0031755619181055295,
+          "o_rel_l2": 0.0009373607942422876,
+          "o_row_max": 0.0031755619181055295,
+          "o_worst_row": [
+            0,
+            12,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.006966043510846731,
+          "lse_worst": [
+            0,
+            2,
+            12
+          ],
+          "lse_max_abs_if_layout_hbs": 0.006966043510846731,
+          "pass": true,
+          "out_sha256": "ae2c5e4c5fe7df60f927ad7f352c08c4e702e981c9336296f6d8e75322666981"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3720114989e+03 absmax=2.2285156250e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row12/C_out.bin (32768 floats)\n[inv] wrote validation/T6_row12/C_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0004651625895129019,
+          "o_rel_l2": 0.00019483091047206556,
+          "o_row_max": 0.0004651625895129019,
+          "o_worst_row": [
+            0,
+            12,
+            2
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 6.661905640470422e-07,
+          "lse_worst": [
+            0,
+            3,
+            12
+          ],
+          "lse_max_abs_if_layout_hbs": 6.661905640470422e-07,
+          "pass": true,
+          "out_sha256": "cbc6ee4d1200f9b65d4cb163e1c09da0aa5d0760cd56f3f42d447bec9e0fd041"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3719484463e+03 absmax=2.2285156250e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row12/D_out.bin (32768 floats)\n[inv] wrote validation/T6_row12/D_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0031755619181055295,
+          "o_rel_l2": 0.0007766690770352787,
+          "o_row_max": 0.0031755619181055295,
+          "o_worst_row": [
+            0,
+            12,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.006966043510846731,
+          "lse_worst": [
+            0,
+            2,
+            12
+          ],
+          "lse_max_abs_if_layout_hbs": 0.006966043510846731,
+          "pass": true,
+          "out_sha256": "b8bdf53f6ed60d97a773e22442d40f5c98836e984fa5c90bc97fd0b4d05d9b2b"
+        }
+      }
+    },
+    "T6_row13": {
+      "b": 1,
+      "s": 128,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "marked row 13 (r%16=13) gets a distinct Q; tests the 16-row grouping",
+      "input_sha256": {
+        "q": "9041dd39d5fcc0edd279f9e3006606fb871b4c4e3d76a7a4f31d16be92a84356",
+        "k": "4acbf7aa8e282728f2c255e83074ec70f800b541fbfc6e76d8f76defb82904cd",
+        "v": "4b503fb778de95bd940a988a628d7a4d4d2aacbd59860052b99b443c085b28a6"
+      },
+      "reference": {
+        "out": "validation/T6_row13/reference_out.bin",
+        "lse": "validation/T6_row13/reference_lse.bin",
+        "out_sha256": "b3e80ad51a3fdcdc00af02d209d5f83fdaf8a664492fd6260b29ca875b7b51bd",
+        "lse_sha256": "abbb1dffbbc0dbf1a6299c4bab2f2e5bc302f5b930c5cc968b5d0de28783906f"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3247344700e+03 absmax=2.2324218750e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row13/A_out.bin (32768 floats)\n[inv] wrote validation/T6_row13/A_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0008787579817011171,
+          "o_rel_l2": 0.00040892040570400084,
+          "o_row_max": 0.0008787579817011171,
+          "o_worst_row": [
+            0,
+            13,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 9.6700689677931e-07,
+          "lse_worst": [
+            0,
+            0,
+            0
+          ],
+          "lse_max_abs_if_layout_hbs": 9.6700689677931e-07,
+          "pass": true,
+          "out_sha256": "4af0f7d8d49fcdd834c2cb2828d7b9e47187a80856feb947153c2c84b689ef55"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3247294117e+03 absmax=2.2304687500e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row13/B_out.bin (32768 floats)\n[inv] wrote validation/T6_row13/B_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0017426984204207963,
+          "o_rel_l2": 0.0006051279773810253,
+          "o_row_max": 0.0017426984204207963,
+          "o_worst_row": [
+            0,
+            13,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.00987423243207175,
+          "lse_worst": [
+            0,
+            0,
+            13
+          ],
+          "lse_max_abs_if_layout_hbs": 0.00987423243207175,
+          "pass": true,
+          "out_sha256": "34541760a502abb40973f8d10e93f881332eb36fc4eab59540f68b456f7296dd"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3247269008e+03 absmax=2.2324218750e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row13/C_out.bin (32768 floats)\n[inv] wrote validation/T6_row13/C_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0008787579817011171,
+          "o_rel_l2": 0.0002032896838873356,
+          "o_row_max": 0.0008787579817011171,
+          "o_worst_row": [
+            0,
+            13,
+            0
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 5.718699078727241e-07,
+          "lse_worst": [
+            0,
+            3,
+            13
+          ],
+          "lse_max_abs_if_layout_hbs": 5.718699078727241e-07,
+          "pass": true,
+          "out_sha256": "e06edc9825b3c00921ce1964bc03b085e39a3a5ff9fea7dae2c9033c71fc5681"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3247218425e+03 absmax=2.2304687500e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row13/D_out.bin (32768 floats)\n[inv] wrote validation/T6_row13/D_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0017426984204207963,
+          "o_rel_l2": 0.0004901945189240073,
+          "o_row_max": 0.0017426984204207963,
+          "o_worst_row": [
+            0,
+            13,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.00987423243207175,
+          "lse_worst": [
+            0,
+            0,
+            13
+          ],
+          "lse_max_abs_if_layout_hbs": 0.00987423243207175,
+          "pass": true,
+          "out_sha256": "f47807c6bea6244a25e28afe41e9e525cc3b79001b2daec64679815ed5aa42d7"
+        }
+      }
+    },
+    "T6_row14": {
+      "b": 1,
+      "s": 128,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "marked row 14 (r%16=14) gets a distinct Q; tests the 16-row grouping",
+      "input_sha256": {
+        "q": "0aefab3e51c6732bfe1ec1c7fc93d7d0580e45ad25c73b1341a890113258b16e",
+        "k": "89038ce8306fe42c862cc5482b9264772ad839e73338913f26fa69ba95b5e672",
+        "v": "a282bb0364aee62e156a492763b525fc535d730587df1eeca97be9018a4c5246"
+      },
+      "reference": {
+        "out": "validation/T6_row14/reference_out.bin",
+        "lse": "validation/T6_row14/reference_lse.bin",
+        "out_sha256": "bdf625e1b42f9fb9debe80bd458ee5c9b99e9ed1d1b8c83bb0a30ce8889d7c32",
+        "lse_sha256": "22c8f3283e0d4e806e9388a245ee84504314e745f87f392b6b94dfe0cef0477c"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3490913504e+03 absmax=2.4492187500e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row14/A_out.bin (32768 floats)\n[inv] wrote validation/T6_row14/A_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0009857416152954102,
+          "o_rel_l2": 0.0006428985026733588,
+          "o_row_max": 0.0009857416152954102,
+          "o_worst_row": [
+            0,
+            0,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 4.6350457783006505e-07,
+          "lse_worst": [
+            0,
+            0,
+            0
+          ],
+          "lse_max_abs_if_layout_hbs": 4.6350457783006505e-07,
+          "pass": true,
+          "out_sha256": "36d0b3ee4cc8606c2e3f801209dc64c728f0e6ef9a44119cf3e4e9d9e02ab234"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3490589246e+03 absmax=2.4492187500e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row14/B_out.bin (32768 floats)\n[inv] wrote validation/T6_row14/B_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.002720497362915797,
+          "o_rel_l2": 0.0007768069446308115,
+          "o_row_max": 0.002720497362915797,
+          "o_worst_row": [
+            0,
+            14,
+            1
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.006796286303394794,
+          "lse_worst": [
+            0,
+            3,
+            14
+          ],
+          "lse_max_abs_if_layout_hbs": 0.006796286303394794,
+          "pass": true,
+          "out_sha256": "66cff1f3650c862ba0b3820b694aa79886b63db9949130e5adaa7f56fbd588f4"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3493298024e+03 absmax=2.4492187500e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row14/C_out.bin (32768 floats)\n[inv] wrote validation/T6_row14/C_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0009101411787484359,
+          "o_rel_l2": 0.00021374980202246277,
+          "o_row_max": 0.0009101411787484359,
+          "o_worst_row": [
+            0,
+            14,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 4.031246838565039e-07,
+          "lse_worst": [
+            0,
+            3,
+            14
+          ],
+          "lse_max_abs_if_layout_hbs": 4.031246838565039e-07,
+          "pass": true,
+          "out_sha256": "361b70be6d1b121b122765998e85388fa9bb92483021c655e6c9f4f9973c04ad"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.3492973765e+03 absmax=2.4492187500e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row14/D_out.bin (32768 floats)\n[inv] wrote validation/T6_row14/D_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.002720497362915797,
+          "o_rel_l2": 0.0004855919298666854,
+          "o_row_max": 0.002720497362915797,
+          "o_worst_row": [
+            0,
+            14,
+            1
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.006796286303394794,
+          "lse_worst": [
+            0,
+            3,
+            14
+          ],
+          "lse_max_abs_if_layout_hbs": 0.006796286303394794,
+          "pass": true,
+          "out_sha256": "fe9e1026d3f5a9cf4ce4a454a4c82ef2abe7c01e894ebc05ebb84eb98a78fef9"
+        }
+      }
+    },
+    "T6_row15": {
+      "b": 1,
+      "s": 128,
+      "h": 4,
+      "d": 64,
+      "scale": 0.125,
+      "note": "marked row 15 (r%16=15) gets a distinct Q; tests the 16-row grouping",
+      "input_sha256": {
+        "q": "ac9715092a8dbf6786bf6ec4ae4c041c98e3467f2fd795a99cde2696bfb7f364",
+        "k": "c3f23002117a7419bb8a701eed002c72b4e773c72f860ebfc4ed702b14b78e30",
+        "v": "9b90cf27aef7cef4a398b4b241a6124f6f924d098750562d83bcf14fa38a2e60"
+      },
+      "reference": {
+        "out": "validation/T6_row15/reference_out.bin",
+        "lse": "validation/T6_row15/reference_lse.bin",
+        "out_sha256": "ebe845c84e45bb424b1655b319553c189013a393a8f0c8a3ea1715087e535ffc",
+        "lse_sha256": "577f2d6ce2c689edcfc1f747fc2422faa27939f2b02eea3df3d1937870a7359d"
+      },
+      "variants": {
+        "A": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4196663296e+03 absmax=3.0859375000e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row15/A_out.bin (32768 floats)\n[inv] wrote validation/T6_row15/A_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.002752065658569336,
+          "o_rel_l2": 0.002024978640838315,
+          "o_row_max": 0.002752065658569336,
+          "o_worst_row": [
+            0,
+            0,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 9.717619349203233e-07,
+          "lse_worst": [
+            0,
+            3,
+            15
+          ],
+          "lse_max_abs_if_layout_hbs": 9.717619349203233e-07,
+          "pass": true,
+          "out_sha256": "862ee1d98a43ae55fdd0e6370bedf79a4806dd45d0e88a5c0a454b5a981bd263"
+        },
+        "B": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4196231930e+03 absmax=3.0859375000e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row15/B_out.bin (32768 floats)\n[inv] wrote validation/T6_row15/B_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.003576031528293333,
+          "o_rel_l2": 0.0021675445479741634,
+          "o_row_max": 0.003576031528293333,
+          "o_worst_row": [
+            0,
+            15,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.00814916512130992,
+          "lse_worst": [
+            0,
+            3,
+            15
+          ],
+          "lse_max_abs_if_layout_hbs": 0.00814916512130992,
+          "pass": true,
+          "out_sha256": "b94f899efdb49ad087751f936072dec05f2511ed32e3096fc7d17c910049f475"
+        },
+        "C": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "fg HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=0 LOOP2_RATIO=0\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4188885087e+03 absmax=3.0859375000e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row15/C_out.bin (32768 floats)\n[inv] wrote validation/T6_row15/C_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.0008589353678791767,
+          "o_rel_l2": 0.00021359606194923714,
+          "o_row_max": 0.0008589353678791767,
+          "o_worst_row": [
+            0,
+            15,
+            2
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 9.717619349203233e-07,
+          "lse_worst": [
+            0,
+            3,
+            15
+          ],
+          "lse_max_abs_if_layout_hbs": 9.717619349203233e-07,
+          "pass": true,
+          "out_sha256": "c3b9b70373f5381f5341080aedd7c8dac98e044fb98a7f03192e899d062d94db"
+        },
+        "D": {
+          "returncode": 0,
+          "input_unchanged": true,
+          "stderr_tail": "g HeadDim=64 cta_m=128 cta_n=128 NWarps=4 scale=0.12500000 B=1 S=128 H=4  LOOP1_RATIO=12 LOOP2_RATIO=4\n[inv] out shape = 1 x 128 x 4 x 64 ; lse shape = 1 x 4 x 128\n[inv] out: numel=32768 nonfinite=0 exact_zero=0 absum=2.4188453721e+03 absmax=3.0859375000e+00 ; lse: numel=512 nonfinite=0\n[inv] wrote validation/T6_row15/D_out.bin (32768 floats)\n[inv] wrote validation/T6_row15/D_lse.bin (512 floats)\n",
+          "finite": true,
+          "o_max_abs": 0.003576031528293333,
+          "o_rel_l2": 0.0008020811363455408,
+          "o_row_max": 0.003576031528293333,
+          "o_worst_row": [
+            0,
+            15,
+            3
+          ],
+          "o_rows_over_2e-2": 0,
+          "lse_max_abs": 0.00814916512130992,
+          "lse_worst": [
+            0,
+            3,
+            15
+          ],
+          "lse_max_abs_if_layout_hbs": 0.00814916512130992,
+          "pass": true,
+          "out_sha256": "1f881f98a97872c9ff27308d7c557eb3e323d6754fafb2ff46eb2d0be06fa834"
+        }
+      }
+    }
+  }
+}

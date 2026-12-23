@@ -1,0 +1,10 @@
+{
+  "_note": "6-decimal transcript of the pre-registered prediction printed by model_consistent_scale.py on the A100 host at 2026-11-27 15:16:11 +0800, BEFORE any Dc0s binary existed. Full-precision values stay on the host in /tmp/model_c0s_faithful.json; this file deliberately keeps only the digits that were printed, so nothing here is reconstructed.",
+  "_format": "case -> variant -> [O_max_abs, LSE_max_abs] against the fp64 reference from the same fp16 q/k/v bytes",
+  "sweep/amp01.0_s0": {"D_measured": [0.002407, 0.001495], "rz": [0.002407, 0.001495], "rzc0": [0.002396, 0.000878], "rzc0s": [0.001968, 0.000697], "rnc0s": [0.000566, 0.000959]},
+  "sweep/amp02.0_s0": {"D_measured": [0.015244, 0.020996], "rz": [0.015244, 0.020994], "rzc0": [0.016221, 0.015402], "rzc0s": [0.012315, 0.015402], "rnc0s": [0.007324, 0.007435]},
+  "sweep/amp04.0_s0": {"D_measured": [0.052547, 0.083985], "rz": [0.052547, 0.083977], "rzc0": [0.052058, 0.062081], "rzc0s": [0.036491, 0.062081], "rnc0s": [0.024275, 0.030130]},
+  "replay_matrix/L1W0G0": {"D_measured": [0.023441, 0.076947], "rz": [0.023441, 0.076947], "rzc0": [0.023441, 0.061696], "rzc0s": [0.017826, 0.061741], "rnc0s": [0.012878, 0.027567]},
+  "replay_matrix/L2W0G2": {"D_measured": [0.052739, 0.174641], "rz": [0.052739, 0.174625], "rzc0": [0.052739, 0.124307], "rzc0s": [0.040484, 0.124307], "rnc0s": [0.042320, 0.062196]},
+  "_caveat": "rzc0s / rnc0s also truncate the scalar the online rescale uses, because the kernel patch truncates softmax_scale_log2 once at the top of MmaSoftmax::softmax_rescale_o. The model was changed to match before this run. These are model predictions, not measurements."
+}

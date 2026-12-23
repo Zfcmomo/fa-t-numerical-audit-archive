@@ -1,0 +1,29 @@
+# batch sweep, causal, X3X4 inputs (first B batches of the same q/k/v), iter=2000 warmup=200
+# one process per measurement, nvidia-smi empty before and after
+C B=1 r=1 :: REALBENCH causal=1 shape=1x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.029012
+C B=1 r=2 :: REALBENCH causal=1 shape=1x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.029007
+C B=1 r=3 :: REALBENCH causal=1 shape=1x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.029011
+C B=2 r=1 :: REALBENCH causal=1 shape=2x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.037396
+C B=2 r=2 :: REALBENCH causal=1 shape=2x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.037332
+C B=2 r=3 :: REALBENCH causal=1 shape=2x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.037361
+C B=4 r=1 :: REALBENCH causal=1 shape=4x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.072074
+C B=4 r=2 :: REALBENCH causal=1 shape=4x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.072147
+C B=4 r=3 :: REALBENCH causal=1 shape=4x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.071978
+Dc1 B=1 r=1 :: REALBENCH causal=1 shape=1x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.029746
+Dc1 B=1 r=2 :: REALBENCH causal=1 shape=1x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.029740
+Dc1 B=1 r=3 :: REALBENCH causal=1 shape=1x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.029745
+Dc1 B=2 r=1 :: REALBENCH causal=1 shape=2x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.038975
+Dc1 B=2 r=2 :: REALBENCH causal=1 shape=2x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.039040
+Dc1 B=2 r=3 :: REALBENCH causal=1 shape=2x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.039014
+Dc1 B=4 r=1 :: REALBENCH causal=1 shape=4x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.075619
+Dc1 B=4 r=2 :: REALBENCH causal=1 shape=4x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.075683
+Dc1 B=4 r=3 :: REALBENCH causal=1 shape=4x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.075413
+E B=1 r=1 :: REALBENCH causal=1 shape=1x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.039486
+E B=1 r=2 :: REALBENCH causal=1 shape=1x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.041800
+E B=1 r=3 :: REALBENCH causal=1 shape=1x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.041505
+E B=2 r=1 :: REALBENCH causal=1 shape=2x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.042116
+E B=2 r=2 :: REALBENCH causal=1 shape=2x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.041883
+E B=2 r=3 :: REALBENCH causal=1 shape=2x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.041610
+E B=4 r=1 :: REALBENCH causal=1 shape=4x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.071985
+E B=4 r=2 :: REALBENCH causal=1 shape=4x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.071888
+E B=4 r=3 :: REALBENCH causal=1 shape=4x1024x12x64 scale=0.125000 iter=2000 warmup=200 avg_ms=0.072033

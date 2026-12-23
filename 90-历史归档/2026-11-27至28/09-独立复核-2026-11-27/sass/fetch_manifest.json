@@ -1,0 +1,86 @@
+{
+  "A": {
+    "sass": {
+      "bytes": 30115512,
+      "sha256": "afe24e675eda0da20b7920b2d21a7710005b46f0243e50be89fcd0f12410ffbf"
+    },
+    "resources": {
+      "bytes": 7589,
+      "sha256": "ccdf1b04c9a38473ef9d7b87be79035eba7d3c806faddd860f8bc2e273eb31be"
+    },
+    "sha256": {
+      "bytes": 196,
+      "sha256": "b0e781e3ece1129c565c52c98d1e0d24410075f30e7023c8d364d126a5885c77"
+    }
+  },
+  "B": {
+    "sass": {
+      "bytes": 30723512,
+      "sha256": "fab8426c47c0f3f521aa0e5d9729aa8aef2f20b80758200af37e86898992b7f2"
+    },
+    "resources": {
+      "bytes": 7589,
+      "sha256": "42d9de93d5abfdc189f993a9cf6fff93e47f9830d05fe289a7340ceaa81f93d2"
+    },
+    "sha256": {
+      "bytes": 197,
+      "sha256": "2fba517e955266859146458c8759895cdf8feada6c378ddf6d5fa951d3bc67d0"
+    }
+  },
+  "C": {
+    "sass": {
+      "bytes": 30985864,
+      "sha256": "e17638691a6f8727339f76c8cc8c1701285b23afd717b4f987152fa240c6a03d"
+    },
+    "resources": {
+      "bytes": 7589,
+      "sha256": "a783a08905270ee32982ae4c09e351c6858669d30c76e515b366ef8785b7fb9e"
+    },
+    "sha256": {
+      "bytes": 206,
+      "sha256": "a32759ee51fb80d14883905015e3fd9a4a010a718c7a8fa7b47a94a0b6d0587a"
+    }
+  },
+  "D": {
+    "sass": {
+      "bytes": 29647224,
+      "sha256": "4700b9920bbe382432e4f25d4186b7ef3b2e379e47040870726acaede2ef022d"
+    },
+    "resources": {
+      "bytes": 7584,
+      "sha256": "98a4958017c66f3365e98724dba04fb32f85e28058adef9aab6e9176e1aa3ada"
+    },
+    "sha256": {
+      "bytes": 207,
+      "sha256": "ba1f8fa77746443377b664c48c31ecad270b7596be678a4f6529a996fb2522aa"
+    }
+  },
+  "C2": {
+    "sass": {
+      "bytes": 32001336,
+      "sha256": "328f6054fbdeeb66926cd93d63d2c7b110caf36b655859d82b572b949b5a5182"
+    },
+    "resources": {
+      "bytes": 7591,
+      "sha256": "da04bb52a41ec638edb9f433ec92cc02c90d2b9d82212f8210a746276b187db1"
+    },
+    "sha256": {
+      "bytes": 212,
+      "sha256": "c70f9c1c556477164bd9820024b81f394c03c89954d96c13ac7214773c22ba71"
+    }
+  },
+  "D2": {
+    "sass": {
+      "bytes": 31660440,
+      "sha256": "ba6c8c26c3a1b67471881c1dd4ba8c3d8075b5e7ab0e1a25060e69983a71ee2d"
+    },
+    "resources": {
+      "bytes": 7589,
+      "sha256": "aa17b402c0b1437cb8cfaa37ba623813c65325883cfe75ec50d6974453cfd944"
+    },
+    "sha256": {
+      "bytes": 213,
+      "sha256": "370bb9fbec860a5f340eb225d25d3061a75413c0882e09f50f1f0748fd81c32c"
+    }
+  }
+}

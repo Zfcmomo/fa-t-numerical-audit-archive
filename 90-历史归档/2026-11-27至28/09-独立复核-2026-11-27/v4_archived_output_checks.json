@@ -1,0 +1,34 @@
+{
+  "results": {
+    "exit_code": 1,
+    "checked": [
+      "bench-inv-h64-r0-r0",
+      "bench-inv-h64-r12-r4"
+    ],
+    "passed": false,
+    "failures": [
+      "bench-inv-h64-r0-r0/head0: 960 bad output rows",
+      "bench-inv-h64-r0-r0/head1: 960 bad output rows",
+      "bench-inv-h64-r12-r4/head0: 960 bad output rows",
+      "bench-inv-h64-r12-r4/head1: 960 bad output rows"
+    ]
+  },
+  "results_exact": {
+    "exit_code": 0,
+    "checked": [
+      "bench-inv-h64-r0-r0-exact",
+      "bench-inv-h64-r12-r4-exact"
+    ],
+    "passed": true,
+    "failures": []
+  },
+  "results_exact_redux": {
+    "exit_code": 0,
+    "checked": [
+      "bench-inv-h64-r0-r0-exact-redux",
+      "bench-inv-h64-r12-r4-exact-redux"
+    ],
+    "passed": true,
+    "failures": []
+  }
+}

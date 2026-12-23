@@ -1,0 +1,5 @@
+# Preserve exact file bytes for archived evidence and saved ledgers
+# so SHA256 checks (`build_ledger.py --check`, `before_manifest.json`) stay valid across Windows/Linux/macOS.
+90-历史归档/** -text
+18-证据固定与账本/数据账本.json -text
+18-证据固定与账本/数据账本.md -text

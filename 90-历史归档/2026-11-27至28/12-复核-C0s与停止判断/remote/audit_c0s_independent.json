@@ -1,0 +1,1328 @@
+{
+  "cases": {
+    "sweep/amp01.0_s0": {
+      "inputs": {
+        "q": "a6d7a2c628af9a7b9208be5d6f185972a79da07f72eb6b712678b897409bb2eb",
+        "k": "1a9c2e89a98c8e3d96bd57ccc890cc2557de1c26e370a82c169f37b0362b0e5c",
+        "v": "4a67a5cfe8f0903b5a531ab2678f4e4a8a001b69258c8208500318687ec3d53b"
+      },
+      "oracle_O_max": 0.00018629134948877635,
+      "metrics": {
+        "D": {
+          "O_max": 0.0024072683202245315,
+          "LSE_max": 0.0014952060693920188,
+          "head_relL2": [
+            0.0008143139783920439,
+            0.0009279096549463128,
+            0.0007900808866327417,
+            0.0007694876352917315
+          ],
+          "pass": true
+        },
+        "Dv3ref": {
+          "O_max": 0.0024072683202245315,
+          "LSE_max": 0.0014952060693920188,
+          "head_relL2": [
+            0.0008143139783920439,
+            0.0009279096549463128,
+            0.0007900808866327417,
+            0.0007694876352917315
+          ],
+          "pass": true
+        },
+        "Dc0s": {
+          "O_max": 0.0019683868314515074,
+          "LSE_max": 0.0006972311375870177,
+          "head_relL2": [
+            0.0007575968563070742,
+            0.0008642011860097935,
+            0.00074093652891087,
+            0.0007192257654871038
+          ],
+          "pass": true
+        },
+        "Dc0srn": {
+          "O_max": 0.0005662138423396246,
+          "LSE_max": 0.0009586326957027325,
+          "head_relL2": [
+            0.0005033097343318037,
+            0.0004963358652901138,
+            0.0005172585571648964,
+            0.00048327483274586235
+          ],
+          "pass": true
+        }
+      },
+      "model": {
+        "rzc0s": {
+          "peak_error": [
+            0.0019683868314515074,
+            0.0006972311375870177
+          ],
+          "peak_relative_deviation": [
+            0.0,
+            0.0
+          ],
+          "full_tensor_model_vs_kernel": [
+            0.000244140625,
+            1.33514404296875e-05
+          ],
+          "lse_rms_model_vs_kernel": 6.651077910646563e-07
+        },
+        "rnc0s": {
+          "peak_error": [
+            0.0005662138423396246,
+            0.0009586326957027325
+          ],
+          "peak_relative_deviation": [
+            0.0,
+            0.0
+          ],
+          "full_tensor_model_vs_kernel": [
+            0.0001220703125,
+            2.574920654296875e-05
+          ],
+          "lse_rms_model_vs_kernel": 9.266317988476658e-07
+        },
+        "exact0s": {
+          "peak_error": [
+            0.0005123417051221546,
+            0.0008374813085376687
+          ],
+          "O_difference_from_oracle": 0.00048828125,
+          "head_relL2": [
+            0.0004153296425142178,
+            0.000420247422751536,
+            0.00042827373265745094,
+            0.00041240645181348206
+          ]
+        },
+        "exact": {
+          "peak_error": [
+            0.00018629134948877635,
+            9.885811875776085e-07
+          ],
+          "O_difference_from_oracle": 0.000244140625,
+          "head_relL2": [
+            0.00027828992031799464,
+            0.00027083550092086287,
+            0.00028245475944028227,
+            0.00027407670083120627
+          ]
+        }
+      },
+      "D_Dv3ref_equal": {
+        "out": true,
+        "lse": true
+      }
+    },
+    "sweep/amp02.0_s0": {
+      "inputs": {
+        "q": "f42e82228b89147d9f84e7f6a993d16d34361803f7a33296e1f08e8955882414",
+        "k": "57d87847b2d9d97d3413863caa605e75fbfe31cf1ee1995f0f00dc89a19c9c75",
+        "v": "4a67a5cfe8f0903b5a531ab2678f4e4a8a001b69258c8208500318687ec3d53b"
+      },
+      "oracle_O_max": 0.0009731538574277998,
+      "metrics": {
+        "D": {
+          "O_max": 0.015244337804919406,
+          "LSE_max": 0.020996268477354363,
+          "head_relL2": [
+            0.001994274574292135,
+            0.0018644035458221823,
+            0.0019730737887020127,
+            0.001881233580487143
+          ],
+          "pass": false
+        },
+        "Dv3ref": {
+          "O_max": 0.015244337804919406,
+          "LSE_max": 0.020996268477354363,
+          "head_relL2": [
+            0.001994274574292135,
+            0.0018644035458221823,
+            0.0019730737887020127,
+            0.001881233580487143
+          ],
+          "pass": false
+        },
+        "Dc0s": {
+          "O_max": 0.012314650304919406,
+          "LSE_max": 0.015403922285948113,
+          "head_relL2": [
+            0.0014033800113847814,
+            0.0013131234118680928,
+            0.001374640919802771,
+            0.0013135946983278033
+          ],
+          "pass": false
+        },
+        "Dc0srn": {
+          "O_max": 0.007324166652645903,
+          "LSE_max": 0.007437223921986202,
+          "head_relL2": [
+            0.0008545368689722969,
+            0.0008033470246529668,
+            0.0008042609735779329,
+            0.0007570048665697153
+          ],
+          "pass": true
+        }
+      },
+      "model": {
+        "rzc0s": {
+          "peak_error": [
+            0.012314650304919406,
+            0.0154020149373153
+          ],
+          "peak_relative_deviation": [
+            0.0,
+            0.00012383760440275008
+          ],
+          "full_tensor_model_vs_kernel": [
+            0.001953125,
+            0.00023937225341796875
+          ],
+          "lse_rms_model_vs_kernel": 4.595528935169568e-06
+        },
+        "rnc0s": {
+          "peak_error": [
+            0.007324166652645903,
+            0.00743531657335339
+          ],
+          "peak_relative_deviation": [
+            0.0,
+            0.00025652554454077127
+          ],
+          "full_tensor_model_vs_kernel": [
+            0.001953125,
+            0.0007238388061523438
+          ],
+          "lse_rms_model_vs_kernel": 1.561937460792251e-05
+        },
+        "exact0s": {
+          "peak_error": [
+            0.00155725730482148,
+            0.000538420621161606
+          ],
+          "O_difference_from_oracle": 0.001953125,
+          "head_relL2": [
+            0.0003307063570324563,
+            0.0003233166944118996,
+            0.0003228854471146119,
+            0.0003245336031671238
+          ]
+        },
+        "exact": {
+          "peak_error": [
+            0.0009912394743976094,
+            7.59056709753736e-06
+          ],
+          "O_difference_from_oracle": 0.001953125,
+          "head_relL2": [
+            0.00021802917300883361,
+            0.00021479217338065057,
+            0.00021703440120814254,
+            0.00021613307867116274
+          ]
+        }
+      },
+      "D_Dv3ref_equal": {
+        "out": true,
+        "lse": true
+      }
+    },
+    "sweep/amp04.0_s0": {
+      "inputs": {
+        "q": "6b7422839c041724bbc7fa5b5e07a38af6acb88d6616dac3b6d0100d87334b29",
+        "k": "a8668c173a6e1026c4b556ee38487eacd898469551f507dd268a00c3dc8183c6",
+        "v": "4a67a5cfe8f0903b5a531ab2678f4e4a8a001b69258c8208500318687ec3d53b"
+      },
+      "oracle_O_max": 0.0014397693634196074,
+      "metrics": {
+        "D": {
+          "O_max": 0.05254660366333985,
+          "LSE_max": 0.08398493565618992,
+          "head_relL2": [
+            0.0033941898979408165,
+            0.003562313368260717,
+            0.003774277061453356,
+            0.003545307393159589
+          ],
+          "pass": false
+        },
+        "Dv3ref": {
+          "O_max": 0.05254660366333985,
+          "LSE_max": 0.08398493565618992,
+          "head_relL2": [
+            0.0033941898979408165,
+            0.003562313368260717,
+            0.003774277061453356,
+            0.003545307393159589
+          ],
+          "pass": false
+        },
+        "Dc0s": {
+          "O_max": 0.036491483560346705,
+          "LSE_max": 0.0620891049305925,
+          "head_relL2": [
+            0.0023038931346289564,
+            0.0024082196093194786,
+            0.0025382348037391008,
+            0.0023910086247663936
+          ],
+          "pass": false
+        },
+        "Dc0srn": {
+          "O_max": 0.024274833076153468,
+          "LSE_max": 0.030129669009667737,
+          "head_relL2": [
+            0.001389128488060152,
+            0.0013985754552072575,
+            0.0013938130113092925,
+            0.0013700647636443173
+          ],
+          "pass": false
+        }
+      },
+      "model": {
+        "rzc0s": {
+          "peak_error": [
+            0.036491483560346705,
+            0.06208147553606125
+          ],
+          "peak_relative_deviation": [
+            0.0,
+            0.00012289325383090026
+          ],
+          "full_tensor_model_vs_kernel": [
+            0.001953125,
+            4.57763671875e-05
+          ],
+          "lse_rms_model_vs_kernel": 8.339539817825425e-06
+        },
+        "rnc0s": {
+          "peak_error": [
+            0.024274833076153468,
+            0.030129669009667737
+          ],
+          "peak_relative_deviation": [
+            0.0,
+            0.0
+          ],
+          "full_tensor_model_vs_kernel": [
+            0.005859375,
+            0.0013885498046875
+          ],
+          "lse_rms_model_vs_kernel": 2.34888429986313e-05
+        },
+        "exact0s": {
+          "peak_error": [
+            0.0014397693634196074,
+            0.00023402491733293118
+          ],
+          "O_difference_from_oracle": 0.001953125,
+          "head_relL2": [
+            0.0002022057202676587,
+            0.00020249127440548044,
+            0.00020325215696148462,
+            0.0002008870948475953
+          ]
+        },
+        "exact": {
+          "peak_error": [
+            0.0014397693634196074,
+            2.9423287486451954e-05
+          ],
+          "O_difference_from_oracle": 0.001953125,
+          "head_relL2": [
+            0.00019379093918125127,
+            0.00019331957297515805,
+            0.0001949930220550681,
+            0.00019264171065579987
+          ]
+        }
+      },
+      "D_Dv3ref_equal": {
+        "out": true,
+        "lse": true
+      }
+    },
+    "replay_matrix/L1W0G0": {
+      "inputs": {
+        "q": "41c415dc7778a11c5e87b11f06cd6c36054dbe7a4727d751380862c2fe703857",
+        "k": "3fafa1de01fe3f39efdebd3afad05967451d9100942e9e1b78bc68f7bbe4b12e",
+        "v": "0e271d05259913e5ab42d35cbb92d33f314429d7fca58a96d3e56fae99b83922"
+      },
+      "oracle_O_max": 0.00048497767738675535,
+      "metrics": {
+        "D": {
+          "O_max": 0.02344098715917281,
+          "LSE_max": 0.07694671958608978,
+          "head_relL2": [
+            0.0020672421464932172,
+            0.0002781286843299027,
+            0.008946751704154208,
+            0.004524068888704713
+          ],
+          "pass": false
+        },
+        "Dv3ref": {
+          "O_max": 0.02344098715917281,
+          "LSE_max": 0.07694671958608978,
+          "head_relL2": [
+            0.0020672421464932172,
+            0.0002781286843299027,
+            0.008946751704154208,
+            0.004524068888704713
+          ],
+          "pass": false
+        },
+        "Dc0s": {
+          "O_max": 0.01782575278417281,
+          "LSE_max": 0.061741336285308535,
+          "head_relL2": [
+            0.0015065972581247153,
+            0.00029675875326853885,
+            0.007261766534713474,
+            0.0035242131374852966
+          ],
+          "pass": false
+        },
+        "Dc0srn": {
+          "O_max": 0.012908181439787558,
+          "LSE_max": 0.02756660052459381,
+          "head_relL2": [
+            0.001069915009978075,
+            0.00024997819148277537,
+            0.005123586829611554,
+            0.002767784651286432
+          ],
+          "pass": false
+        }
+      },
+      "model": {
+        "rzc0s": {
+          "peak_error": [
+            0.01782575278417281,
+            0.061741336285308535
+          ],
+          "peak_relative_deviation": [
+            0.0,
+            0.0
+          ],
+          "full_tensor_model_vs_kernel": [
+            0.001220703125,
+            0.001132965087890625
+          ],
+          "lse_rms_model_vs_kernel": 3.0086370315984823e-05
+        },
+        "rnc0s": {
+          "peak_error": [
+            0.012877663861662558,
+            0.02756660052459381
+          ],
+          "peak_relative_deviation": [
+            0.0023698070125787595,
+            0.0
+          ],
+          "full_tensor_model_vs_kernel": [
+            0.00732421875,
+            0.009552001953125
+          ],
+          "lse_rms_model_vs_kernel": 0.00015359789540525526
+        },
+        "exact0s": {
+          "peak_error": [
+            0.0006691607057982552,
+            0.0008496036342968694
+          ],
+          "O_difference_from_oracle": 0.0009765625,
+          "head_relL2": [
+            0.00025388240216998,
+            0.0002409162547104741,
+            0.0002835781048363211,
+            0.000287829122205971
+          ]
+        },
+        "exact": {
+          "peak_error": [
+            0.0005746998991196239,
+            2.290611477917537e-05
+          ],
+          "O_difference_from_oracle": 0.0009765625,
+          "head_relL2": [
+            0.00022177194494757418,
+            0.00021104397002376805,
+            0.00021968345047244657,
+            0.00022661676592271247
+          ]
+        }
+      },
+      "D_Dv3ref_equal": {
+        "out": true,
+        "lse": true
+      }
+    },
+    "replay_matrix/L2W0G2": {
+      "inputs": {
+        "q": "bf91a3f9cf2dd5516207f0453899d9aa79f0494e0679e93ab176163ae0e8091b",
+        "k": "5e18d9b4d8104db8f769327324481695eed5236266ba6c378078c6ab4b47b94c",
+        "v": "ef0ea7ddd1be95ac609357128ee3a21d0da3bc2730c9dcd2d3e286349c4b817c"
+      },
+      "oracle_O_max": 0.000610381434108298,
+      "metrics": {
+        "D": {
+          "O_max": 0.05273899638935986,
+          "LSE_max": 0.17464056367376202,
+          "head_relL2": [
+            0.00038424508069247177,
+            0.003102658041877632,
+            0.0003180125161017085,
+            0.008995296048381217
+          ],
+          "pass": false
+        },
+        "Dv3ref": {
+          "O_max": 0.05273899638935986,
+          "LSE_max": 0.17464056367376202,
+          "head_relL2": [
+            0.00038424508069247177,
+            0.003102658041877632,
+            0.0003180125161017085,
+            0.008995296048381217
+          ],
+          "pass": false
+        },
+        "Dc0s": {
+          "O_max": 0.04048430392772828,
+          "LSE_max": 0.1243221599215758,
+          "head_relL2": [
+            0.0003652469965929438,
+            0.0024772113570817873,
+            0.00033354736448025794,
+            0.007070925850493491
+          ],
+          "pass": false
+        },
+        "Dc0srn": {
+          "O_max": 0.042319613398333344,
+          "LSE_max": 0.06219612305002897,
+          "head_relL2": [
+            0.00026422419669082684,
+            0.002128832513234598,
+            0.0002484414135087479,
+            0.0060723000223374506
+          ],
+          "pass": false
+        }
+      },
+      "model": {
+        "rzc0s": {
+          "peak_error": [
+            0.04048430392772828,
+            0.1243069011325133
+          ],
+          "peak_relative_deviation": [
+            0.0,
+            0.00012275094080443585
+          ],
+          "full_tensor_model_vs_kernel": [
+            0.0009765625,
+            0.00048828125
+          ],
+          "lse_rms_model_vs_kernel": 1.887562029878609e-05
+        },
+        "rnc0s": {
+          "peak_error": [
+            0.042319613398333344,
+            0.06219612305002897
+          ],
+          "peak_relative_deviation": [
+            0.0,
+            0.0
+          ],
+          "full_tensor_model_vs_kernel": [
+            0.001953125,
+            0.0004138946533203125
+          ],
+          "lse_rms_model_vs_kernel": 1.7416034097550437e-05
+        },
+        "exact0s": {
+          "peak_error": [
+            0.0006132786132229118,
+            0.0008630920449066437
+          ],
+          "O_difference_from_oracle": 0.0009765625,
+          "head_relL2": [
+            0.0002362859261106902,
+            0.0003007266807056912,
+            0.0002374516231294212,
+            0.00020920249342005372
+          ]
+        },
+        "exact": {
+          "peak_error": [
+            0.000610381434108298,
+            6.906196423983602e-05
+          ],
+          "O_difference_from_oracle": 0.0009765625,
+          "head_relL2": [
+            0.00021211820763475915,
+            0.0002239375013426074,
+            0.000208807750923265,
+            0.00020288729271423294
+          ]
+        }
+      },
+      "D_Dv3ref_equal": {
+        "out": true,
+        "lse": true
+      }
+    },
+    "replay_matrix/L5W0G0": {
+      "inputs": {
+        "q": "0d3b41e9ed7124cb38983c68aff61f311594c0616e1db4720adfc1b1e9fa168b",
+        "k": "e5c6f93242aaa20b293d94183b8e8a97a8b4b9c5d204fae34df51b2f88814ec4",
+        "v": "a030a0dabc7218e981a4f2a5ea6f29c04c6033bad0b0092d17bc4a800c30f144"
+      },
+      "oracle_O_max": 0.0009756989334426258,
+      "metrics": {
+        "D": {
+          "O_max": 0.0034668695560222673,
+          "LSE_max": 0.006180857688265817,
+          "head_relL2": [
+            0.000308665040781588,
+            0.00044446619476150133,
+            0.0005883232204478369,
+            0.0006746327600299586
+          ],
+          "pass": true
+        },
+        "Dv3ref": {
+          "O_max": 0.0034668695560222673,
+          "LSE_max": 0.006180857688265817,
+          "head_relL2": [
+            0.000308665040781588,
+            0.00044446619476150133,
+            0.0005883232204478369,
+            0.0006746327600299586
+          ],
+          "pass": true
+        },
+        "Dc0s": {
+          "O_max": 0.003493698593796113,
+          "LSE_max": 0.0037709226907072235,
+          "head_relL2": [
+            0.00032280149148913195,
+            0.0004446524984230057,
+            0.000587575803433613,
+            0.0005259838535018107
+          ],
+          "pass": true
+        },
+        "Dc0srn": {
+          "O_max": 0.002063359808814891,
+          "LSE_max": 0.0018377509446150242,
+          "head_relL2": [
+            0.00031646603595808574,
+            0.00033411585261434827,
+            0.0003925154079989759,
+            0.00035130176828518486
+          ],
+          "pass": true
+        }
+      },
+      "model": {
+        "rzc0s": {
+          "peak_error": [
+            0.003493698593796113,
+            0.0037709226907072235
+          ],
+          "peak_relative_deviation": [
+            0.0,
+            0.0
+          ],
+          "full_tensor_model_vs_kernel": [
+            0.001953125,
+            0.0001087188720703125
+          ],
+          "lse_rms_model_vs_kernel": 3.14520411848207e-06
+        },
+        "rnc0s": {
+          "peak_error": [
+            0.002063359808814891,
+            0.0018377509446150242
+          ],
+          "peak_relative_deviation": [
+            0.0,
+            0.0
+          ],
+          "full_tensor_model_vs_kernel": [
+            0.001953125,
+            0.0003833770751953125
+          ],
+          "lse_rms_model_vs_kernel": 6.508115347969579e-06
+        },
+        "exact0s": {
+          "peak_error": [
+            0.002063359808814891,
+            0.0008599802039794824
+          ],
+          "O_difference_from_oracle": 0.001953125,
+          "head_relL2": [
+            0.00030938108210025396,
+            0.0002983622938028815,
+            0.0003257575305933588,
+            0.00023669207798247762
+          ]
+        },
+        "exact": {
+          "peak_error": [
+            0.0013010340297259226,
+            1.7131385252611153e-06
+          ],
+          "O_difference_from_oracle": 0.001953125,
+          "head_relL2": [
+            0.000209802292576246,
+            0.00022008368495411037,
+            0.00021889491255317899,
+            0.0002163979212519202
+          ]
+        }
+      },
+      "D_Dv3ref_equal": {
+        "out": true,
+        "lse": true
+      }
+    }
+  },
+  "sass": {
+    "C": {
+      "sha256": "99a37982736fc9366b8540365cd34f081e88871396c52830636a365c6222b29f",
+      "all_address_lines": 48776,
+      "old_4hex_count": 46176,
+      "opcodes": {
+        "MOV": 2713,
+        "S2UR": 48,
+        "ULDC.U8": 48,
+        "IADD3": 1795,
+        "ULDC.64": 252,
+        "UISETP.NE.AND": 72,
+        "UISETP.EQ.U32.AND": 8,
+        "UISETP.NE.U32.AND": 24,
+        "UISETP.EQ.OR.EX": 8,
+        "UISETP.NE.AND.EX": 24,
+        "PLOP3.LUT": 76,
+        "UMOV": 88,
+        "UIMAD.WIDE": 16,
+        "IMAD.U32": 294,
+        "LDG.E": 64,
+        "S2R": 129,
+        "R2UR": 56,
+        "ISETP.NE.U32.AND": 32,
+        "ISETP.NE.AND.EX": 20,
+        "BRA": 456,
+        "ULDC": 112,
+        "USHF.L.U32": 73,
+        "UISETP.GT.AND": 12,
+        "EXIT": 48,
+        "UISETP.GE.AND": 16,
+        "UIADD3": 111,
+        "USHF.R.S32.HI": 132,
+        "ULEA.HI": 16,
+        "UIMAD": 280,
+        "UIMAD.WIDE.U32": 59,
+        "IABS": 24,
+        "ULOP3.LUT": 16,
+        "IMAD.MOV.U32": 1417,
+        "I2F.RP": 12,
+        "ISETP.LE.AND": 8,
+        "MUFU.RCP": 60,
+        "F2I.FTZ.U32.TRUNC.NTZ": 12,
+        "IMAD.MOV": 18,
+        "IMAD": 953,
+        "IMAD.HI.U32": 24,
+        "ISETP.GT.U32.AND": 12,
+        "IMAD.IADD": 309,
+        "ISETP.NE.AND": 34,
+        "ISETP.GE.U32.AND": 12,
+        "LOP3.LUT": 368,
+        "SHF.R.S32.HI": 336,
+        "LEA.HI": 192,
+        "SHF.R.U32.HI": 52,
+        "STS": 400,
+        "BSSY": 232,
+        "IMAD.SHL.U32": 138,
+        "IMAD.WIDE": 32,
+        "STL.64": 53,
+        "IADD3.X": 322,
+        "ISETP.GE.AND": 732,
+        "IMAD.WIDE.U32": 477,
+        "STS.128": 256,
+        "LEA": 742,
+        "LEA.HI.X": 691,
+        "LDGSTS.E.BYPASS.LTC128B.128": 576,
+        "BSYNC": 232,
+        "IMAD.X": 186,
+        "USHF.L.U64.HI": 45,
+        "ULEA.HI.SX32": 24,
+        "R2P": 28,
+        "STL": 614,
+        "SHF.L.U32": 58,
+        "SEL": 72,
+        "LDGDEPBAR": 60,
+        "DEPBAR.LE": 48,
+        "BAR.SYNC.DEFER_BLOCKING": 60,
+        "LDSM.16.M88.4": 960,
+        "HMMA.16816.F32": 6144,
+        "FSEL": 1152,
+        "LDL.64": 57,
+        "FMNMX.FTZ": 3216,
+        "SHFL.BFLY": 288,
+        "LDSM.16.MT88.4": 768,
+        "FSETP.NEU.FTZ.AND": 96,
+        "FMUL.FTZ": 3264,
+        "FFMA.FTZ": 3168,
+        "MUFU.EX2": 3120,
+        "F2FP.PACK_AB": 1920,
+        "FADD.FTZ": 3120,
+        "LDL.LU": 583,
+        "LDL": 49,
+        "ISETP.LT.AND": 8,
+        "UISETP.NE.OR": 24,
+        "FSETP.NE.FTZ.AND": 48,
+        "USEL": 16,
+        "UIADD3.X": 16,
+        "MUFU.LG2": 48,
+        "LDS.128": 96,
+        "LEA.HI.X.SX32": 124,
+        "STG.E": 112,
+        "LDL.LU.64": 8,
+        "ISETP.GE.OR": 96,
+        "STG.E.128": 160,
+        "P2R": 14,
+        "ISETP.NE.OR": 36,
+        "NOP": 144,
+        "MUFU.TANH": 1536,
+        "LEA.HI.SX32": 14,
+        "ISETP.GT.AND": 4,
+        "CS2R": 4,
+        "VOTEU.ALL": 16,
+        "SHF.L.U64.HI": 4
+      },
+      "sass_sha256": "6697b0d0f37e585a7c16c8cfbdaeb83124fcd8a328c52f3672e488f84feeaf8d"
+    },
+    "D": {
+      "sha256": "09299dd5c849032712e42e7f9a380bcdabcadc5ccaefc591905e37ee1411d492",
+      "all_address_lines": 46952,
+      "old_4hex_count": 44848,
+      "opcodes": {
+        "MOV": 2047,
+        "S2UR": 48,
+        "ULDC.U8": 48,
+        "IADD3": 1804,
+        "ULDC.64": 252,
+        "UISETP.NE.AND": 72,
+        "UISETP.EQ.U32.AND": 8,
+        "UISETP.NE.U32.AND": 24,
+        "UISETP.EQ.OR.EX": 8,
+        "UISETP.NE.AND.EX": 24,
+        "PLOP3.LUT": 76,
+        "UMOV": 84,
+        "UIMAD.WIDE": 16,
+        "IMAD.U32": 291,
+        "LDG.E": 64,
+        "S2R": 129,
+        "R2UR": 56,
+        "ISETP.NE.U32.AND": 32,
+        "ISETP.NE.AND.EX": 20,
+        "BRA": 456,
+        "ULDC": 112,
+        "USHF.L.U32": 73,
+        "UISETP.GT.AND": 12,
+        "EXIT": 48,
+        "UISETP.GE.AND": 16,
+        "UIADD3": 111,
+        "USHF.R.S32.HI": 132,
+        "ULEA.HI": 16,
+        "UIMAD": 280,
+        "UIMAD.WIDE.U32": 59,
+        "IABS": 24,
+        "ULOP3.LUT": 16,
+        "IMAD.MOV.U32": 1575,
+        "I2F.RP": 12,
+        "ISETP.LE.AND": 8,
+        "MUFU.RCP": 60,
+        "F2I.FTZ.U32.TRUNC.NTZ": 12,
+        "IMAD.MOV": 24,
+        "IMAD": 990,
+        "IMAD.HI.U32": 24,
+        "ISETP.GT.U32.AND": 12,
+        "IMAD.IADD": 317,
+        "ISETP.NE.AND": 61,
+        "ISETP.GE.U32.AND": 12,
+        "LOP3.LUT": 418,
+        "SHF.R.S32.HI": 360,
+        "LEA.HI": 216,
+        "SHF.R.U32.HI": 52,
+        "STS": 400,
+        "BSSY": 232,
+        "IMAD.SHL.U32": 146,
+        "IMAD.WIDE": 32,
+        "STL.64": 44,
+        "IADD3.X": 326,
+        "ISETP.GE.AND": 732,
+        "IMAD.WIDE.U32": 477,
+        "STS.128": 256,
+        "LEA": 733,
+        "LEA.HI.X": 695,
+        "LDGSTS.E.BYPASS.LTC128B.128": 576,
+        "BSYNC": 232,
+        "IMAD.X": 186,
+        "USHF.L.U64.HI": 45,
+        "ULEA.HI.SX32": 24,
+        "STL": 370,
+        "SHF.L.U32": 50,
+        "R2P": 28,
+        "SEL": 864,
+        "LDGDEPBAR": 60,
+        "IMAD.HI": 24,
+        "DEPBAR.LE": 48,
+        "BAR.SYNC.DEFER_BLOCKING": 60,
+        "LDSM.16.M88.4": 960,
+        "HMMA.16816.F32": 6144,
+        "FSEL": 392,
+        "P2R": 17,
+        "LDL.64": 45,
+        "FMNMX.FTZ": 3216,
+        "SHFL.BFLY": 288,
+        "FMUL.FTZ": 3272,
+        "FSETP.NEU.FTZ.AND": 104,
+        "FADD.FTZ": 3216,
+        "FFMA.FTZ": 1632,
+        "HMMA.1688.F32.TF32": 384,
+        "LDSM.16.MT88.4": 768,
+        "MUFU.EX2": 3120,
+        "F2FP.PACK_AB": 1920,
+        "LDL.LU": 351,
+        "LDL": 31,
+        "ISETP.LT.AND": 8,
+        "UISETP.NE.OR": 24,
+        "USEL": 16,
+        "UIADD3.X": 16,
+        "FSETP.NE.FTZ.AND": 48,
+        "MUFU.LG2": 48,
+        "LDS.128": 96,
+        "LEA.HI.X.SX32": 124,
+        "STG.E": 112,
+        "LDL.LU.64": 6,
+        "ISETP.GE.OR": 96,
+        "STG.E.128": 160,
+        "ISETP.NE.OR": 36,
+        "NOP": 149,
+        "MUFU.TANH": 1536,
+        "LEA.HI.SX32": 14,
+        "ISETP.GT.AND": 4,
+        "CS2R": 4,
+        "VOTEU.ALL": 16,
+        "SHF.L.U64.HI": 4
+      },
+      "sass_sha256": "d7e04907eba53cfda43d7b581e36f8c285ab8fbcd26a707be77f62ae553b88aa"
+    },
+    "Dv3ref": {
+      "sha256": "f3c39e26b6e6b228cceef0c4bbf0b7bd4c33677f0e466fce91d28385dd7fa771",
+      "all_address_lines": 46952,
+      "old_4hex_count": 44848,
+      "opcodes": {
+        "MOV": 2047,
+        "S2UR": 48,
+        "ULDC.U8": 48,
+        "IADD3": 1804,
+        "ULDC.64": 252,
+        "UISETP.NE.AND": 72,
+        "UISETP.EQ.U32.AND": 8,
+        "UISETP.NE.U32.AND": 24,
+        "UISETP.EQ.OR.EX": 8,
+        "UISETP.NE.AND.EX": 24,
+        "PLOP3.LUT": 76,
+        "UMOV": 84,
+        "UIMAD.WIDE": 16,
+        "IMAD.U32": 291,
+        "LDG.E": 64,
+        "S2R": 129,
+        "R2UR": 56,
+        "ISETP.NE.U32.AND": 32,
+        "ISETP.NE.AND.EX": 20,
+        "BRA": 456,
+        "ULDC": 112,
+        "USHF.L.U32": 73,
+        "UISETP.GT.AND": 12,
+        "EXIT": 48,
+        "UISETP.GE.AND": 16,
+        "UIADD3": 111,
+        "USHF.R.S32.HI": 132,
+        "ULEA.HI": 16,
+        "UIMAD": 280,
+        "UIMAD.WIDE.U32": 59,
+        "IABS": 24,
+        "ULOP3.LUT": 16,
+        "IMAD.MOV.U32": 1575,
+        "I2F.RP": 12,
+        "ISETP.LE.AND": 8,
+        "MUFU.RCP": 60,
+        "F2I.FTZ.U32.TRUNC.NTZ": 12,
+        "IMAD.MOV": 24,
+        "IMAD": 990,
+        "IMAD.HI.U32": 24,
+        "ISETP.GT.U32.AND": 12,
+        "IMAD.IADD": 317,
+        "ISETP.NE.AND": 61,
+        "ISETP.GE.U32.AND": 12,
+        "LOP3.LUT": 418,
+        "SHF.R.S32.HI": 360,
+        "LEA.HI": 216,
+        "SHF.R.U32.HI": 52,
+        "STS": 400,
+        "BSSY": 232,
+        "IMAD.SHL.U32": 146,
+        "IMAD.WIDE": 32,
+        "STL.64": 44,
+        "IADD3.X": 326,
+        "ISETP.GE.AND": 732,
+        "IMAD.WIDE.U32": 477,
+        "STS.128": 256,
+        "LEA": 733,
+        "LEA.HI.X": 695,
+        "LDGSTS.E.BYPASS.LTC128B.128": 576,
+        "BSYNC": 232,
+        "IMAD.X": 186,
+        "USHF.L.U64.HI": 45,
+        "ULEA.HI.SX32": 24,
+        "STL": 370,
+        "SHF.L.U32": 50,
+        "R2P": 28,
+        "SEL": 864,
+        "LDGDEPBAR": 60,
+        "IMAD.HI": 24,
+        "DEPBAR.LE": 48,
+        "BAR.SYNC.DEFER_BLOCKING": 60,
+        "LDSM.16.M88.4": 960,
+        "HMMA.16816.F32": 6144,
+        "FSEL": 392,
+        "P2R": 17,
+        "LDL.64": 45,
+        "FMNMX.FTZ": 3216,
+        "SHFL.BFLY": 288,
+        "FMUL.FTZ": 3272,
+        "FSETP.NEU.FTZ.AND": 104,
+        "FADD.FTZ": 3216,
+        "FFMA.FTZ": 1632,
+        "HMMA.1688.F32.TF32": 384,
+        "LDSM.16.MT88.4": 768,
+        "MUFU.EX2": 3120,
+        "F2FP.PACK_AB": 1920,
+        "LDL.LU": 351,
+        "LDL": 31,
+        "ISETP.LT.AND": 8,
+        "UISETP.NE.OR": 24,
+        "USEL": 16,
+        "UIADD3.X": 16,
+        "FSETP.NE.FTZ.AND": 48,
+        "MUFU.LG2": 48,
+        "LDS.128": 96,
+        "LEA.HI.X.SX32": 124,
+        "STG.E": 112,
+        "LDL.LU.64": 6,
+        "ISETP.GE.OR": 96,
+        "STG.E.128": 160,
+        "ISETP.NE.OR": 36,
+        "NOP": 149,
+        "MUFU.TANH": 1536,
+        "LEA.HI.SX32": 14,
+        "ISETP.GT.AND": 4,
+        "CS2R": 4,
+        "VOTEU.ALL": 16,
+        "SHF.L.U64.HI": 4
+      },
+      "sass_sha256": "d7e04907eba53cfda43d7b581e36f8c285ab8fbcd26a707be77f62ae553b88aa"
+    },
+    "Dc0s": {
+      "sha256": "41402e6ef1793cade20513308bb7db37208185baf9ec41a4b09f7800c324b1fd",
+      "all_address_lines": 46976,
+      "old_4hex_count": 44848,
+      "opcodes": {
+        "MOV": 2047,
+        "S2UR": 48,
+        "ULDC.U8": 48,
+        "IADD3": 1788,
+        "ULDC.64": 252,
+        "UISETP.NE.AND": 72,
+        "UISETP.EQ.U32.AND": 8,
+        "UISETP.NE.U32.AND": 24,
+        "UISETP.EQ.OR.EX": 8,
+        "UISETP.NE.AND.EX": 24,
+        "PLOP3.LUT": 76,
+        "UMOV": 96,
+        "UIMAD.WIDE": 16,
+        "IMAD.U32": 288,
+        "LDG.E": 64,
+        "S2R": 129,
+        "R2UR": 56,
+        "ISETP.NE.U32.AND": 32,
+        "ISETP.NE.AND.EX": 20,
+        "BRA": 456,
+        "ULDC": 128,
+        "USHF.L.U32": 69,
+        "UISETP.GT.AND": 12,
+        "EXIT": 48,
+        "UISETP.GE.AND": 16,
+        "UIADD3": 111,
+        "USHF.R.S32.HI": 132,
+        "ULEA.HI": 16,
+        "UIMAD": 280,
+        "UIMAD.WIDE.U32": 59,
+        "IABS": 24,
+        "ULOP3.LUT": 28,
+        "IMAD.MOV.U32": 1580,
+        "I2F.RP": 12,
+        "ISETP.LE.AND": 8,
+        "MUFU.RCP": 60,
+        "F2I.FTZ.U32.TRUNC.NTZ": 12,
+        "IMAD.MOV": 24,
+        "IMAD": 1006,
+        "IMAD.HI.U32": 24,
+        "ISETP.GT.U32.AND": 12,
+        "IMAD.IADD": 333,
+        "ISETP.NE.AND": 61,
+        "ISETP.GE.U32.AND": 12,
+        "LOP3.LUT": 418,
+        "SHF.R.S32.HI": 360,
+        "LEA.HI": 216,
+        "SHF.R.U32.HI": 52,
+        "STS": 400,
+        "BSSY": 232,
+        "IMAD.SHL.U32": 150,
+        "IMAD.WIDE": 32,
+        "STL.64": 44,
+        "IADD3.X": 326,
+        "ISETP.GE.AND": 732,
+        "IMAD.WIDE.U32": 477,
+        "STS.128": 256,
+        "LEA": 733,
+        "LEA.HI.X": 695,
+        "LDGSTS.E.BYPASS.LTC128B.128": 576,
+        "BSYNC": 232,
+        "IMAD.X": 186,
+        "USHF.L.U64.HI": 45,
+        "ULEA.HI.SX32": 24,
+        "STL": 370,
+        "SHF.L.U32": 50,
+        "R2P": 28,
+        "SEL": 864,
+        "LDGDEPBAR": 60,
+        "IMAD.HI": 24,
+        "DEPBAR.LE": 48,
+        "BAR.SYNC.DEFER_BLOCKING": 60,
+        "LDSM.16.M88.4": 960,
+        "HMMA.16816.F32": 6144,
+        "FSEL": 392,
+        "P2R": 17,
+        "LDL.64": 45,
+        "FMNMX.FTZ": 3216,
+        "SHFL.BFLY": 288,
+        "FMUL.FTZ": 3272,
+        "FSETP.NEU.FTZ.AND": 104,
+        "FADD.FTZ": 3216,
+        "FFMA.FTZ": 1632,
+        "HMMA.1688.F32.TF32": 384,
+        "LDSM.16.MT88.4": 768,
+        "MUFU.EX2": 3120,
+        "F2FP.PACK_AB": 1920,
+        "LDL.LU": 351,
+        "LDL": 31,
+        "ISETP.LT.AND": 8,
+        "UISETP.NE.OR": 24,
+        "USEL": 16,
+        "UIADD3.X": 16,
+        "FSETP.NE.FTZ.AND": 48,
+        "MUFU.LG2": 48,
+        "LDS.128": 96,
+        "LEA.HI.X.SX32": 124,
+        "STG.E": 112,
+        "LDL.LU.64": 6,
+        "ISETP.GE.OR": 96,
+        "STG.E.128": 160,
+        "ISETP.NE.OR": 36,
+        "NOP": 147,
+        "MUFU.TANH": 1536,
+        "LEA.HI.SX32": 14,
+        "ISETP.GT.AND": 4,
+        "CS2R": 4,
+        "SHF.L.U64.HI": 4
+      },
+      "sass_sha256": "11bb60c50de7d086c3472b84dc6af4981097594735cfc0b1791176364040814b"
+    },
+    "Dc0srn": {
+      "sha256": "236ac52b22974e2d554b7dcb2444d2977f74879ef41a53ff505a44bafb08e784",
+      "all_address_lines": 52472,
+      "old_4hex_count": 47008,
+      "opcodes": {
+        "MOV": 1322,
+        "S2UR": 48,
+        "ULDC.U8": 48,
+        "IADD3": 3357,
+        "ULDC.64": 252,
+        "UISETP.NE.AND": 72,
+        "UISETP.EQ.U32.AND": 8,
+        "UISETP.NE.U32.AND": 24,
+        "UISETP.EQ.OR.EX": 8,
+        "UISETP.NE.AND.EX": 24,
+        "PLOP3.LUT": 76,
+        "UMOV": 100,
+        "UIMAD.WIDE": 16,
+        "IMAD.U32": 282,
+        "LDG.E": 64,
+        "S2R": 125,
+        "R2UR": 56,
+        "ISETP.NE.U32.AND": 32,
+        "ISETP.NE.AND.EX": 20,
+        "BRA": 456,
+        "ULDC": 132,
+        "USHF.L.U32": 69,
+        "UISETP.GT.AND": 12,
+        "EXIT": 48,
+        "UISETP.GE.AND": 16,
+        "UIADD3": 111,
+        "USHF.R.S32.HI": 132,
+        "ULEA.HI": 16,
+        "UIMAD": 280,
+        "UIMAD.WIDE.U32": 59,
+        "IABS": 24,
+        "ULOP3.LUT": 28,
+        "IMAD.MOV.U32": 2909,
+        "I2F.RP": 12,
+        "ISETP.LE.AND": 8,
+        "MUFU.RCP": 60,
+        "F2I.FTZ.U32.TRUNC.NTZ": 12,
+        "IMAD.MOV": 20,
+        "IMAD": 1010,
+        "IMAD.HI.U32": 24,
+        "ISETP.GT.U32.AND": 12,
+        "IMAD.IADD": 330,
+        "ISETP.NE.AND": 58,
+        "ISETP.GE.U32.AND": 12,
+        "LOP3.LUT": 1978,
+        "SHF.R.S32.HI": 360,
+        "LEA.HI": 216,
+        "SHF.R.U32.HI": 1612,
+        "STS": 400,
+        "BSSY": 232,
+        "IMAD.SHL.U32": 154,
+        "IMAD.WIDE": 32,
+        "STL.64": 46,
+        "IADD3.X": 354,
+        "ISETP.GE.AND": 732,
+        "IMAD.WIDE.U32": 477,
+        "STS.128": 256,
+        "LEA": 729,
+        "LEA.HI.X": 695,
+        "LDGSTS.E.BYPASS.LTC128B.128": 576,
+        "BSYNC": 232,
+        "IMAD.X": 158,
+        "USHF.L.U64.HI": 49,
+        "ULEA.HI.SX32": 24,
+        "STL": 491,
+        "LDGDEPBAR": 60,
+        "DEPBAR.LE": 48,
+        "BAR.SYNC.DEFER_BLOCKING": 60,
+        "R2P": 28,
+        "SEL": 864,
+        "LDSM.16.M88.4": 960,
+        "HMMA.16816.F32": 6144,
+        "FSEL": 384,
+        "LDL.64": 48,
+        "FMNMX.FTZ": 3216,
+        "IMAD.HI": 24,
+        "SHFL.BFLY": 288,
+        "FMUL.FTZ": 3264,
+        "FSETP.NEU.FTZ.AND": 96,
+        "FADD.FTZ": 3216,
+        "HMMA.1688.F32.TF32": 384,
+        "MUFU.EX2": 3120,
+        "LDSM.16.MT88.4": 768,
+        "F2FP.PACK_AB": 1920,
+        "FFMA.FTZ": 1632,
+        "LDL.LU": 479,
+        "LDL": 26,
+        "ISETP.LT.AND": 8,
+        "UISETP.NE.OR": 24,
+        "USEL": 16,
+        "UIADD3.X": 16,
+        "FSETP.NE.FTZ.AND": 48,
+        "SHF.L.U32": 46,
+        "MUFU.LG2": 48,
+        "LDS.128": 96,
+        "LEA.HI.X.SX32": 124,
+        "STG.E": 112,
+        "LDL.LU.64": 7,
+        "ISETP.GE.OR": 96,
+        "STG.E.128": 160,
+        "P2R": 14,
+        "ISETP.NE.OR": 36,
+        "NOP": 139,
+        "MUFU.TANH": 1536,
+        "LEA.HI.SX32": 14,
+        "ISETP.GT.AND": 4,
+        "CS2R": 4
+      },
+      "sass_sha256": "2c0235bf7a58436e4c03b1a033902fe2b4d595eab366d6de0106f917b405930a"
+    }
+  },
+  "headers": {
+    "softmax_mma.h": "38eecb16dafdd7d0f5d60498ba64bc4c0bbc541bab9fa1bd3d86e37aabea03b7",
+    "softmax_mma_acc_s_rescale.h": "e6a0b565a937166e3a01a14321fb4b9a672fcba9904f852e6560f64deab45bf5"
+  },
+  "files": {
+    "/tmp/model_s_bound.py": {
+      "sha256": "ebb7b4c4335984751e1da0d5247f494ae7f149545f32fc14adb9140bb989a3f7",
+      "bytes": 5531,
+      "mtime": 1795765085.6329744
+    },
+    "/tmp/model_consistent_scale.py": {
+      "sha256": "31d85be9ee5058199ccb43119af22907d48f5b0833340b80dca488f1709ed819",
+      "bytes": 5338,
+      "mtime": 1795763727.3750541
+    },
+    "/tmp/model_c0s_faithful.json": {
+      "sha256": "9781dc77fe7a37adfa70fc0a9a73432a65ce48093eecd50ecac5e09638b459ad",
+      "bytes": 4426,
+      "mtime": 1795763771.398871
+    },
+    "/tmp/model_s_bound.json": {
+      "sha256": "ee8d3bd555242dd02093d2fc833aefb9c1c49ed297245462cd4d205f7ad46eed",
+      "bytes": 7109,
+      "mtime": 1795765101.6252663
+    },
+    "/data/home/xuzz/flashattention-t-artifact/1-figure8-main-results/flashattention-t/ampere/cxx-tests/fwd_validation_audit_v3/build_manifest_v3.json": {
+      "sha256": "8be81ce6fd07be368a6af545694c73dffd61b8f552f0f1558f99202500cfd2cd",
+      "bytes": 14545,
+      "mtime": 1795764393.982331
+    },
+    "/data/home/xuzz/flashattention-t-artifact/1-figure8-main-results/flashattention-t/ampere/cxx-tests/fwd_validation_audit_v3/diagnostic_results/results_v3.json": {
+      "sha256": "7a617ff6c33b1c92325839ae62fb468456a5b7806c97c3446d60bcdce056d3d6",
+      "bytes": 13067,
+      "mtime": 1795764677.2895155
+    }
+  },
+  "summary": {
+    "pass_per_variant": {
+      "D": 2,
+      "Dv3ref": 2,
+      "Dc0s": 2,
+      "Dc0srn": 3
+    },
+    "peak_worst_deviation": 0.0023698070125787595,
+    "all_ref_equal": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "audit_v5.py": {
+    "bytes": 5211,
+    "sha256": "30a41f0f5df0352fb5602c5c4c1bc9bd611aa5e3c61a73c606243e040a91d980"
+  },
+  "preaudit_docs\\00-综合研判与研究路线-2026-11-27.md": {
+    "bytes": 91052,
+    "sha256": "0d2262cf57228da85188ee7ac79b78a2536fd2f864468e93b30cee12009939ea"
+  },
+  "preaudit_docs\\README.md": {
+    "bytes": 10390,
+    "sha256": "e6499b6e33329319a84564acf04f95003fe059c06753defdcb2ddfb8d04c4925"
+  },
+  "preaudit_docs\\证据-v5因果与非因果计时-2026-11-27.md": {
+    "bytes": 5687,
+    "sha256": "8889cf2aaba90bf5d94721a7f4aa91f28e4cf280e4ffc3cd328672eda1fab30e"
+  },
+  "remote\\audit_v5_independent.json": {
+    "bytes": 13715,
+    "sha256": "649289694f4e7c5c17feb594d777ed2c34490aed9561dd5ff7ccbace04003b99"
+  },
+  "remote\\v5_review_20261127.tar.gz": {
+    "bytes": 1376034,
+    "sha256": "30485102fa219ad4afa2fc7774280dd2ace3d8ad1afcb61b0eeb7e6c1b143272"
+  },
+  "update_documents.py": {
+    "bytes": 5417,
+    "sha256": "c34166ea2bed041d8c6e5f388cc57c55732c2e77d982b78ad72835a12ed67983"
+  },
+  "verify_review.py": {
+    "bytes": 1919,
+    "sha256": "da15ab1a61aadd5c9ccc7fb28c009161a0903d63892c5327f8aa4fc00c58121a"
+  },
+  "复核结论与收束方案-2026-11-27.md": {
+    "bytes": 12834,
+    "sha256": "a19c7718791e7477de801733c9fb6b600498f83623452ffb099b42699580b7d5"
+  }
+}

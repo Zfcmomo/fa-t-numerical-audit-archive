@@ -1,0 +1,106 @@
+{
+  "复核报告与下一步-2026-11-27.md": {
+    "sha256": "e53274bb3c00994e5989db7fa3d5a803833d509e0a71f8f8688db58791d6047f",
+    "bytes": 21023
+  },
+  "audit_existing.py": {
+    "sha256": "66fedc34bcb912f45dffade2cbdbf05a97a6134caf6560beb4a127c807bde582",
+    "bytes": 3984
+  },
+  "build_isolated.py": {
+    "sha256": "3d67491b52dff298e877c02bdcd00785058aceb6ec0501f9a1bee8b912699b17",
+    "bytes": 4448
+  },
+  "mma_affine_probe.cu": {
+    "sha256": "03e43a478a48a43fdf77564e1b48b7f70300b57db0f25aed2fb1e983f3e18a43",
+    "bytes": 2510
+  },
+  "model_mixed_corrected.py": {
+    "sha256": "70533e0d2a07f9aa385f9b393b41b5939fb95f4ec4532c4cd64e0adb56a52e23",
+    "bytes": 3328
+  },
+  "preaudit_docs\\00-综合研判与研究路线-2026-11-27.md": {
+    "sha256": "b4cde9fb467a2b2792fe71fa0b6ddf04f2862c3aa954124691cd1f4797483353",
+    "bytes": 89660
+  },
+  "preaudit_docs\\证据-通用正确性矩阵-2026-11-27.md": {
+    "sha256": "1403339b89ee1986fbc581a11d63f3da2cdd0f44e95490e55fec48bf9fadae51",
+    "bytes": 13940
+  },
+  "preaudit_docs\\证据-真实层回放-2026-11-27.md": {
+    "sha256": "2b8aeb546b6dfeef7187ab8940db3cf8f571f396e63f43c1f7d3b4f2bd501eab",
+    "bytes": 8001
+  },
+  "preaudit_docs\\README.md": {
+    "sha256": "fdb120663aa989e063b21086b53458a042c3b54246e2f42a410c5491d3205888",
+    "bytes": 12397
+  },
+  "preaudit_docs\\real_layer_replay.py": {
+    "sha256": "916b79480762759ebf69cf66e4b3e1e9d4a5531e1462021f489ae4108c7d63fd",
+    "bytes": 8116
+  },
+  "preaudit_docs\\replay_matrix.py": {
+    "sha256": "80737eb06d29564433644eebc5908749fb49757982860969f092226c21455dc7",
+    "bytes": 6161
+  },
+  "real_layer_replay_v2.py": {
+    "sha256": "8e3e4f3785a0064335637b404ce4d00fad69326973fe6cdc17479b445be434f3",
+    "bytes": 7649
+  },
+  "remote\\audit_existing_20261127.json": {
+    "sha256": "83ed3e16a8b4972b986de9d81bc31257b5f51e6d0c7483d80928210c852b7a7f",
+    "bytes": 158405
+  },
+  "remote\\audit_v2_evidence_20261127.tar.gz": {
+    "sha256": "abb228ef4ee176ade535250ac6dd0b3dda3bb2dd94a750a6dd7e34d8849c93f3",
+    "bytes": 13541419
+  },
+  "remote\\build_manifest.json": {
+    "sha256": "6025430776dd9046aa319a74d8b5a66141c8b96f4bb1fa643b9fcb77a5738d07",
+    "bytes": 18912
+  },
+  "remote\\diagnostic_results.json": {
+    "sha256": "c820a0613e1f086a118c8c64691e39ace844da0df348763352c930c5aa003d9b",
+    "bytes": 14386
+  },
+  "remote\\matrix.json": {
+    "sha256": "72a2eba01ef15553bb60e5db1cb7c3ed3c8bf9f4d5755c94481d63641a444a4d",
+    "bytes": 82914
+  },
+  "remote\\mma_affine_probe_20261127.csv": {
+    "sha256": "2caf5379c96e3238d4aaa25002fe33c2029bb2738df49745ef5aa77c6de8f78c",
+    "bytes": 839
+  },
+  "remote\\model_mixed_corrected.json": {
+    "sha256": "34f7f1389118dd81b01a93ce980845f273ca6370eb58e3834b05803e8b18e469",
+    "bytes": 4297
+  },
+  "remote\\replay.json": {
+    "sha256": "59f14f98b02e0188b6da18c6e7530abde8298bff432cf557af7ff43bc3e25a97",
+    "bytes": 83658
+  },
+  "remote\\report.json": {
+    "sha256": "e9a32ef72a52db6e3ccc927bffd3fdbb688b85e4a8fe3d799bf3397d168efab5",
+    "bytes": 132511
+  },
+  "remote\\sweep.json": {
+    "sha256": "c7901869207bfce28d1eaf57bac159f2a4392067650d8f8d4366a736171d5dbb",
+    "bytes": 22654
+  },
+  "replay_matrix_v2.py": {
+    "sha256": "16752168782771d84398b7f5ffab10e1478986adaa6334ac6a4640ce3f021437",
+    "bytes": 6084
+  },
+  "run_diagnostic_cases.py": {
+    "sha256": "e98fc4293dd10a0fa18a681f70937ac182e01354bb685170afaef42b11c4504e",
+    "bytes": 3851
+  },
+  "update_documents.py": {
+    "sha256": "cbb440dbe5175fc81d4ad6a07e421b93d52c1b4eee68c5862fadbd0e842a8b6d",
+    "bytes": 9534
+  },
+  "verify_artifacts.py": {
+    "sha256": "bd6d84f1f7afeabe370ff4b4e5ae05d0b02e86d17487a611300c8aea18b3a3b7",
+    "bytes": 2043
+  }
+}

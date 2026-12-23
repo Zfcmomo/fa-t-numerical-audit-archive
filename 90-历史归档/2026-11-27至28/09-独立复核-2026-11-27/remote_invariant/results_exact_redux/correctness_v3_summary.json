@@ -1,0 +1,12 @@
+{
+  "required": [
+    "bench-inv-h64-r0-r0-exact-redux",
+    "bench-inv-h64-r12-r4-exact-redux"
+  ],
+  "checked": [
+    "bench-inv-h64-r0-r0-exact-redux",
+    "bench-inv-h64-r12-r4-exact-redux"
+  ],
+  "fails": [],
+  "passed": true
+}

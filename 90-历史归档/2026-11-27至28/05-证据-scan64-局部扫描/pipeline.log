@@ -1,0 +1,73 @@
+[17:07:46] 等待构建完成（10 个目标）
+[17:07:46] 构建完成: 10/10（第 0 次轮询）
+[17:07:46] 收集二进制哈希（构建产物留在 /dev/shm，计时结束后删除）
+[17:07:47] count+hashes:
+10
+bench-h64-r0-r0
+bench-h64-r10-r4
+bench-h64-r12-r0
+bench-h64-r12-r2
+bench-h64-r12-r4
+bench-h64-r12-r6
+bench-h64-r12-r8
+bench-h64-r14-r4
+bench-h64-r16-r4
+bench-h64-r8-r4
+
+[17:07:47] 指令闸门：TF32 MMA 计数
+[17:09:13] 闸门输出:
+variant                    TF32
+bench-h64-r0-r0               0
+bench-h64-r10-r4            736
+bench-h64-r12-r0            576
+bench-h64-r12-r2            704
+bench-h64-r12-r4            832
+bench-h64-r12-r6            960
+bench-h64-r12-r8           1088
+bench-h64-r14-r4            928
+bench-h64-r16-r4           1024
+bench-h64-r8-r4             640
+
+[17:09:13] 闸门通过，共 10 个变体
+[17:09:13] 逐元素正确性（randn + 1/√d，vs float64）
+[17:10:06] 正确性输出:
+dumped bench-h64-r0-r0
+dumped bench-h64-r10-r4
+dumped bench-h64-r12-r0
+dumped bench-h64-r12-r2
+dumped bench-h64-r12-r4
+dumped bench-h64-r12-r6
+dumped bench-h64-r12-r8
+dumped bench-h64-r14-r4
+dumped bench-h64-r16-r4
+dumped bench-h64-r8-r4
+
+输入 q/k/v md5(h64 s=1024): ffe944ad20ef e8eeeb93e7e4 5b9032a37258
+variant                    max|Δ|   rel_max    rel_L2      中位|Δ|   NaN
+bench-h64-r0-r0         1.341e-04 2.247e-04 2.880e-04  9.196e-06     0
+bench-h64-r10-r4        1.090e-03 1.826e-03 7.431e-04  2.194e-05     0
+bench-h64-r12-r0        8.864e-04 1.485e-03 5.044e-04  1.454e-05     0
+bench-h64-r12-r2        1.090e-03 1.826e-03 6.540e-04  1.906e-05     0
+bench-h64-r12-r4        1.090e-03 1.826e-03 7.569e-04  2.238e-05     0
+bench-h64-r12-r6        1.186e-03 1.987e-03 8.340e-04  2.485e-05     0
+bench-h64-r12-r8        1.090e-03 1.826e-03 8.905e-04  2.664e-05     0
+bench-h64-r14-r4        1.090e-03 1.826e-03 7.692e-04  2.278e-05     0
+bench-h64-r16-r4        1.090e-03 1.826e-03 7.806e-04  2.316e-05     0
+bench-h64-r8-r4         1.090e-03 1.826e-03 7.274e-04  2.148e-05     0
+
+写出 /data/home/xuzz/scan64_out/correctness.csv
+
+[17:10:06] GPU 空闲预检
+[17:10:27] GPU 空闲，开始计时
+[17:10:27] 穿插计时：基线 bench-h64-r12-r4，9 轮
+[17:10:28] 计时输出尾部:
+Traceback (most recent call last):
+  File "/data/home/xuzz/run_interleaved.py", line 199, in <module>
+    sys.exit(main())
+  File "/data/home/xuzz/run_interleaved.py", line 93, in main
+    "core_sha256": sha256(args.build.parent / "benches" / "core.cuh"),
+  File "/data/home/xuzz/run_interleaved.py", line 27, in sha256
+    with open(p, "rb") as f:
+FileNotFoundError: [Errno 2] No such file or directory: '/dev/shm/benches/core.cuh'
+
+[17:10:28] 计时脚本退出码 1: 
