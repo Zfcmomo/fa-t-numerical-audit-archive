@@ -1,7 +1,0 @@
-{
-  "historical_files_verified": 811,
-  "ledger_entries_preserved": 510,
-  "active_documents_checked": 9,
-  "errors": [],
-  "preexisting_check_note": "Before reorganisation, bundled Python reported two negligible hier_drift comparisons: 4.44e-16 and 6.94e-18 versus zero. These are not migration changes."
-}
